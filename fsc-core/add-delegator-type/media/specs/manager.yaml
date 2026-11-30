@@ -1,10 +1,10 @@
 openapi: 3.0.3
 info:
   title: FSC Core
-  version: 3.0.0
+  version: 2.1.0
   description: Manager REST API
 servers:
-  - url: https://{managerUrl}:8443/v1
+  - url: https://{managerUrl}:8443/v2
     variables:
       managerUrl:
         default: localhost
@@ -1006,6 +1006,8 @@ components:
       enum:
         - ERROR_CODE_INCORRECT_GROUP_ID
         - ERROR_CODE_PEER_NOT_PART_OF_CONTRACT
+        - ERROR_CODE_SUBMITTING_PEER_NOT_PART_OF_CONTRACT
+        - ERROR_CODE_RECEIVING_PEER_NOT_PART_OF_CONTRACT
         - ERROR_CODE_SIGNATURE_CONTRACT_CONTENT_HASH_MISMATCH
         - ERROR_CODE_PEER_CERTIFICATE_VERIFICATION_FAILED
         - ERROR_CODE_PEER_ID_SIGNATURE_MISMATCH
@@ -1014,7 +1016,9 @@ components:
         - ERROR_CODE_URL_PATH_CONTENT_HASH_MISMATCH
         - ERROR_CODE_UNKNOWN_HASH_ALGORITHM_HASH
         - ERROR_CODE_UNKNOWN_ALGORITHM_SIGNATURE
+        - ERROR_CODE_UNKNOWN_FSC_VERSION
         - ERROR_CODE_INCORRECT_PUBLIC_KEY_THUMBPRINT
+        - ERROR_CODE_UNSUPPORTED_DELEGATOR_TYPE
     inwayErrorsCode:
       description: Error reasons that can be produced by the Inway
       type: string

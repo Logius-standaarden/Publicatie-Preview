@@ -1400,15 +1400,12 @@ In case of an error within the scope of FSC these components <em class="rfc2119"
 <p>Since all hashes are created using the JSON Canonicalization Scheme (JCS) [<cite><a class="bibref" data-link-type="biblio" href="#bib-rfc8785" title="JSON Canonicalization Scheme (JCS)">RFC8785</a></cite>] representation, the content
 of a Contract <strong><em class="rfc2119">MUST</em></strong> conform to the rules as described in [<cite><a class="bibref" data-link-type="biblio" href="#bib-rfc8259" title="The JavaScript Object Notation (JSON) Data Interchange Format">RFC8259</a></cite>] and [<cite><a class="bibref" data-link-type="biblio" href="#bib-rfc7493" title="The I-JSON Message Format">RFC7493</a></cite>].</p>
 <p>When introducing new properties as part of an extension, these <strong><em class="rfc2119">MUST</em></strong> also be checked against these rules.</p>
-<p>Implementations <strong><em class="rfc2119">MUST NOT</em></strong> remove, add or alter properties of the Contract content, including properties they do not recognise.
-Default values defined in the <a href="media/specs/manager.yaml">OpenAPI Specification</a> <strong><em class="rfc2119">MUST NOT</em></strong> be added to the Contract content.
-This guarantees that Peers supporting different extensions compute the same <a href="#content_hash">Contract hashes</a> and <a href="#grant_hash">Grant hashes</a>.</p>
 </section></section><section id="contracts"><div class="header-wrapper"><h3 id="x4-2-contracts"><bdi class="secno">4.2 </bdi>Contracts</h3><a class="self-link" href="#contracts" aria-label="Permalink for Section 4.2"></a></div>
 <p>The content of a Contract is defined in the object <code>.components/schemas/contractContent</code> of the <a href="media/specs/manager.yaml">OpenAPI Specification</a></p>
 <p>example Contract with a ServiceConnectionGrant</p>
 <pre><code class="json hljs" aria-busy="false"><span class="hljs-punctuation">{</span>
   <span class="hljs-attr">"content"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
-    <span class="hljs-attr">"fsc_version"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"3.0.0"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"fsc_version"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"2.1.0"</span><span class="hljs-punctuation">,</span>
     <span class="hljs-attr">"iv"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"06338364-8305-7b74-8000-de4963503139"</span><span class="hljs-punctuation">,</span>
     <span class="hljs-attr">"group_id"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"fsc-example-group"</span><span class="hljs-punctuation">,</span>
       <span class="hljs-attr">"validity"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
@@ -1517,7 +1514,8 @@ This guarantees that Peers supporting different extensions compute the same <a h
 <ul>
 <li>The type of a Delegator is specified in the field <code>delegator.type</code>. The possible values are defined in the object <code>.components/schemas/delegatorType</code> of the <a href="media/specs/manager.yaml">OpenAPI Specification</a>.</li>
 <li>When the field <code>delegator.type</code> is absent, the Delegator <strong><em class="rfc2119">MUST</em></strong> be treated as <code>DELEGATOR_TYPE_DELEGATOR</code>.</li>
-<li>Additional Delegator types <strong><em class="rfc2119">MAY</em></strong> be defined in an <a href="https://github.com/Logius-standaarden/fsc-extensie-template">extension</a>.</li>
+<li>Additional Delegator types <strong><em class="rfc2119">MAY</em></strong> be defined in an <a href="https://github.com/Logius-standaarden/fsc-extensie-template">extension</a>. An extension defining a Delegator type <strong><em class="rfc2119">MUST</em></strong> define the schema of the Delegator object for that type, which <strong><em class="rfc2119">MAY</em></strong> be used wherever <code>.components/schemas/delegator</code> is used. The extension <strong><em class="rfc2119">MAY</em></strong> also define which Peer signs Contracts and receives Contracts and signatures on behalf of the Delegator.</li>
+<li>A Peer <strong><em class="rfc2119">MUST</em></strong> reject a Contract containing a Delegator type it does not support with the error code <code>ERROR_CODE_UNSUPPORTED_DELEGATOR_TYPE</code>.</li>
 </ul>
 </section><section id="properties"><div class="header-wrapper"><h4 id="x4-2-3-properties"><bdi class="secno">4.2.3 </bdi>Properties</h4><a class="self-link" href="#properties" aria-label="Permalink for Section 4.2.3"></a></div>
 <p>Contracts contain the minimum amount of information needed to ensure a secure Service Connection or Publication.
@@ -1822,7 +1820,6 @@ The Manager is responsible for:</p>
 <p>The Manager <em class="rfc2119">MUST</em> support Contracts containing Grants of the type ServicePublicationGrant and ServiceConnectionGrant.</p>
 <p>The Manager <em class="rfc2119">MUST</em> validate Contracts using the rules described in <a href="#contract_validation">Contract validation section</a></p>
 <p>When storing Contracts, the order of items in arrays <strong><em class="rfc2119">MUST</em></strong> be persisted to guarantee consistent <a href="#content_hash">Contract hashes</a> and <a href="#grant_hash">Grant hashes</a>.</p>
-<p>The Manager <strong><em class="rfc2119">MUST</em></strong> persist the Contract content as received, including properties unknown to the implementation, and <strong><em class="rfc2119">MUST</em></strong> provide the Contract content unaltered to other Peers.</p>
 <p>The Manager <strong><em class="rfc2119">MUST</em></strong> persist the Peer ID, name and Manager address of each Peer with whom the Peer has negotiated Contracts.</p>
 <p>It is <em class="rfc2119">RECOMMENDED</em> to implement a retry and backoff mechanism in case the Contract propagation fails.</p>
 </section><section id="signatures-1"><div class="header-wrapper"><h5 id="x4-4-1-3-signatures"><bdi class="secno">4.4.1.3 </bdi>Signatures</h5><a class="self-link" href="#signatures-1" aria-label="Permalink for Section 4.4.1.3"></a></div>
@@ -1900,6 +1897,11 @@ Each <code>Peer</code> <em class="rfc2119">MUST</em> call the <code>announce</co
 <td>The Peer tried to submit or sign a Contract where the receiving Peer is not on the Contract</td>
 </tr>
 <tr>
+<td>ERROR_CODE_PEER_NOT_PART_OF_CONTRACT</td>
+<td>422</td>
+<td>The Peer tried to submit or sign a Contract where the Peer is not on the Contract</td>
+</tr>
+<tr>
 <td>ERROR_CODE_SIGNATURE_CONTRACT_CONTENT_HASH_MISMATCH</td>
 <td>422</td>
 <td>The Peer tried to submit a signature with a Contract content hash that does not match the Contract</td>
@@ -1943,6 +1945,16 @@ Each <code>Peer</code> <em class="rfc2119">MUST</em> call the <code>announce</co
 <td>ERROR_CODE_UNKNOWN_FSC_VERSION</td>
 <td>422</td>
 <td>The FSC version in the Contract is unknown to the Manager</td>
+</tr>
+<tr>
+<td>ERROR_CODE_INCORRECT_PUBLIC_KEY_THUMBPRINT</td>
+<td>422</td>
+<td>The Public Key thumbprint provided in the Contract is invalid</td>
+</tr>
+<tr>
+<td>ERROR_CODE_UNSUPPORTED_DELEGATOR_TYPE</td>
+<td>422</td>
+<td>The Contract contains a Delegator type that is not supported by the Manager</td>
 </tr>
 </tbody></table>
 </section></section></section><section id="directory-0"><div class="header-wrapper"><h3 id="directory"><bdi class="secno">4.5 </bdi>Directory</h3><a class="self-link" href="#directory" aria-label="Permalink for Section 4.5"></a></div><p>The Directory is a Manager chosen by the Group to act as a Directory.</p>
