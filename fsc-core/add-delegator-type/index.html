@@ -1446,8 +1446,10 @@ of a Contract <strong><em class="rfc2119">MUST</em></strong> conform to the rule
 <li>The date provided in <code>contract.content.validity.not_after</code> must be in the future.</li>
 <li>At least one Grant is set in the field <code>contract.content.grants</code>.</li>
 <li>A <code>ServicePublicationGrant</code> or <code>DelegatedServicePublicationGrant</code> cannot be mixed with other Grants. Mixing Grant types with different use-cases is prohibited to prevent the creation of Contracts that are hard to maintain and validate.</li>
+<li>Each Grant in the field <code>contract.content.grants</code> has a Grant type that is supported by the Manager. A Peer <strong><em class="rfc2119">MUST</em></strong> reject a Contract containing a Grant type it does not support with the error code <code>ERROR_CODE_UNSUPPORTED_GRANT_TYPE</code>.</li>
 </ul>
 <p>Per Grant type, different validation rules apply.</p>
+<p>Additional Grant types <strong><em class="rfc2119">MAY</em></strong> be defined in an <a href="https://github.com/Logius-standaarden/fsc-extensie-template">extension</a>. An extension defining a Grant type <strong><em class="rfc2119">MUST</em></strong> define the schema of the Grant, its validation rules and signature requirements, and the int32 values of its Grant type and hash type as used in the <a href="#grant_hash">Grant hash</a>.</p>
 <section id="servicepublicationgrant"><div class="header-wrapper"><h5 id="grant_service_publication"><bdi class="secno">4.2.1.1 </bdi>ServicePublicationGrant</h5><a class="self-link" href="#grant_service_publication" aria-label="Permalink for Section 4.2.1.1"></a></div><p>The content of a ServicePublicationGrant is defined in the object <code>.components/schemas/grantServicePublication</code> of the <a href="media/specs/manager.yaml">OpenAPI Specification</a></p>
 <p>Validation rules:</p>
 <ul>
@@ -1955,6 +1957,11 @@ Each <code>Peer</code> <em class="rfc2119">MUST</em> call the <code>announce</co
 <td>ERROR_CODE_UNSUPPORTED_DELEGATOR_TYPE</td>
 <td>422</td>
 <td>The Contract contains a Delegator type that is not supported by the Manager</td>
+</tr>
+<tr>
+<td>ERROR_CODE_UNSUPPORTED_GRANT_TYPE</td>
+<td>422</td>
+<td>The Contract contains a Grant type that is not supported by the Manager</td>
 </tr>
 </tbody></table>
 </section></section></section><section id="directory-0"><div class="header-wrapper"><h3 id="directory"><bdi class="secno">4.5 </bdi>Directory</h3><a class="self-link" href="#directory" aria-label="Permalink for Section 4.5"></a></div><p>The Directory is a Manager chosen by the Group to act as a Directory.</p>

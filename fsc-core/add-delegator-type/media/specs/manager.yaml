@@ -1019,6 +1019,7 @@ components:
         - ERROR_CODE_UNKNOWN_FSC_VERSION
         - ERROR_CODE_INCORRECT_PUBLIC_KEY_THUMBPRINT
         - ERROR_CODE_UNSUPPORTED_DELEGATOR_TYPE
+        - ERROR_CODE_UNSUPPORTED_GRANT_TYPE
     inwayErrorsCode:
       description: Error reasons that can be produced by the Inway
       type: string
