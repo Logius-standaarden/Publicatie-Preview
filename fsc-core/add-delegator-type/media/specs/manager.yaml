@@ -4,7 +4,7 @@ info:
   version: 3.0.0
   description: Manager REST API
 servers:
-  - url: https://{managerUrl}:8443/v3
+  - url: https://{managerUrl}:8443/v1
     variables:
       managerUrl:
         default: localhost
@@ -658,12 +658,7 @@ components:
               SERVICE_TYPE_SERVICE: "#/components/schemas/service"
               SERVICE_TYPE_DELEGATED_SERVICE: "#/components/schemas/delegatedService"
         delegator:
-          oneOf:
-            - $ref: "#/components/schemas/delegator"
-          discriminator:
-            propertyName: type
-            mapping:
-              DELEGATOR_TYPE_DELEGATOR: "#/components/schemas/delegator"
+          $ref: "#/components/schemas/delegator"
         properties:
           description: Optional JSON object with arbitrary key-value pairs
           additionalProperties: true
@@ -684,12 +679,7 @@ components:
         service:
           $ref: "#/components/schemas/servicePublication"
         delegator:
-          oneOf:
-            - $ref: "#/components/schemas/delegator"
-          discriminator:
-            propertyName: type
-            mapping:
-              DELEGATOR_TYPE_DELEGATOR: "#/components/schemas/delegator"
+          $ref: "#/components/schemas/delegator"
         properties:
           description: Optional JSON object with arbitrary key-value pairs
           additionalProperties: true
@@ -771,12 +761,7 @@ components:
         name:
           $ref: "#/components/schemas/serviceName"
         delegator:
-          oneOf:
-            - $ref: "#/components/schemas/delegator"
-          discriminator:
-            propertyName: type
-            mapping:
-              DELEGATOR_TYPE_DELEGATOR: "#/components/schemas/delegator"
+          $ref: "#/components/schemas/delegator"
       required:
         - type
         - peer_id
@@ -805,7 +790,6 @@ components:
         peer_id:
           $ref: "#/components/schemas/peerID"
       required:
-        - type
         - peer_id
     delegatorServiceListing:
       description: The details of a Delegator
@@ -874,10 +858,13 @@ components:
         - name
         - protocol
     delegatorType:
-      description: The type of Delegator
+      description: >-
+        The type of Delegator. When omitted, the Delegator MUST be treated as DELEGATOR_TYPE_DELEGATOR.
+        Additional Delegator types can be defined in extensions.
       type: string
       enum:
         - DELEGATOR_TYPE_DELEGATOR
+      default: DELEGATOR_TYPE_DELEGATOR
     serviceType:
       description: The type of Service
       type: string
