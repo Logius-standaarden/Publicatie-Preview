@@ -1000,7 +1000,7 @@ components:
         EXTENSION_TRANSACTION_LOGGING:
           $ref: "#/components/schemas/loggingVersion"
       examples:
-          EXTENSION_TRANSACTION_LOGGING: "1.0.0"
+        - EXTENSION_TRANSACTION_LOGGING: "1.0.0"
     tokenErrorCode:
       description: one of the error codes described in https://www.rfc-editor.org/rfc/rfc6749#section-5.2
       type: string
