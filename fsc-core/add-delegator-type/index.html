@@ -3,6 +3,19 @@
 <meta content="text/html; charset=utf-8" http-equiv="content-type">
 <meta name="generator" content="ReSpec 37.2.0">
 <style>
+.issue-label{text-transform:initial}
+.warning>p:first-child{margin-top:0}
+.warning{padding:.5em;border-left-width:.5em;border-left-style:solid}
+span.warning{padding:.1em .5em .15em}
+.issue.closed span.issue-number{text-decoration:line-through}
+.issue.closed span.issue-number::after{content:" (Closed)";font-size:smaller}
+.warning{border-color:#f11;border-color:var(--warning-border,#f11);border-width:.2em;border-style:solid;background:#fbe9e9;background:var(--warning-bg,#fbe9e9);color:#000;color:var(--text,#000)}
+.warning-title:before{content:"⚠";font-size:1.3em;float:left;padding-right:.3em;margin-top:-.3em}
+li.task-list-item{list-style:none}
+input.task-list-item-checkbox{margin:0 .35em .25em -1.6em;vertical-align:middle}
+.issue a.respec-gh-label{padding:5px;margin:0 2px 0 2px;font-size:10px;text-transform:none;text-decoration:none;font-weight:700;border-radius:4px;position:relative;bottom:2px;border:none;display:inline-block}
+</style>
+<style>
 dfn{cursor:pointer}
 .dfn-panel{position:absolute;z-index:35;min-width:300px;max-width:500px;padding:.5em .75em;margin-top:.6em;font-family:"Helvetica Neue",sans-serif;font-size:small;background:#fff;background:var(--indextable-hover-bg,#fff);color:#000;color:var(--text,#000);box-shadow:0 1em 3em -.4em rgba(0,0,0,.3),0 0 1px 1px rgba(0,0,0,.05);box-shadow:0 1em 3em -.4em var(--tocsidebar-shadow,rgba(0,0,0,.3)),0 0 1px 1px var(--tocsidebar-shadow,rgba(0,0,0,.05));border-radius:2px}
 .dfn-panel:not(.docked)>.caret{position:absolute;top:-9px}
@@ -1868,13 +1881,13 @@ The <code>prp</code> claim <strong><em class="rfc2119">MUST</em></strong> be set
 Each <code>Peer</code> <em class="rfc2119">MUST</em> call the <code>announce</code> endpoint of a Directory to register themselves as participant of the <code>Group</code>.</p>
 <p>In addition to announcing to the <code>Directory</code> a Manager <em class="rfc2119">SHOULD</em> call the <code>announce</code> endpoint of the Peers with whom the Peer has negotiated Contracts when the address of Manager changes.</p>
 </section><section id="interfaces"><div class="header-wrapper"><h4 id="manager_interface"><bdi class="secno">4.4.3 </bdi>Interfaces</h4><a class="self-link" href="#manager_interface" aria-label="Permalink for Section 4.4.3"></a></div><p>The Manager functionality <em class="rfc2119">MUST</em> implement an HTTP interface as specified in the <a href="media/specs/manager.yaml">OpenAPI Specification</a>.</p>
-<section id="api-versions"><div class="header-wrapper"><h5 id="manager_api_versions"><bdi class="secno">4.4.3.1 </bdi>API versions</h5><a class="self-link" href="#manager_api_versions" aria-label="Permalink for Section 4.4.3.1"></a></div><p>The major version of the API matches the major version of FSC Core, e.g. FSC Core 2.1.0 uses the API version <code>v2</code>. The API version is part of the base path of the interface: <code>https://{managerUrl}:8443/v2</code>.</p>
-<p>FSC Core 2.0.0 was released with the base path <code>/v1</code>. To keep all 2.x versions of FSC Core compatible with each other:</p>
+<section id="api-versions"><div class="header-wrapper"><h5 id="manager_api_versions"><bdi class="secno">4.4.3.1 </bdi>API versions</h5><a class="self-link" href="#manager_api_versions" aria-label="Permalink for Section 4.4.3.1"></a></div><div class="note" role="note" id="issue-container-generatedID"><div role="heading" class="note-title marker" id="h-note" aria-level="6"><span>Note</span></div><aside class="">
+The major version of the API matches the major version of FSC Core, e.g. FSC Core 2.1.0 uses the API version <code>v2</code>. The API version is part of the base path of the interface: <code>https://{managerUrl}:8443/v2</code>.<p>FSC Core 2.0.0 was released with the base path <code>/v1</code>. To keep all 2.x versions of FSC Core compatible with each other:</p>
 <ul>
 <li>A Manager implementing FSC Core 2.x <strong><em class="rfc2119">MUST</em></strong> serve the interface under both the base path <code>/v1</code> and the base path <code>/v2</code>. Both base paths expose the same interface.</li>
 <li>A component calling the interface of a Manager, such as another Manager or an Outway requesting an access token, <strong><em class="rfc2119">MUST</em></strong> use the base path <code>/v2</code>. When the Manager responds with HTTP status code <code>404</code> on the base path <code>/v2</code>, the component <strong><em class="rfc2119">MUST</em></strong> retry the request on the base path <code>/v1</code>.</li>
-<li>The base path <code>/v1</code> is deprecated and will be removed in FSC Core 3.0.0.</li>
-</ul>
+<li>The base path <code>/v1</code> is deprecated and will be removed in FSC Core 3.0.0.</li></ul></aside></div>
+
 </section></section><section id="fsc-manager-address"><div class="header-wrapper"><h4 id="x4-4-4-fsc-manager-address"><bdi class="secno">4.4.4 </bdi>FSC manager address</h4><a class="self-link" href="#fsc-manager-address" aria-label="Permalink for Section 4.4.4"></a></div>
 <p>The Manager is required to include its public address as HTTP Header <code>Fsc-Manager-Address</code> in each POST or PUT request sent to another Manager.</p>
 </section><section id="error-response"><div class="header-wrapper"><h4 id="x4-4-5-error-response"><bdi class="secno">4.4.5 </bdi>Error response</h4><a class="self-link" href="#error-response" aria-label="Permalink for Section 4.4.5"></a></div>
