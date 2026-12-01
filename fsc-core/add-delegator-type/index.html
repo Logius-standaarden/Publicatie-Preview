@@ -979,7 +979,7 @@ body:has(input[name=color-scheme][value=dark]:checked) .hljs{
     <h2>
       Logius Standard<br>
       Draft
-      <time class="dt-published" datetime="2026-04-21">November 30, 2026</time>
+      <time class="dt-published" datetime="2026-04-21">December 01, 2026</time>
     </h2>
     <dl>
       <dt>This version:</dt><dd class="status">
@@ -1516,7 +1516,7 @@ of a Contract <strong><em class="rfc2119">MUST</em></strong> conform to the rule
 <ul>
 <li>The type of a Delegator is specified in the field <code>delegator.type</code>. The possible values are defined in the object <code>.components/schemas/delegatorType</code> of the <a href="media/specs/manager.yaml">OpenAPI Specification</a>.</li>
 <li>When the field <code>delegator.type</code> is absent, the Delegator <strong><em class="rfc2119">MUST</em></strong> be treated as <code>DELEGATOR_TYPE_DELEGATOR</code>.</li>
-<li>Additional Delegator types <strong><em class="rfc2119">MAY</em></strong> be defined in an <a href="https://github.com/Logius-standaarden/fsc-extensie-template">extension</a>. An extension defining a Delegator type <strong><em class="rfc2119">MUST</em></strong> define the schema of the Delegator object for that type, which <strong><em class="rfc2119">MAY</em></strong> be used wherever <code>.components/schemas/delegator</code> is used. The extension <strong><em class="rfc2119">MAY</em></strong> also define which Peer signs Contracts and receives Contracts and signatures on behalf of the Delegator.</li>
+<li>Additional Delegator types <strong><em class="rfc2119">MAY</em></strong> be defined in an <a href="https://github.com/Logius-standaarden/fsc-extensie-template">extension</a>. An extension defining a Delegator type <strong><em class="rfc2119">MUST</em></strong> define the schema of the Delegator object for that type. The extension <strong><em class="rfc2119">MAY</em></strong> also define which Peer signs Contracts and receives Contracts and signatures on behalf of the Delegator.</li>
 <li>A Peer <strong><em class="rfc2119">MUST</em></strong> reject a Contract containing a Delegator type it does not support with the error code <code>ERROR_CODE_UNSUPPORTED_DELEGATOR_TYPE</code>.</li>
 </ul>
 </section><section id="properties"><div class="header-wrapper"><h4 id="x4-2-3-properties"><bdi class="secno">4.2.3 </bdi>Properties</h4><a class="self-link" href="#properties" aria-label="Permalink for Section 4.2.3"></a></div>
