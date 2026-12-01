@@ -1093,7 +1093,7 @@ The Manager returns only logs records that involve the Peer requesting the log r
 It is <strong><em class="rfc2119">RECOMMENDED</em></strong> to also add the TransactionID to logs created by other applications involved with the Transaction. E.g. the client making the request or the API offered as Service. This will enable Peers to provide a detailed audit trail of a request.</p>
 </section></section>
     <section id="specification"><div class="header-wrapper"><h2 id="x3-specification"><bdi class="secno">3. </bdi>Specification</h2><a class="self-link" href="#specification" aria-label="Permalink for Section 3."></a></div>
-<section id="log-record"><div class="header-wrapper"><h3 id="log_record"><bdi class="secno">3.1 </bdi>Log record</h3><a class="self-link" href="#log_record" aria-label="Permalink for Section 3.1"></a></div><p>A log record <em class="rfc2119">MUST</em> contain the following fields:</p>
+<section id="log-record"><div class="header-wrapper"><h3 id="log_record"><bdi class="secno">3.1 </bdi>Log record</h3><a class="self-link" href="#log_record" aria-label="Permalink for Section 3.1"></a></div><p>The interface of a log record <em class="rfc2119">MUST</em> implement the following fields:</p>
 <table>
 <thead>
 <tr>
@@ -1153,6 +1153,7 @@ It is <strong><em class="rfc2119">RECOMMENDED</em></strong> to also add the Tran
 <td>optional</td>
 </tr>
 </tbody></table>
+<p>If a field is optional, it's value <em class="rfc2119">MAY</em> be empty.</p>
 <div class="note" role="note" id="issue-container-generatedID"><div role="heading" class="note-title marker" id="h-note" aria-level="4"><span>Note</span></div><div class=""><p>These fields are also present in the <a href="media/logging.yaml">OpenAPI Specification</a>.</p>
 </div></div><section id="access-token"><div class="header-wrapper"><h4 id="x3-1-1-access-token"><bdi class="secno">3.1.1 </bdi>Access token</h4><a class="self-link" href="#access-token" aria-label="Permalink for Section 3.1.1"></a></div>
 <p>Data from the access token <strong><em class="rfc2119">MUST</em></strong> be used to fill the following fields of the log record:</p>
