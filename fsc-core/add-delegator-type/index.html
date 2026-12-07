@@ -992,7 +992,7 @@ body:has(input[name=color-scheme][value=dark]:checked) .hljs{
     <h2>
       Logius Standard<br>
       Draft
-      <time class="dt-published" datetime="2026-04-21">December 02, 2026</time>
+      <time class="dt-published" datetime="2026-04-21">December 07, 2026</time>
     </h2>
     <dl>
       <dt>This version:</dt><dd class="status">
@@ -1884,9 +1884,12 @@ Each <code>Peer</code> <em class="rfc2119">MUST</em> call the <code>announce</co
 <section id="api-versions"><div class="header-wrapper"><h5 id="manager_api_versions"><bdi class="secno">4.4.3.1 </bdi>API versions</h5><a class="self-link" href="#manager_api_versions" aria-label="Permalink for Section 4.4.3.1"></a></div><div class="note" role="note" id="issue-container-generatedID"><div role="heading" class="note-title marker" id="h-note" aria-level="6"><span>Note</span></div><aside class="">
 The major version of the API matches the major version of FSC Core, e.g. FSC Core 2.1.0 uses the API version <code>v2</code>. The API version is part of the base path of the interface: <code>https://{managerUrl}:8443/v2</code>.<p>FSC Core 2.0.0 was released with the base path <code>/v1</code>. To keep all 2.x versions of FSC Core compatible with each other:</p>
 <ul>
-<li>A Manager implementing FSC Core 2.x <strong><em class="rfc2119">MUST</em></strong> serve the interface under both the base path <code>/v1</code> and the base path <code>/v2</code>. Both base paths expose the same interface.</li>
-<li>A component calling the interface of a Manager, such as another Manager or an Outway requesting an access token, <strong><em class="rfc2119">MUST</em></strong> use the base path <code>/v2</code>. When the Manager responds with HTTP status code <code>404</code> on the base path <code>/v2</code>, the component <strong><em class="rfc2119">MUST</em></strong> retry the request on the base path <code>/v1</code>.</li>
-<li>The base path <code>/v1</code> is deprecated and will be removed in FSC Core 3.0.0.</li></ul></aside></div>
+<li><p>A Manager implementing FSC Core 2.x <strong><em class="rfc2119">MUST</em></strong> serve the interface under both the base path <code>/v1</code> and the base path <code>/v2</code>. Both base paths expose the same interface.</p>
+</li>
+<li><p>A component calling the interface of a Manager, such as another Manager or an Outway requesting an access token, <strong><em class="rfc2119">MUST</em></strong> use the base path <code>/v2</code>. When the Manager responds with HTTP status code <code>404</code> on the base path <code>/v2</code>, the component <strong><em class="rfc2119">MUST</em></strong> retry the request on the base path <code>/v1</code>.</p>
+</li>
+<li><p>The base path <code>/v1</code> is deprecated and will be removed in FSC Core 3.0.0.</p>
+</li></ul></aside></div>
 
 </section></section><section id="fsc-manager-address"><div class="header-wrapper"><h4 id="x4-4-4-fsc-manager-address"><bdi class="secno">4.4.4 </bdi>FSC manager address</h4><a class="self-link" href="#fsc-manager-address" aria-label="Permalink for Section 4.4.4"></a></div>
 <p>The Manager is required to include its public address as HTTP Header <code>Fsc-Manager-Address</code> in each POST or PUT request sent to another Manager.</p>
