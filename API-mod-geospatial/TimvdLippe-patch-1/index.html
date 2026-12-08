@@ -48,7 +48,7 @@ dfn{cursor:pointer}
   
 <meta name="color-scheme" content="light dark">
   
-<title>API Design Rules Module: Geospatial 1.0.4</title>
+<title>API Design Rules Module: Geospatial</title>
   
 <link href="https://gitdocumentatie.logius.nl/publicatie/respec/style/nlgov/adr-style.css" rel="stylesheet" type="text/css">
   
@@ -168,7 +168,7 @@ body:has(input[name=color-scheme][value=dark]:checked) .hljs{
     color: white;
     white-space: nowrap;
     z-index: 1;
-    background-color: #154273;
+    background-color: #39870c;
   }
 </style>
 <script id="initialUserConfig" type="application/json">{
@@ -918,7 +918,7 @@ body:has(input[name=color-scheme][value=dark]:checked) .hljs{
       "id": "hr-crs"
     },
     "ogcapi-features-1": {
-      "href": "http://docs.ogc.org/is/17-069r3/17-069r3.html",
+      "href": "http://docs.ogc.org/is/17-069r4/17-069r4.html",
       "title": "OGC API - Features - Part 1: Core",
       "editors": [
         "Clemens Portele",
@@ -927,19 +927,19 @@ body:has(input[name=color-scheme][value=dark]:checked) .hljs{
       ],
       "status": "Approved",
       "publisher": "Open Geospatial Consortium",
-      "version": "1.0",
+      "version": "1.0.1",
       "id": "ogcapi-features-1"
     },
     "ogcapi-features-2": {
-      "href": "https://docs.ogc.org/is/18-058/18-058.html",
-      "title": "OGC API - Features - Part 2: Coordinate Reference Systems by Reference",
+      "href": "https://docs.ogc.org/is/18-058r1/18-058r1.html",
+      "title": "OGC API - Features - Part 2: Coordinate Reference Systems by Reference corrigendum",
       "editors": [
         "Clemens Portele",
         "Panagiotis (Peter) A. Vretanos"
       ],
       "status": "Approved",
       "publisher": "Open Geospatial Consortium",
-      "version": "1.0",
+      "version": "1.0.1",
       "id": "ogcapi-features-2"
     },
     "ogcapi-features-3": {
@@ -949,37 +949,28 @@ body:has(input[name=color-scheme][value=dark]:checked) .hljs{
         "Panagiotis (Peter) A. Vretanos",
         "Clemens Portele"
       ],
-      "status": "Draft",
+      "status": "Approved",
       "publisher": "Open Geospatial Consortium",
       "version": "1.0.0-rc.1",
       "id": "ogcapi-features-3"
     },
     "JSON-FG": {
-      "href": "https://docs.ogc.org/DRAFTS/21-045.html",
+      "href": "https://docs.ogc.org/is/21-045r1/21-045r1.html",
       "title": "OGC Features and Geometries JSON - Part 1: Core",
       "editors": [
         "Clemens Portele",
         "Panagiotis (Peter) A. Vretanos"
       ],
-      "status": "Editor's Draft",
+      "status": "Approved",
       "publisher": "Open Geospatial Consortium",
-      "version": "0.1",
+      "version": "1.0",
       "id": "json-fg"
-    },
-    "HAL": {
-      "href": "http://stateless.co/hal_specification.html",
-      "title": "HAL - Hypertext Application Language",
-      "authors": [
-        "Mike Kelly"
-      ],
-      "date": " 2013-09-18",
-      "id": "hal"
     }
   },
   "pubDomain": "api",
   "shortName": "mod-geo",
   "specType": "HR",
-  "specStatus": "DEF",
+  "specStatus": "WV",
   "publishDate": "2026-06-04",
   "publishVersion": "1.0.4",
   "previousPublishDate": "2025-05-22",
@@ -1037,16 +1028,16 @@ body:has(input[name=color-scheme][value=dark]:checked) .hljs{
 
 <body class="h-entry"><div class="head">
     <a class="logo" href="https://www.logius.nl/onze-dienstverlening/standaarden"><img alt="Logius" height="77" id="Logius" src="https://gitdocumentatie.logius.nl/publicatie/respec/style/logos/figure-logius.svg" width="44">
-  </a> <h1 id="title" class="title">API Design Rules Module: Geospatial 1.0.4</h1>
+  </a> <h1 id="title" class="title">API Design Rules Module: Geospatial</h1>
     
     <h2>
       Logius Guide<br>
-      Definitive version
-      <time class="dt-published" datetime="2026-06-04">June 04, 2026</time>
+      Draft
+      <time class="dt-published" datetime="2026-06-04">December 08, 2026</time>
     </h2>
     <dl>
       <dt>This version:</dt><dd class="status">
-              <a class="u-url status" href="https://gitdocumentatie.logius.nl/publicatie/api/mod-geo/1.0.4/">https://gitdocumentatie.logius.nl/publicatie/api/mod-geo/1.0.4/</a>
+              <a class="u-url status" href="https://logius-standaarden.github.io/API-mod-geospatial/">https://logius-standaarden.github.io/API-mod-geospatial/</a>
             </dd>
       <dt>Latest published version:</dt><dd>
               <a href="https://gitdocumentatie.logius.nl/publicatie/api/mod-geo/">https://gitdocumentatie.logius.nl/publicatie/api/mod-geo/</a>
@@ -1096,7 +1087,7 @@ body:has(input[name=color-scheme][value=dark]:checked) .hljs{
             <a rel="license" href="https://creativecommons.org/licenses/by/4.0/legalcode" class="subfoot"><img class="license" src="https://gitdocumentatie.logius.nl/publicatie/respec/media/logos/cc-by.svg" alt="Logo Creative Commons Attribution 4.0 International Public License"><br> Creative Commons Attribution 4.0 International Public License</a>
           </p>
     <hr title="Separator for header">
-  </div><section id="sotd" class="introductory"><h2>Status of This Document</h2><p>This is the definitive version of this document. Edits resulting from consultations have been applied.</p></section><nav id="toc"><h2 class="introductory" id="table-of-contents">Table of Contents</h2><ol class="toc"><li class="tocline"><a class="tocxref" href="#sotd">Status of This Document</a></li><li class="tocline"><a class="tocxref" href="#conformance">Conformance</a></li><li class="tocline"><a class="tocxref" href="#abstract">Abstract</a></li><li class="tocline"><a class="tocxref" href="#introduction"><bdi class="secno">1. </bdi>Introduction</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#summary"><bdi class="secno">1.1 </bdi>Summary</a></li></ol></li><li class="tocline"><a class="tocxref" href="#request-and-response"><bdi class="secno">2. </bdi>Request and response</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#geojson"><bdi class="secno">2.1 </bdi>GeoJSON</a></li><li class="tocline"><a class="tocxref" href="#call-requests"><bdi class="secno">2.2 </bdi>Call (requests)</a></li><li class="tocline"><a class="tocxref" href="#result-response"><bdi class="secno">2.3 </bdi>Result (response)</a></li></ol></li><li class="tocline"><a class="tocxref" href="#coordinate-reference-system-crs"><bdi class="secno">3. </bdi>Coordinate Reference System (CRS)</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#crs-discovery"><bdi class="secno">3.1 </bdi>CRS discovery</a></li><li class="tocline"><a class="tocxref" href="#crs-negotiation"><bdi class="secno">3.2 </bdi>CRS negotiation</a></li><li class="tocline"><a class="tocxref" href="#crs-transformation"><bdi class="secno">3.3 </bdi>CRS transformation</a></li></ol></li><li class="tocline"><a class="tocxref" href="#inspire-requirements"><bdi class="secno">4. </bdi>INSPIRE requirements</a></li><li class="tocline"><a class="tocxref" href="#references"><bdi class="secno">A. </bdi>References</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#normative-references"><bdi class="secno">A.1 </bdi>Normative references</a></li><li class="tocline"><a class="tocxref" href="#informative-references"><bdi class="secno">A.2 </bdi>Informative references</a></li></ol></li></ol></nav><section id="conformance" class="introductory"><div class="header-wrapper"><h2 id="conformance-0">Conformance</h2><a class="self-link" href="#conformance" aria-label="Permalink for this Section"></a></div><p>As well as sections marked as non-normative, all authoring guidelines, diagrams, examples, and notes in this specification are non-normative. Everything else in this specification is normative.</p></section>
+  </div><section id="sotd" class="introductory"><h2>Status of This Document</h2><p>This is a draft that could be altered, removed or replaced by other documents. It is not a recommendation approved by TO.</p></section><nav id="toc"><h2 class="introductory" id="table-of-contents">Table of Contents</h2><ol class="toc"><li class="tocline"><a class="tocxref" href="#sotd">Status of This Document</a></li><li class="tocline"><a class="tocxref" href="#conformance">Conformance</a></li><li class="tocline"><a class="tocxref" href="#abstract">Abstract</a></li><li class="tocline"><a class="tocxref" href="#introduction"><bdi class="secno">1. </bdi>Introduction</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#summary"><bdi class="secno">1.1 </bdi>Summary</a></li></ol></li><li class="tocline"><a class="tocxref" href="#request-and-response"><bdi class="secno">2. </bdi>Request and response</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#encoding"><bdi class="secno">2.1 </bdi>Encoding</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#geojson"><bdi class="secno">2.1.1 </bdi>GeoJSON</a></li><li class="tocline"><a class="tocxref" href="#json-fg"><bdi class="secno">2.1.2 </bdi>JSON-FG</a></li><li class="tocline"><a class="tocxref" href="#gml"><bdi class="secno">2.1.3 </bdi>GML</a></li><li class="tocline"><a class="tocxref" href="#wkt-wkb"><bdi class="secno">2.1.4 </bdi>WKT/WKB</a></li></ol></li><li class="tocline"><a class="tocxref" href="#call-requests"><bdi class="secno">2.2 </bdi>Call (requests)</a></li><li class="tocline"><a class="tocxref" href="#result-response"><bdi class="secno">2.3 </bdi>Result (response)</a></li></ol></li><li class="tocline"><a class="tocxref" href="#coordinate-reference-system-crs"><bdi class="secno">3. </bdi>Coordinate Reference System (CRS)</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#crs-discovery"><bdi class="secno">3.1 </bdi>CRS discovery</a></li><li class="tocline"><a class="tocxref" href="#crs-negotiation"><bdi class="secno">3.2 </bdi>CRS negotiation</a></li><li class="tocline"><a class="tocxref" href="#crs-transformation"><bdi class="secno">3.3 </bdi>CRS transformation</a></li></ol></li><li class="tocline"><a class="tocxref" href="#inspire-requirements"><bdi class="secno">4. </bdi>INSPIRE requirements</a></li><li class="tocline"><a class="tocxref" href="#references"><bdi class="secno">A. </bdi>References</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#normative-references"><bdi class="secno">A.1 </bdi>Normative references</a></li><li class="tocline"><a class="tocxref" href="#informative-references"><bdi class="secno">A.2 </bdi>Informative references</a></li></ol></li></ol></nav><section id="conformance" class="introductory"><div class="header-wrapper"><h2 id="conformance-0">Conformance</h2><a class="self-link" href="#conformance" aria-label="Permalink for this Section"></a></div><p>As well as sections marked as non-normative, all authoring guidelines, diagrams, examples, and notes in this specification are non-normative. Everything else in this specification is normative.</p></section>
   <section id="abstract" class="introductory"><h2>Abstract</h2><p>This document is part of the <em>Nederlandse API Strategie</em>.</p>
 <p>The Nederlandse API Strategie consists of <a href="https://developer.overheid.nl/communities/kennisplatform-apis/#api-strategie">a set of distinct documents</a>.</p>
 <table>
@@ -1167,19 +1158,184 @@ body:has(input[name=color-scheme][value=dark]:checked) .hljs{
 <p>When requesting information, for example about cadastral parcels, users do not necessarily require the geometry, even if they used a spatial filter. A name or parcel ID may be sufficient.</p>
 <div class="note" role="note" id="issue-container-generatedID"><div role="heading" class="note-title marker" id="h-note" aria-level="3"><span>Note</span></div><aside class="">
 The Geospatial Module is focused on JSON-based encoding of data. However, consider also supporting <code>text/html</code>, as recommended in OGC API Features [<cite><a class="bibref" data-link-type="biblio" href="#bib-ogcapi-features-1" title="OGC API - Features - Part 1: Core">ogcapi-features-1</a></cite>]. Sharing data on the Web should include publication in HTML, as this allows discovery of the data through common search engines as well as viewing the data directly in a browser.
-</aside></div><section id="geojson"><div class="header-wrapper"><h3 id="x2-1-geojson"><bdi class="secno">2.1 </bdi>GeoJSON</h3><a class="self-link" href="#geojson" aria-label="Permalink for Section 2.1"></a></div>
-<p>[<cite><a class="bibref" data-link-type="biblio" href="#bib-rfc7946" title="The GeoJSON Format">RFC7946</a></cite>] describes the GeoJSON format, including a convention for describing 2D geometric objects in CRS84 (OGC:CRS84). In the Geospatial module of the API strategy we adopt the GeoJSON conventions for describing geometry objects. The convention is extended to allow alternative projections.
-The GeoJSON conventions and extensions described in this module apply to both geometry passed in input parameters and responses.</p>
-<div class="note" role="note" id="issue-container-generatedID-0"><div role="heading" class="note-title marker" id="h-note-0" aria-level="4"><span>Note</span></div><aside class="">
-GeoJSON does not cover all use cases. For example, it is not possible to store circular arc geometries or solids in GeoJSON. In such cases, there are several valid options:<ul>
-<li>Use alternative standardized formats for geospatial data, such as <a href="https://www.w3.org/TR/sdw-bp/#dfn-well-known-text-(wkt)">WKT</a> or its binary equivalent WKB; GML [iso-19136-2007]; or in future <a href="https://docs.ogc.org/DRAFTS/21-045.html">OGC JSON-FG</a> (currently a draft standard).</li>
-<li>When supporting GML, do this according to OGC API Features <a href="https://docs.ogc.org/is/17-069r3/17-069r3.html#_requirements_class_geography_markup_language_gml_simple_features_profile_level_0">Requirements class 8.4</a> for GML Simple Features level 0, or <a href="https://docs.ogc.org/is/17-069r3/17-069r3.html#_requirements_class_geography_markup_language_gml_simple_features_profile_level_2">Requirements class 8.4</a> for GML Simple Features level 2.</li>
-<li>Use a workaround, e.g. convert circular lines / arcs to regular linestrings.</li>
-</ul>
-</aside></div><p>Example of embedding WKT in a JSON object using the following definition for a JSON object:</p>
+</aside></div><section id="encoding"><div class="header-wrapper"><h3 id="x2-1-encoding"><bdi class="secno">2.1 </bdi>Encoding</h3><a class="self-link" href="#encoding" aria-label="Permalink for Section 2.1"></a></div>
+<p>The Core requirements class of the OGC API Features standard includes recommendations to support HTML and GeoJSON as encodings, where practical.
+The supported encoding should be indicated in the link section of the the collection/items and collection/items/{featuresId} endpoint.</p>
+<p>Below you find an example of such a link section for GeoJSON and JSON-FG:</p>
   <div class="example" id="example-1">
         <div class="marker">
     <a class="self-link" href="#example-1">Example<bdi> 1</bdi></a>
+  </div> <pre aria-busy="false"><code class="hljs json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"links"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+    <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"href"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">".../items?f=json"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"rel"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"alternate"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"application/geo+json"</span>
+    <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"href"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">".../items?f=jsonfg"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"rel"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"alternate"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"application/fg+json"</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">]</span>
+<span class="hljs-punctuation">}</span></code></pre>
+      </div><p>In addition, you must also include the same information in the OpenAPI definition via the content sections of responses.
+The supported encodings should also be mentioned in the corresponding conformance.</p>
+<section id="geojson"><div class="header-wrapper"><h4 id="x2-1-1-geojson"><bdi class="secno">2.1.1 </bdi>GeoJSON</h4><a class="self-link" href="#geojson" aria-label="Permalink for Section 2.1.1"></a></div>
+<p>[<cite><a class="bibref" data-link-type="biblio" href="#bib-rfc7946" title="The GeoJSON Format">RFC7946</a></cite>] describes the GeoJSON format, including a convention for describing 2D geometric objects in CRS84 (OGC:CRS84). In the Geospatial module of the API strategy we adopt the GeoJSON conventions for describing geometry objects. The convention is extended to allow alternative projections.
+The GeoJSON conventions and extensions described in this module apply to both geometry passed in input parameters and responses.</p>
+<aside class="example" id="example-2"><div class="marker">
+    <a class="self-link" href="#example-2">Example<bdi> 2</bdi></a>
+  </div>
+Point feature example in GeoJSON encoding
+<pre aria-busy="false"><code class="hljs http"><span class="hljs-meta">HTTP/1.1</span> <span class="hljs-number">200</span> OK
+<span class="hljs-attribute">Content-Type</span><span class="hljs-punctuation">: </span>application/geo+json
+
+<span class="language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"FeatureCollection"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"features"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+    <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Feature"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"id"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"0308100000022041"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"geometry"</span><span class="hljs-punctuation">:</span>  <span class="hljs-punctuation">{</span>
+        <span class="hljs-attr">"type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Point"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"coordinates"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-number">5.2795</span><span class="hljs-punctuation">,</span><span class="hljs-number">52.1933</span><span class="hljs-punctuation">]</span>
+      <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"properties"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+        <span class="hljs-attr">"naam"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Paleis Soestdijk"</span>
+      <span class="hljs-punctuation">}</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">]</span>
+<span class="hljs-punctuation">}</span></span></code></pre><p></p>
+</aside><p>GeoJSON does not cover all use cases. For example, it is not possible to store circular arc geometries or solids in GeoJSON. In such cases, there are several valid options:</p>
+<ul>
+<li>Use alternative standardized formats for geospatial data, such as:  <ul>
+<li><a href="https://docs.ogc.org/is/21-045r1/21-045r1.html">OGC JSON-FG</a> as preferred alternative</li>
+<li><a href="https://docs.ogc.org/is/07-036r1/07-036r1/pdf">GML</a></li>
+<li><a href="https://www.w3.org/TR/sdw-bp/#dfn-well-known-text-(wkt)">WKT</a> or its binary equivalent WKB</li>
+</ul>
+</li>
+<li>Use a workaround, e.g. convert circular lines / arcs to regular linestrings.</li>
+</ul>
+</section><section id="json-fg"><div class="header-wrapper"><h4 id="x2-1-2-json-fg"><bdi class="secno">2.1.2 </bdi>JSON-FG</h4><a class="self-link" href="#json-fg" aria-label="Permalink for Section 2.1.2"></a></div>
+<p>JSON-FG files are also valid GeoJSON files. Elements have simply been added so that the GeoJSON elements do not interfere when JSON-FG's additional functionality is utilized.
+JSON-FG offers the following additional capabilities beyond those of GeoJSON:</p>
+<ol>
+<li>Coordinate reference systems other than WGS 84;</li>
+<li>Temporal data via a timestamp or interval;</li>
+<li>3D capabilities via four new data types:<ul>
+<li>Polyhedron (composed of faces)</li>
+<li>MultiPolyhedron</li>
+<li>Prism (base geometry with 'height from' and 'height to' as additional attributes; similar to 2.5D)</li>
+<li>MultiPrism</li>
+</ul>
+</li>
+<li>Use of arcs via five new data types:<ul>
+<li>CircularString</li>
+<li>CompoundCurve</li>
+<li>CurvePolygon</li>
+<li>MultiCurve</li>
+<li>MultiSurface</li>
+</ul>
+</li>
+<li>Linear referencing using measures (e.g., indicating a location along a linear feature like a highway using hectometer markers).</li>
+<li>Specification of the feature type and its associated schema. This enables the automatic assignment of a map layer in a viewer based on the feature type. It also allows multiple featuretypes to be included in a single file.</li>
+</ol>
+<p>If one or more of these capabilities are applicable, JSON-FG is a recommended encoding.</p>
+<aside class="example" id="example-3"><div class="marker">
+    <a class="self-link" href="#example-3">Example<bdi> 3</bdi></a>
+  </div>
+Same point feature as in previous example but now in JSON-FG encoding with extra elements
+
+
+<pre aria-busy="false"><code class="hljs http"><span class="hljs-meta">HTTP/1.1</span> <span class="hljs-number">200</span> OK
+<span class="hljs-attribute">Content-Type</span><span class="hljs-punctuation">: </span>application/fg+json
+
+<span class="language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"FeatureCollection"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"timeStamp"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"2026-06-25T13:03:30Z"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"coordRefSys"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"http://www.opengis.net/def/crs/EPSG/0/7415"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"conformsTo"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+    <span class="hljs-string">"http://www.opengis.net/spec/json-fg-1/1.0/conf/core"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-string">"http://www.opengis.net/spec/json-fg-1/1.0/conf/types-schemas"</span>
+  <span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"features"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+    <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Feature"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"id"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"0308100000022041"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"featureType"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Gebouw"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"time"</span><span class="hljs-punctuation">:</span> <span class="hljs-literal"><span class="hljs-keyword">null</span></span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"place"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+        <span class="hljs-attr">"type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Point"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"coordinates"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-number">147636</span><span class="hljs-punctuation">,</span> <span class="hljs-number">467248</span><span class="hljs-punctuation">,</span> <span class="hljs-number">5</span><span class="hljs-punctuation">]</span>
+      <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"geometry"</span><span class="hljs-punctuation">:</span>  <span class="hljs-punctuation">{</span>
+        <span class="hljs-attr">"type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Point"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"coordinates"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-number">5.2795</span><span class="hljs-punctuation">,</span> <span class="hljs-number">52.1933</span><span class="hljs-punctuation">]</span>
+      <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"properties"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+        <span class="hljs-attr">"naam"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Paleis Soestdijk"</span>
+      <span class="hljs-punctuation">}</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">]</span>
+<span class="hljs-punctuation">}</span></span></code></pre><p></p>
+
+</aside><p>If the time element is used, it is not clear which time type it concerns. Therefore it is recommended to use an extra element in the endpoint of the collections to indicate the used time type.  </p>
+  <div class="example" id="example-4">
+        <div class="marker">
+    <a class="self-link" href="#example-4">Example<bdi> 4</bdi></a>
+  </div> <pre aria-busy="false"><code class="hljs json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"timeType"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"validity"</span>
+<span class="hljs-punctuation">}</span></code></pre>
+      </div></section><section id="gml"><div class="header-wrapper"><h4 id="x2-1-3-gml"><bdi class="secno">2.1.3 </bdi>GML</h4><a class="self-link" href="#gml" aria-label="Permalink for Section 2.1.3"></a></div>
+<p>Geography Markup Language is also based on [iso-19136-2007].</p>
+<p>The most recent and officialy published GML-specification is:</p>
+<p>GML 3.3 <a href="https://docs.ogc.org/is/10-129r1/10-129r1/pdf">Extended Schemas and Encoding Rules</a></p>
+<p>Most Dutch geo-standards (like the NEN 3610-profiles) are still based on GML 3.2.2:</p>
+<p>GML 3.2.2 <a href="https://docs.ogc.org/is/07-036r1/07-036r1/pdf">Encoding Standard</a></p>
+<p>When supporting GML, do this according to OGC API Features <a href="https://docs.ogc.org/is/17-069r4/17-069r4.html#_requirements_class_geography_markup_language_gml_simple_features_profile_level_0">Requirements class 8.4</a> for GML Simple Features level 0, or <a href="https://docs.ogc.org/is/17-069r4/17-069r4.html#_requirements_class_geography_markup_language_gml_simple_features_profile_level_2">Requirements class 8.4</a> for GML Simple Features level 2.</p>
+<p>Same point feature as in previous example but now in GML</p>
+<pre aria-busy="false"><code class="hljs http"><span class="hljs-meta">HTTP/1.1</span> <span class="hljs-number">200</span> OK
+<span class="hljs-attribute">Content-type</span><span class="hljs-punctuation">: </span>application/xml; version=3.2
+
+<span class="language-xml"><span class="hljs-meta">&lt;?xml version=<span class="hljs-string">"1.0"</span> encoding=<span class="hljs-string">"UTF-8"</span>?&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">gml:FeatureCollection</span>
+    <span class="hljs-attr">xmlns:gml</span>=<span class="hljs-string">"http://www.opengis.net/gml/3.2"</span>
+    <span class="hljs-attr">xmlns:app</span>=<span class="hljs-string">"http://example.org/gebouw"</span>
+    <span class="hljs-attr">xmlns:xsi</span>=<span class="hljs-string">"http://www.w3.org/2001/XMLSchema-instance"</span>
+    <span class="hljs-attr">gml:id</span>=<span class="hljs-string">"fc-1"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">gml:metaDataProperty</span>&gt;</span>
+        <span class="hljs-tag">&lt;<span class="hljs-name">app:CollectionMetadata</span>&gt;</span>
+            <span class="hljs-tag">&lt;<span class="hljs-name">app:timeStamp</span>&gt;</span>2026-06-25T13:03:30Z<span class="hljs-tag">&lt;/<span class="hljs-name">app:timeStamp</span>&gt;</span>
+        <span class="hljs-tag">&lt;/<span class="hljs-name">app:CollectionMetadata</span>&gt;</span>
+    <span class="hljs-tag">&lt;/<span class="hljs-name">gml:metaDataProperty</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">gml:featureMember</span>&gt;</span>
+        <span class="hljs-tag">&lt;<span class="hljs-name">app:Gebouw</span> <span class="hljs-attr">gml:id</span>=<span class="hljs-string">"0308100000022041"</span>&gt;</span>
+            <span class="hljs-tag">&lt;<span class="hljs-name">app:geometry</span>&gt;</span>
+                <span class="hljs-tag">&lt;<span class="hljs-name">gml:Point</span>
+                    <span class="hljs-attr">gml:id</span>=<span class="hljs-string">"geometry-0308100000022041"</span>
+                    <span class="hljs-attr">srsName</span>=<span class="hljs-string">"http://www.opengis.net/def/crs/EPSG/0/7415"</span>
+                    <span class="hljs-attr">srsDimension</span>=<span class="hljs-string">"3"</span>&gt;</span>
+                    <span class="hljs-tag">&lt;<span class="hljs-name">gml:pos</span>&gt;</span>147636 467248 5<span class="hljs-tag">&lt;/<span class="hljs-name">gml:pos</span>&gt;</span>
+                <span class="hljs-tag">&lt;/<span class="hljs-name">gml:Point</span>&gt;</span>
+            <span class="hljs-tag">&lt;/<span class="hljs-name">app:geometry</span>&gt;</span>
+            <span class="hljs-tag">&lt;<span class="hljs-name">app:geometry2</span>&gt;</span>
+                <span class="hljs-tag">&lt;<span class="hljs-name">gml:Point</span>
+                    <span class="hljs-attr">gml:id</span>=<span class="hljs-string">"geometry2-0308100000022041"</span>
+                    <span class="hljs-attr">srsName</span>=<span class="hljs-string">"http://www.opengis.net/def/crs/OGC/1.3/CRS84"</span>
+                    <span class="hljs-attr">srsDimension</span>=<span class="hljs-string">"2"</span>&gt;</span>
+                    <span class="hljs-tag">&lt;<span class="hljs-name">gml:pos</span>&gt;</span>5.2795 52.1933<span class="hljs-tag">&lt;/<span class="hljs-name">gml:pos</span>&gt;</span>
+                <span class="hljs-tag">&lt;/<span class="hljs-name">gml:Point</span>&gt;</span>
+            <span class="hljs-tag">&lt;/<span class="hljs-name">app:geometry2</span>&gt;</span>
+            <span class="hljs-tag">&lt;<span class="hljs-name">app:naam</span>&gt;</span>Paleis Soestdijk<span class="hljs-tag">&lt;/<span class="hljs-name">app:naam</span>&gt;</span>
+        <span class="hljs-tag">&lt;/<span class="hljs-name">app:Gebouw</span>&gt;</span>
+    <span class="hljs-tag">&lt;/<span class="hljs-name">gml:featureMember</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">gml:FeatureCollection</span>&gt;</span></span></code></pre></section><section id="wkt-wkb"><div class="header-wrapper"><h4 id="x2-1-4-wkt-wkb"><bdi class="secno">2.1.4 </bdi>WKT/WKB</h4><a class="self-link" href="#wkt-wkb" aria-label="Permalink for Section 2.1.4"></a></div>
+<p>You can embed the Well Known Text format inside a JSON geometry element. This can either be Ascii (WKT) or binary (WKB).</p>
+<p>Below you find a JSON-schema example of embedding **WKT** in a JSON object using the following definition for a JSON object:</p>
+  <div class="example" id="example-5">
+        <div class="marker">
+    <a class="self-link" href="#example-5">Example<bdi> 5</bdi></a>
   </div> <pre aria-busy="false"><code class="hljs yaml"><span class="hljs-attr">building:</span>
   <span class="hljs-attr">type:</span> <span class="hljs-string">object</span>
   <span class="hljs-attr">required:</span>
@@ -1189,19 +1345,19 @@ GeoJSON does not cover all use cases. For example, it is not possible to store c
       <span class="hljs-attr">type:</span> <span class="hljs-string">string</span>
       <span class="hljs-attr">format:</span> <span class="hljs-string">wkt</span></code></pre>
       </div>
-<p>Sample response:</p>
-  <div class="example" id="example-2">
+<p>Corresponding sample response:</p>
+  <div class="example" id="example-6">
         <div class="marker">
-    <a class="self-link" href="#example-2">Example<bdi> 2</bdi></a>
+    <a class="self-link" href="#example-6">Example<bdi> 6</bdi></a>
   </div> <pre aria-busy="false"><code class="hljs json"><span class="hljs-punctuation">{</span>
   <span class="hljs-attr">"building"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
     <span class="hljs-attr">"geometry"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"POLYGON Z((194174.445 465873.676 0, 194174.452 465872.291 0, 194158.154 465872.213 0, 194158.226 465856.695 0, 194223.89 465856.969 0, 194223.821 465872.48 0, 194207.529 465872.415 0, 194207.505 465882.528 0, 194207.498 465883.902 0, 194223.799 465883.967 0, 194223.732 465899.48 0, 194216.55 465899.45 0, 194215.15 465899.445 0, 194213.85 465899.439 0, 194158.068 465899.211 0, 194158.148 465883.685 0, 194174.42 465883.767 0, 194174.445 465873.676 0))"</span>
   <span class="hljs-punctuation">}</span>
 <span class="hljs-punctuation">}</span></code></pre>
-      </div><p>Example of embedding WKB in a JSON object using the following definition for a JSON object:</p>
-  <div class="example" id="example-3">
+      </div><p>Below you find a JSON-schema example of embedding **WKB** in a JSON object using the following definition for a JSON object:</p>
+  <div class="example" id="example-7">
         <div class="marker">
-    <a class="self-link" href="#example-3">Example<bdi> 3</bdi></a>
+    <a class="self-link" href="#example-7">Example<bdi> 7</bdi></a>
   </div> <pre aria-busy="false"><code class="hljs yaml"><span class="hljs-attr">building:</span>
   <span class="hljs-attr">type:</span> <span class="hljs-string">object</span>
   <span class="hljs-attr">required:</span>
@@ -1211,16 +1367,16 @@ GeoJSON does not cover all use cases. For example, it is not possible to store c
       <span class="hljs-attr">type:</span> <span class="hljs-string">string</span>
       <span class="hljs-attr">format:</span> <span class="hljs-string">wkb</span></code></pre>
       </div>
-<p>Sample response:</p>
-  <div class="example" id="example-4">
+<p>Corresponding sample response:</p>
+  <div class="example" id="example-8">
         <div class="marker">
-    <a class="self-link" href="#example-4">Example<bdi> 4</bdi></a>
+    <a class="self-link" href="#example-8">Example<bdi> 8</bdi></a>
   </div> <pre aria-busy="false"><code class="hljs json"><span class="hljs-punctuation">{</span>
   <span class="hljs-attr">"building"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
     <span class="hljs-attr">"geometry"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"01030000A0F71C00000100000012000000F6285C8FF3B30741105839B4466F1C4100000000000000000E2DB29DF3B307416DE7FB29416F1C4100000000000000001D5A643B71B3074108AC1CDA406F1C4100000000000000008716D9CE71B307417B14AEC7026F1C410000000000000000EC51B81E7FB50741378941E0036F1C410000000000000000B07268917EB50741B81E85EB416F1C4100000000000000001D5A643BFCB407418FC2F5A8416F1C410000000000000000A4703D0AFCB407413108AC1C6A6F1C4100000000000000008B6CE7FBFBB4074154E3A59B6F6F1C410000000000000000AC1C5A647EB507417D3F35DE6F6F1C410000000000000000E5D022DB7DB50741B81E85EBAD6F1C4100000000000000006666666644B50741CDCCCCCCAD6F1C4100000000000000003333333339B507417B14AEC7AD6F1C410000000000000000CDCCCCCC2EB507414C3789C1AD6F1C4100000000000000008195438B70B307414E6210D8AC6F1C410000000000000000BE9F1A2F71B30741D7A370BD6E6F1C410000000000000000C3F5285CF3B30741B07268116F6F1C410000000000000000F6285C8FF3B30741105839B4466F1C410000000000000000"</span>
   <span class="hljs-punctuation">}</span>
 <span class="hljs-punctuation">}</span></code></pre>
-      </div></section><section id="call-requests"><div class="header-wrapper"><h3 id="x2-2-call-requests"><bdi class="secno">2.2 </bdi>Call (requests)</h3><a class="self-link" href="#call-requests" aria-label="Permalink for Section 2.2"></a></div>
+      </div></section></section><section id="call-requests"><div class="header-wrapper"><h3 id="x2-2-call-requests"><bdi class="secno">2.2 </bdi>Call (requests)</h3><a class="self-link" href="#call-requests" aria-label="Permalink for Section 2.2"></a></div>
 <p>A simple spatial filter can be supplied as a bounding box. This is a common way of filtering spatial data and can be supplied as a parameter. We adopt the OGC API Features [<cite><a class="bibref" data-link-type="biblio" href="#bib-ogcapi-features-1" title="OGC API - Features - Part 1: Core">ogcapi-features-1</a></cite>] bounding box parameter:</p>
 <div class="rule" id="/geo/bbox-query-parameter" data-type="technical"><div title="This is a technical design rule and hence should be tested automatically." class="flag">technical</div>
   <p class="rulelab"><a href="#/geo/bbox-query-parameter">/geo/bbox-query-parameter</a>: Supply a simple spatial filter as a bounding box parameter</p>
@@ -1228,12 +1384,12 @@ GeoJSON does not cover all use cases. For example, it is not possible to store c
     <dt>Statement</dt>
     <dd>
       Support the <a href="https://docs.ogc.org/is/17-069r4/17-069r4.html#_parameter_bbox">OGC API Features part 1 <code>bbox</code> query parameter</a> in conformance to the standard.<p></p>
-      <aside class="example" id="example-5"><div class="marker">
-    <a class="self-link" href="#example-5">Example<bdi> 5</bdi></a>
+      <aside class="example" id="example-9"><div class="marker">
+    <a class="self-link" href="#example-9">Example<bdi> 9</bdi></a>
   </div>
         <code>GET /api/v1/buildings?bbox=5.4,52.1,5.5,53.2</code>
       </aside>
-      <div class="note" role="note" id="issue-container-generatedID-1"><div role="heading" class="note-title marker" id="h-note-1" aria-level="4"><span>Note</span></div><div class="">Note that if a resource contains multiple geometries, it is up to the provider to decide if geometries of type single geometry or type multiple geometry are returned and that the provider shall clearly document this behavior.</div></div>
+      <div class="note" role="note" id="issue-container-generatedID-0"><div role="heading" class="note-title marker" id="h-note-0" aria-level="4"><span>Note</span></div><div class="">Note that if a resource contains multiple geometries, it is up to the provider to decide if geometries of type single geometry or type multiple geometry are returned and that the provider shall clearly document this behavior.</div></div>
     </dd>
     <dt>Rationale</dt>
     <dd>
@@ -1251,9 +1407,9 @@ GeoJSON does not cover all use cases. For example, it is not possible to store c
       </ol>
     </dd>
   </dl>
-</div><div class="note" role="note" id="issue-container-generatedID-2"><div role="heading" class="note-title marker" id="h-note-2" aria-level="4"><span>Note</span></div><aside class="">
+</div><div class="note" role="note" id="issue-container-generatedID-1"><div role="heading" class="note-title marker" id="h-note-1" aria-level="4"><span>Note</span></div><aside class="">
 Spatial operations like <code>intersects</code> and <code>within</code> in combination with a filter geometry (e.g. <code>bbox</code>) or resource geometry containing long lines, may result in erroneous responses, since a straight line between two coordinates in a CRS is, depending on the CRS, not a straight line in reality. See the <a href="https://docs.geostandaarden.nl/crs/crs/#vormvastheid">explanation in the Handreiking CRS</a> (Dutch).
-</aside></div><div class="note" role="note" id="issue-container-generatedID-3"><div role="heading" class="note-title marker" id="h-note-3" aria-level="4"><span>Note</span></div><aside class="">
+</aside></div><div class="note" role="note" id="issue-container-generatedID-2"><div role="heading" class="note-title marker" id="h-note-2" aria-level="4"><span>Note</span></div><aside class="">
 Spatial filtering is an extensive topic. There are use cases for geospatial operators like <code>intersects</code> or <code>within</code>. Geospatial filters can be large and complex, which sometimes causes problems since <code>GET</code> may not have a payload (although supported by some clients).<p>More complex spatial filtering is not addressed in this module. A new API Design Rules module on filtering will address spatial as well as non-spatial filtering. [<cite><a class="bibref" data-link-type="biblio" href="#bib-ogcapi-features-3" title="OGC API - Features - Part 3: Filtering">ogcapi-features-3</a></cite>] will provide input for this.</p>
 <p>However, until the filtering module is written, the geospatial module retains rule <a href="#/geo/geometric-context">/geo/geometric-context</a> about dealing with results of a global spatial query. This rule may be moved to the filtering module at a later stage.</p>
 </aside></div><p><span name="api-38"></span></p>
@@ -1263,8 +1419,8 @@ Spatial filtering is an extensive topic. There are use cases for geospatial oper
     <dt>Statement</dt>
     <dd>
       In case of a global query <code>/api/v1/_search</code>, results should be placed in the relevant geometric context, because results from different <a href="https://gitdocumentatie.logius.nl/publicatie/api/adr/2.0.2/#resources">collections</a>, i.e. different sets of resources of the same type, are retrieved. Express the name of the collection to which the results belong in the singular form using the property <code>type</code>. For example:
-      <aside class="example" id="example-6"><div class="marker">
-    <a class="self-link" href="#example-6">Example<bdi> 6</bdi></a>
+      <aside class="example" id="example-10"><div class="marker">
+    <a class="self-link" href="#example-10">Example<bdi> 10</bdi></a>
   </div>
         <pre><code class="json hljs" aria-busy="false">
 <span class="hljs-comment">// POST /api/v1/_search:</span>
@@ -1272,26 +1428,14 @@ Spatial filtering is an extensive topic. There are use cases for geospatial oper
   <span class="hljs-attr">"currentPage"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">1</span><span class="hljs-punctuation">,</span>
   <span class="hljs-attr">"nextPage"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">2</span><span class="hljs-punctuation">,</span>
   <span class="hljs-attr">"pageSize"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">10</span><span class="hljs-punctuation">,</span>
-  <span class="hljs-attr">"_embedded"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
-    <span class="hljs-attr">"items"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
-      <span class="hljs-punctuation">{</span>
-        <span class="hljs-attr">"type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"enkelbestemming"</span><span class="hljs-punctuation">,</span>
-        <span class="hljs-attr">"_links"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
-          <span class="hljs-attr">"self"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
-            <span class="hljs-attr">"href"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"https://api.example.org/v1/enkelbestemmingen/1234"</span>
-          <span class="hljs-punctuation">}</span>
-        <span class="hljs-punctuation">}</span>
-      <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
-      <span class="hljs-punctuation">{</span>
-        <span class="hljs-attr">"type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"dubbelbestemming"</span><span class="hljs-punctuation">,</span>
-        <span class="hljs-attr">"_links"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
-          <span class="hljs-attr">"self"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
-            <span class="hljs-attr">"href"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"https://api.example.org/v1/dubbelbestemmingen/8765"</span>
-          <span class="hljs-punctuation">}</span>
-        <span class="hljs-punctuation">}</span>
-      <span class="hljs-punctuation">}</span>
-    <span class="hljs-punctuation">]</span>
-  <span class="hljs-punctuation">}</span>
+  <span class="hljs-attr">"items"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+    <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"enkelbestemming"</span>
+    <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"dubbelbestemming"</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">]</span>
 <span class="hljs-punctuation">}</span>
         </code></pre>
       </aside>
@@ -1312,12 +1456,12 @@ Spatial filtering is an extensive topic. There are use cases for geospatial oper
     <dt>Statement</dt>
     <dd>
       For representing geometric information in an API, use the convention for describing geometry as defined in the GeoJSON format [<cite><a class="bibref" data-link-type="biblio" href="#bib-rfc7946" title="The GeoJSON Format">RFC7946</a></cite>]. Support GeoJSON as described in <a href="https://docs.ogc.org/DRAFTS/20-002r1.html">OGC API Features part 4</a>, but note that this standard is still in development.
-      <aside class="example" id="example-7"><div class="marker">
-    <a class="self-link" href="#example-7">Example<bdi> 7</bdi></a>
+      <aside class="example" id="example-11"><div class="marker">
+    <a class="self-link" href="#example-11">Example<bdi> 11</bdi></a>
   </div>
         POST feature
         <pre><code class="json hljs" aria-busy="false">
-<span class="hljs-comment">// POST /collections/gebouwen/items   HTTP/1.1</span>
+<span class="hljs-comment">// POST /collections/gebouw/items   HTTP/1.1</span>
 <span class="hljs-comment">// Content-Type: application/geo+json</span>
 <span class="hljs-punctuation">{</span>
   <span class="hljs-attr">"type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Feature"</span><span class="hljs-punctuation">,</span>
@@ -1332,8 +1476,8 @@ Spatial filtering is an extensive topic. There are use cases for geospatial oper
 <span class="hljs-punctuation">}</span>
         </code></pre>
       </aside>
-      <aside class="example" id="example-8"><div class="marker">
-    <a class="self-link" href="#example-8">Example<bdi> 8</bdi></a>
+      <aside class="example" id="example-12"><div class="marker">
+    <a class="self-link" href="#example-12">Example<bdi> 12</bdi></a>
   </div>
         POST feature collection
         <pre><code class="json hljs" aria-busy="false">
@@ -1375,12 +1519,12 @@ In case a collection of resources is embedded in the request resource, the name 
     <dt>Statement</dt>
     <dd>
       When a JSON (<code>application/json</code>) request contains a geometry, represent it in the same way as the <code>Geometry</code> object of GeoJSON.
-      <aside class="example" id="example-9"><div class="marker">
-    <a class="self-link" href="#example-9">Example<bdi> 9</bdi></a>
+      <aside class="example" id="example-13"><div class="marker">
+    <a class="self-link" href="#example-13">Example<bdi> 13</bdi></a>
   </div>
         POST resource containing geometry
         <pre><code class="json hljs" aria-busy="false">
-<span class="hljs-comment">// POST /collections/gebouwen/items   HTTP/1.1</span>
+<span class="hljs-comment">// POST /collections/gebouw/items   HTTP/1.1</span>
 <span class="hljs-comment">// Content-Type: application/json</span>
 <span class="hljs-punctuation">{</span>
   <span class="hljs-attr">"naam"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Paleis Soestdijk"</span><span class="hljs-punctuation">,</span>
@@ -1391,12 +1535,12 @@ In case a collection of resources is embedded in the request resource, the name 
 <span class="hljs-punctuation">}</span>
         </code></pre>
       </aside>
-      <aside class="example" id="example-10"><div class="marker">
-    <a class="self-link" href="#example-10">Example<bdi> 10</bdi></a>
+      <aside class="example" id="example-14"><div class="marker">
+    <a class="self-link" href="#example-14">Example<bdi> 14</bdi></a>
   </div>
         POST resource containing geometry collection
         <pre><code class="json hljs" aria-busy="false">
-<span class="hljs-comment">// POST /collections/gebouwen/items   HTTP/1.1</span>
+<span class="hljs-comment">// POST /collections/gebouw/items   HTTP/1.1</span>
 <span class="hljs-comment">// Content-Type: application/json</span>
 <span class="hljs-punctuation">{</span>
   <span class="hljs-attr">"naam"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Paleis Soestdijk"</span><span class="hljs-punctuation">,</span>
@@ -1430,12 +1574,12 @@ In case a collection of resources is embedded in the request resource, the name 
     <dt>Statement</dt>
     <dd>
       For representing 2D geometric information in an API response, use the convention for describing geometry as defined in the GeoJSON format [<cite><a class="bibref" data-link-type="biblio" href="#bib-rfc7946" title="The GeoJSON Format">RFC7946</a></cite>]. Support GeoJSON as described in OGC API Features <a href="https://docs.ogc.org/is/17-069r3/17-069r3.html#_requirements_class_geojson">Requirements class 8.3</a> [<cite><a class="bibref" data-link-type="biblio" href="#bib-ogcapi-features-1" title="OGC API - Features - Part 1: Core">ogcapi-features-1</a></cite>].
-      <aside class="example" id="example-11"><div class="marker">
-    <a class="self-link" href="#example-11">Example<bdi> 11</bdi></a>
+      <aside class="example" id="example-15"><div class="marker">
+    <a class="self-link" href="#example-15">Example<bdi> 15</bdi></a>
   </div>
         Feature
         <pre><code class="json hljs" aria-busy="false">
-<span class="hljs-comment">// GET /collections/gebouwen/items/0308100000022041   HTTP 1.1</span>
+<span class="hljs-comment">// GET /collections/gebouw/items/0308100000022041   HTTP 1.1</span>
 <span class="hljs-comment">// Content-type: application/geo+json</span>
 <span class="hljs-punctuation">{</span>
   <span class="hljs-attr">"type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Feature"</span><span class="hljs-punctuation">,</span>
@@ -1450,18 +1594,18 @@ In case a collection of resources is embedded in the request resource, the name 
   <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
   <span class="hljs-attr">"links"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
     <span class="hljs-punctuation">{</span>
-      <span class="hljs-attr">"self"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"/collections/gebouwen/items/0308100000022041"</span>
+      <span class="hljs-attr">"self"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"/collections/gebouw/items/0308100000022041"</span>
     <span class="hljs-punctuation">}</span>
   <span class="hljs-punctuation">]</span>
 <span class="hljs-punctuation">}</span>
         </code></pre>
       </aside>
-      <aside class="example" id="example-12"><div class="marker">
-    <a class="self-link" href="#example-12">Example<bdi> 12</bdi></a>
+      <aside class="example" id="example-16"><div class="marker">
+    <a class="self-link" href="#example-16">Example<bdi> 16</bdi></a>
   </div>
         Feature collection
         <pre><code class="json hljs" aria-busy="false">
-<span class="hljs-comment">// GET /collections/gebouwen   HTTP 1.1</span>
+<span class="hljs-comment">// GET /collections/gebouw   HTTP 1.1</span>
 <span class="hljs-comment">// Content-type: application/geo+json</span>
 <span class="hljs-punctuation">{</span>
   <span class="hljs-attr">"type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"FeatureCollection"</span><span class="hljs-punctuation">,</span>
@@ -1479,7 +1623,7 @@ In case a collection of resources is embedded in the request resource, the name 
       <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
       <span class="hljs-attr">"links"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
         <span class="hljs-punctuation">{</span>
-          <span class="hljs-attr">"self"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"/collections/gebouwen/0308100000022041"</span>
+          <span class="hljs-attr">"self"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"/collections/gebouw/0308100000022041"</span>
         <span class="hljs-punctuation">}</span>
       <span class="hljs-punctuation">]</span>
     <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
@@ -1491,7 +1635,7 @@ In case a collection of resources is embedded in the request resource, the name 
   <span class="hljs-attr">"numberReturned"</span> <span class="hljs-punctuation">:</span> <span class="hljs-string">"1"</span><span class="hljs-punctuation">,</span>
   <span class="hljs-attr">"links"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
     <span class="hljs-punctuation">{</span>
-      <span class="hljs-attr">"self"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"/collections/gebouwen"</span>
+      <span class="hljs-attr">"self"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"/collections/gebouw"</span>
     <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
     <span class="hljs-punctuation">{</span>
       <span class="hljs-attr">"next"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">""</span>
@@ -1500,7 +1644,7 @@ In case a collection of resources is embedded in the request resource, the name 
 <span class="hljs-punctuation">}</span>
         </code></pre>
       </aside>
-      <div class="note" role="note" id="issue-container-generatedID-4"><div role="heading" class="note-title marker" id="h-note-4" aria-level="4"><span>Note</span></div><div class="">
+      <div class="note" role="note" id="issue-container-generatedID-3"><div role="heading" class="note-title marker" id="h-note-3" aria-level="4"><span>Note</span></div><div class="">
         <li>The resources' properties (e.g. <code>naam</code>) are passed in the properties object. Depending on the implemented filter capabilities the properties object may contain all or a selection of the resources' properties.</li>
         <li>The OGC API Features specification provides the possibility to add an array of links to a feature and feature collection, which may contain a self link and in case of a feature collection may contain navigation links</li>
       </div></div>
@@ -1547,35 +1691,28 @@ In case a collection of resources is returned, the name of the array containing 
     <dt>Statement</dt>
     <dd>
       When a JSON (<code>application/json</code>) response contains a geometry, represent it in the same way as the <code>Geometry</code> object of GeoJSON.
-      <aside class="example" id="example-13"><div class="marker">
-    <a class="self-link" href="#example-13">Example<bdi> 13</bdi></a>
+      <aside class="example" id="example-17"><div class="marker">
+    <a class="self-link" href="#example-17">Example<bdi> 17</bdi></a>
   </div>
         Resource containing geometry
         <pre><code class="json hljs" aria-busy="false">
 <span class="hljs-comment">// GET /gebouwen/0308100000022041   HTTP 1.1</span>
-<span class="hljs-comment">// Content-type: application/hal+json</span>
 <span class="hljs-punctuation">{</span>
   <span class="hljs-attr">"identificatie"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"0308100000022041"</span><span class="hljs-punctuation">,</span>
   <span class="hljs-attr">"naam"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Paleis Soestdijk"</span><span class="hljs-punctuation">,</span>
   <span class="hljs-attr">"geometrie"</span><span class="hljs-punctuation">:</span>  <span class="hljs-punctuation">{</span>
     <span class="hljs-attr">"type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Point"</span><span class="hljs-punctuation">,</span>
     <span class="hljs-attr">"coordinates"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-number">5.2795</span><span class="hljs-punctuation">,</span><span class="hljs-number">52.1933</span><span class="hljs-punctuation">]</span>
-  <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
-  <span class="hljs-attr">"_links"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
-    <span class="hljs-punctuation">{</span>
-      <span class="hljs-attr">"self"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"/gebouwen/0308100000022041"</span>
-    <span class="hljs-punctuation">}</span>
   <span class="hljs-punctuation">}</span>
 <span class="hljs-punctuation">}</span>
         </code></pre>
       </aside>
-      <aside class="example" id="example-14"><div class="marker">
-    <a class="self-link" href="#example-14">Example<bdi> 14</bdi></a>
+      <aside class="example" id="example-18"><div class="marker">
+    <a class="self-link" href="#example-18">Example<bdi> 18</bdi></a>
   </div>
         Resource containing geometry collection
         <pre><code class="json hljs" aria-busy="false">
 <span class="hljs-comment">// GET /gebouwen/0308100000022041   HTTP 1.1</span>
-<span class="hljs-comment">// Content-type: application/hal+json</span>
 <span class="hljs-punctuation">{</span>
   <span class="hljs-attr">"identificatie"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"0308100000022041"</span><span class="hljs-punctuation">,</span>
   <span class="hljs-attr">"naam"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Paleis Soestdijk"</span><span class="hljs-punctuation">,</span>
@@ -1591,22 +1728,16 @@ In case a collection of resources is returned, the name of the array containing 
         <span class="hljs-attr">"coordinates"</span> <span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-comment">/* ... */</span><span class="hljs-punctuation">]</span>
       <span class="hljs-punctuation">}</span>
     <span class="hljs-punctuation">]</span>
-  <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
-  <span class="hljs-attr">"_links"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
-    <span class="hljs-punctuation">{</span>
-      <span class="hljs-attr">"self"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"/gebouwen/0308100000022041"</span>
-    <span class="hljs-punctuation">}</span>
   <span class="hljs-punctuation">}</span>
 <span class="hljs-punctuation">}</span>
         </code></pre>
       </aside>
-      <aside class="example" id="example-15"><div class="marker">
-    <a class="self-link" href="#example-15">Example<bdi> 15</bdi></a>
+      <aside class="example" id="example-19"><div class="marker">
+    <a class="self-link" href="#example-19">Example<bdi> 19</bdi></a>
   </div>
         Collection of resources containing geometry
         <pre><code class="json hljs" aria-busy="false">
 <span class="hljs-comment">// GET /gebouwen   HTTP 1.1</span>
-<span class="hljs-comment">// Content-type: application/hal+json</span>
 <span class="hljs-punctuation">{</span>
   <span class="hljs-attr">"gebouwen"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
     <span class="hljs-punctuation">{</span>
@@ -1616,26 +1747,12 @@ In case a collection of resources is returned, the name of the array containing 
         <span class="hljs-attr">"type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Point"</span><span class="hljs-punctuation">,</span>
         <span class="hljs-attr">"coordinates"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-number">5.2795</span><span class="hljs-punctuation">,</span><span class="hljs-number">52.1933</span><span class="hljs-punctuation">]</span>
       <span class="hljs-punctuation">}</span>
-      <span class="hljs-attr">"_links"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
-        <span class="hljs-punctuation">{</span>
-          <span class="hljs-attr">"self"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"/gebouwen/0308100000022041"</span>
-        <span class="hljs-punctuation">}</span>
-      <span class="hljs-punctuation">}</span>
     <span class="hljs-punctuation">}</span>
-  <span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span>
-  <span class="hljs-attr">"_links"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
-    <span class="hljs-punctuation">{</span>
-      <span class="hljs-attr">"self"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"/gebouwen"</span>
-    <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
-    <span class="hljs-punctuation">{</span>
-      <span class="hljs-attr">"next"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">""</span>
-    <span class="hljs-punctuation">}</span>
-  <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">]</span>
 <span class="hljs-punctuation">}</span>
         </code></pre>
       </aside>
-      <div class="note" role="note" id="issue-container-generatedID-5"><div role="heading" class="note-title marker" id="h-note-5" aria-level="4"><span>Note</span></div><p class="">The resource and resource collection may be [<cite><a class="bibref" data-link-type="biblio" href="#bib-hal" title="HAL - Hypertext Application Language">HAL</a></cite>] resources and therefore may contain a <code>_links</code> object. The <code>_links</code> object should contain a self link and in case of a collection also navigation links (e.g. first, next prev, last). In such cases the <code>application/hal+json</code> media type may be used.
-    </p></div></dd>
+    </dd>
     <dt>How to test</dt>
     <dd>
       Test case 1:
@@ -1696,7 +1813,7 @@ In case a collection of resources is returned, the name of the array containing 
 SRIDs may refer to different standards, for example EPSG Geodetic Parameter Dataset or Open Geospatial Consortium (OGC).</p>
 <p>CRSs may be grouped into ensemble CRSs, e.g. ETRS89 (EPSG:4258). The CRSs that are part of an ensemble CRS are called ensemble member CRSs or member CRSs that realize a ensemble CRS, e.g ETRF2000 (EPSG:9067) is a member of and realizes the ETRS89 (EPSG:4258) ensemble. When exchanging geometry an ensemble member CRS shall be used instead of an ensemble CRS when known and if accurate data is required. When transforming geometry from one CRS to another, use an ensemble member CRS (instead of an ensemble CRS) as input and output of coordinate transformation, when known and if accurate data is required.</p>
 <p>For a detailed description of CRSs see [<cite><a class="bibref" data-link-type="biblio" href="#bib-hr-crs" title="Handreiking Gebruik coördinaatreferentiesystemen bij uitwisseling en visualisatie van geo-informatie">hr-crs</a></cite>].</p>
-<div class="note" role="note" id="issue-container-generatedID-6"><div role="heading" class="note-title marker" id="h-note-6" aria-level="3"><span>Note</span></div><aside class="">In the geospatial module the abbreviation RD is used. RD refers to the "Stelsel van de Rijksdriehoeksmeting", this is the equivalent of EPSG code 28992 and EPSG name Amersfoort / RD New.</aside></div><section id="crs-discovery"><div class="header-wrapper"><h3 id="x3-1-crs-discovery"><bdi class="secno">3.1 </bdi>CRS discovery</h3><a class="self-link" href="#crs-discovery" aria-label="Permalink for Section 3.1"></a></div>
+<div class="note" role="note" id="issue-container-generatedID-4"><div role="heading" class="note-title marker" id="h-note-4" aria-level="3"><span>Note</span></div><aside class="">In the geospatial module the abbreviation RD is used. RD refers to the "Stelsel van de Rijksdriehoeksmeting", this is the equivalent of EPSG code 28992 and EPSG name Amersfoort / RD New.</aside></div><section id="crs-discovery"><div class="header-wrapper"><h3 id="x3-1-crs-discovery"><bdi class="secno">3.1 </bdi>CRS discovery</h3><a class="self-link" href="#crs-discovery" aria-label="Permalink for Section 3.1"></a></div>
 <p>A client shall be able to determine a list of CRSs supported by an API.</p>
 <div class="rule" id="/geo/crs-list" data-type="functional"><div title="This is a functional design rule and hence cannot be tested automatically." class="flag">functional</div>
   <p class="rulelab"><a href="#/geo/crs-list">/geo/crs-list</a>: Provide a list of all CRSs that are supported by the API</p>
@@ -1704,14 +1821,14 @@ SRIDs may refer to different standards, for example EPSG Geodetic Parameter Data
     <dt>Statement</dt>
     <dd>
       <p>If a REST API shall comply to the OGC API Features specification then the API must provide an endpoint to determine a list of supported CRSs.</p>
-      <aside class="example" id="example-16"><div class="marker">
-    <a class="self-link" href="#example-16">Example<bdi> 16</bdi></a>
+      <aside class="example" id="example-20"><div class="marker">
+    <a class="self-link" href="#example-20">Example<bdi> 20</bdi></a>
   </div>
         <code>GET /api/v1/collections</code>
       </aside>
       <p>If a REST API does not have to comply to the OGC API Features specification, e.g. when the API is used for administrative purposes, then the API shall also provide an endpoint to determine the supported CRSs.</p>
-      <aside class="example" id="example-17"><div class="marker">
-    <a class="self-link" href="#example-17">Example<bdi> 17</bdi></a>
+      <aside class="example" id="example-21"><div class="marker">
+    <a class="self-link" href="#example-21">Example<bdi> 21</bdi></a>
   </div>
         <code>GET /api/v1/crss</code>
       </aside>
@@ -1719,7 +1836,7 @@ SRIDs may refer to different standards, for example EPSG Geodetic Parameter Data
     <dt>Rationale</dt>
     <dd>
       <p>According to <a href="https://docs.opengeospatial.org/is/17-069r3/17-069r3.html#_collections_">OGC API Features - part 1 - 7.13. Feature collections</a> an OGC API Features API shall provide a GET operation on the <code>/collections</code> endpoint which returns a collections object.
-      </p><p>OGC API Features - part 2 - Coordinate Reference Systems by Reference [<cite><a class="bibref" data-link-type="biblio" href="#bib-ogcapi-features-2" title="OGC API - Features - Part 2: Coordinate Reference Systems by Reference">ogcapi-features-2</a></cite>] describes how to support different CRSs in your geospatial API. According to <a href="https://docs.ogc.org/is/18-058/18-058.html#crs-discovery">OGC API Features - part 2 - 6.2 Discovery</a> and in particular <a href="https://docs.ogc.org/is/18-058/18-058.html#_global_list_of_crs_identifiers">Global list of CRS identifiers</a>, a collections object provided by the API's <code>/collections</code> endpoint may contain a global list of supported CRSs by means of the <code>crs</code> property. This global CRS list applies to all feature collections delivered by the API, unless otherwise stated at a feature collection.
+      </p><p>OGC API Features - part 2 - Coordinate Reference Systems by Reference [<cite><a class="bibref" data-link-type="biblio" href="#bib-ogcapi-features-2" title="OGC API - Features - Part 2: Coordinate Reference Systems by Reference corrigendum">ogcapi-features-2</a></cite>] describes how to support different CRSs in your geospatial API. According to <a href="https://docs.ogc.org/is/18-058/18-058.html#crs-discovery">OGC API Features - part 2 - 6.2 Discovery</a> and in particular <a href="https://docs.ogc.org/is/18-058/18-058.html#_global_list_of_crs_identifiers">Global list of CRS identifiers</a>, a collections object provided by the API's <code>/collections</code> endpoint may contain a global list of supported CRSs by means of the <code>crs</code> property. This global CRS list applies to all feature collections delivered by the API, unless otherwise stated at a feature collection.
       </p><p>Each feature collection mentioned within the <code>collections</code> list may also contain a <code>crs</code> property if the set of supported CRSs differs from the global CRS list.
       If a feature collection supports exactly the same CRSs as mentioned in the global CRS list, then the <code>crs</code> property may be omitted.
       </p><p>If a feature collection supports additional CRSs compared to the global CRS list in the collections object, then a reference to the global CRS list <code>#/crs</code> may be added in the feature collection object and the URIs of the additional CRSs are added to the CRS list in the <code>crs</code> property of the feature collection.
@@ -1763,7 +1880,7 @@ SRIDs may refer to different standards, for example EPSG Geodetic Parameter Data
   </dl>
 </div></section><section id="crs-negotiation"><div class="header-wrapper"><h3 id="x3-2-crs-negotiation"><bdi class="secno">3.2 </bdi>CRS negotiation</h3><a class="self-link" href="#crs-negotiation" aria-label="Permalink for Section 3.2"></a></div>
 <p>The default CRS for GeoJSON and for OGC API Features is CRS84 (OGC:CRS84), this CRS uses the WGS 84 datum with an ellipsoidal coordinate system in the order longitude-latitude. This refers to an ensemble of global CRSs that can be applied world-wide. For accurate applications the use of the CRS84 ensemble is not suitable. For more information about coordinate reference systems, read the Geonovum guidelines on CRS [<cite><a class="bibref" data-link-type="biblio" href="#bib-hr-crs" title="Handreiking Gebruik coördinaatreferentiesystemen bij uitwisseling en visualisatie van geo-informatie">hr-crs</a></cite>].</p>
-<div class="note" role="note" id="issue-container-generatedID-7"><div role="heading" class="note-title marker" id="h-note-7" aria-level="4"><span>Note</span></div><aside class="">
+<div class="note" role="note" id="issue-container-generatedID-5"><div role="heading" class="note-title marker" id="h-note-5" aria-level="4"><span>Note</span></div><aside class="">
 When referring to a coordinate reference system using its code in the rest of this chapter, this is meant to refer to both the 2D and 3D variant of the system in question. E.g. when "RD" is mentioned, this should be taken to mean "RD or RDNAP"; when WGS 84 is mentioned, this should be taken to mean "CRS84 or CRS84h". Each variant has an identifier.
 </aside></div><div class="rule" id="/geo/default-crs" data-type="technical"><div title="This is a technical design rule and hence should be tested automatically." class="flag">technical</div>
   <p class="rulelab"><a href="#/geo/default-crs">/geo/default-crs</a>: Use CRS84 as the default coordinate reference system (CRS) in line with OGC API Features Requirement 10</p>
@@ -2058,9 +2175,9 @@ When referring to a coordinate reference system using its code in the rest of th
 <p>For a more extensive overview of CRSs see: <a href="https://docs.geostandaarden.nl/crs/crs/#bijlage-a-crs-overzicht-tabel">https://docs.geostandaarden.nl/crs/crs/#bijlage-a-crs-overzicht-tabel</a>.
 Note that the URI of each CRS contains a version number and that new versions may be released in future.
 Before using a URI verify if newer versions are available and use the latest version.</p>
-<div class="note" role="note" id="issue-container-generatedID-8"><div role="heading" class="note-title marker" id="h-note-8" aria-level="4"><span>Note</span></div><aside class="">
+<div class="note" role="note" id="issue-container-generatedID-6"><div role="heading" class="note-title marker" id="h-note-6" aria-level="4"><span>Note</span></div><aside class="">
 New ensemble member CRSs may be released in future (e.g. ITRF2020 has been released as a realization for ITRF). These new realizations shall be used instead of older realizations in case of ITRF. In case of ETRF however, National Mapping Agencies have agreed on using ETRF2000 instead of newer realisations (e.g. ETRF2014).
-</aside></div><div class="note" role="note" id="issue-container-generatedID-9"><div role="heading" class="note-title marker" id="h-note-9" aria-level="4"><span>Note</span></div><aside class="">
+</aside></div><div class="note" role="note" id="issue-container-generatedID-7"><div role="heading" class="note-title marker" id="h-note-7" aria-level="4"><span>Note</span></div><aside class="">
 Officially, WGS 84 longitude-latitude (OGC:CRS84) is the only CRS allowed in GeoJSON. However, GeoJSON does state that using another CRS is allowed, if this is agreed between provider and consumer of the data. The API functionality described above, to negotiate the CRS between client and server, can be viewed as such an agreement. Many GIS clients can deal with GeoJSON in other CRS than CRS84 (OGC:CRS84).<p>In addition, the Geonovum CRS guidelines [<cite><a class="bibref" data-link-type="biblio" href="#bib-hr-crs" title="Handreiking Gebruik coördinaatreferentiesystemen bij uitwisseling en visualisatie van geo-informatie">hr-crs</a></cite>] describe <a href="https://docs.geostandaarden.nl/crs/crs/#wgs-84-gelijkstellen-aan-etrs89-nultransformatie">how ETRS89 can be treated as equal to CRS84 (OGC:CRS84)under certain circumstances</a>.</p>
 <p>[<cite><a class="bibref" data-link-type="biblio" href="#bib-json-fg" title="OGC Features and Geometries JSON - Part 1: Core">JSON-FG</a></cite>] is a proposed standard extension of GeoJSON that adds CRS support.</p>
 </aside></div></section><section id="crs-transformation"><div class="header-wrapper"><h3 id="x3-3-crs-transformation"><bdi class="secno">3.3 </bdi>CRS transformation</h3><a class="self-link" href="#crs-transformation" aria-label="Permalink for Section 3.3"></a></div>
@@ -2088,9 +2205,9 @@ Officially, WGS 84 longitude-latitude (OGC:CRS84) is the only CRS allowed in Geo
     <dl class="bibliography"><dt id="bib-hr-crs">[hr-crs]</dt><dd>
       <a href="https://docs.geostandaarden.nl/crs/crs/"><cite>Handreiking Gebruik coördinaatreferentiesystemen bij uitwisseling en visualisatie van geo-informatie</cite></a>. Lennard Huisman; Friso Penninga.  Geonovum. Vastgesteld. URL: <a href="https://docs.geostandaarden.nl/crs/crs/">https://docs.geostandaarden.nl/crs/crs/</a>
     </dd><dt id="bib-ogcapi-features-1">[ogcapi-features-1]</dt><dd>
-      <a href="http://docs.ogc.org/is/17-069r3/17-069r3.html"><cite>OGC API - Features - Part 1: Core</cite></a>.  Open Geospatial Consortium. Approved. URL: <a href="http://docs.ogc.org/is/17-069r3/17-069r3.html">http://docs.ogc.org/is/17-069r3/17-069r3.html</a>
+      <a href="http://docs.ogc.org/is/17-069r4/17-069r4.html"><cite>OGC API - Features - Part 1: Core</cite></a>.  Open Geospatial Consortium. Approved. URL: <a href="http://docs.ogc.org/is/17-069r4/17-069r4.html">http://docs.ogc.org/is/17-069r4/17-069r4.html</a>
     </dd><dt id="bib-ogcapi-features-2">[ogcapi-features-2]</dt><dd>
-      <a href="https://docs.ogc.org/is/18-058/18-058.html"><cite>OGC API - Features - Part 2: Coordinate Reference Systems by Reference</cite></a>.  Open Geospatial Consortium. Approved. URL: <a href="https://docs.ogc.org/is/18-058/18-058.html">https://docs.ogc.org/is/18-058/18-058.html</a>
+      <a href="https://docs.ogc.org/is/18-058r1/18-058r1.html"><cite>OGC API - Features - Part 2: Coordinate Reference Systems by Reference corrigendum</cite></a>.  Open Geospatial Consortium. Approved. URL: <a href="https://docs.ogc.org/is/18-058r1/18-058r1.html">https://docs.ogc.org/is/18-058r1/18-058r1.html</a>
     </dd><dt id="bib-rfc7946">[RFC7946]</dt><dd>
       <a href="https://www.rfc-editor.org/info/rfc7946/"><cite>The GeoJSON Format</cite></a>. H. Butler; M. Daly; A. Doyle; S. Gillies; S. Hagen; T. Schaub.  IETF. August 2016. Proposed Standard. URL: <a href="https://www.rfc-editor.org/info/rfc7946/">https://www.rfc-editor.org/info/rfc7946/</a>
     </dd><dt id="bib-sdw-bp">[sdw-bp]</dt><dd>
@@ -2098,12 +2215,10 @@ Officially, WGS 84 longitude-latitude (OGC:CRS84) is the only CRS allowed in Geo
     </dd></dl>
   </section><section id="informative-references">
     <div class="header-wrapper"><h3 id="a-2-informative-references"><bdi class="secno">A.2 </bdi>Informative references</h3><a class="self-link" href="#informative-references" aria-label="Permalink for Appendix A.2"></a></div>
-    <dl class="bibliography"><dt id="bib-hal">[HAL]</dt><dd>
-      <a href="http://stateless.co/hal_specification.html"><cite>HAL - Hypertext Application Language</cite></a>. Mike Kelly.  2013-09-18. URL: <a href="http://stateless.co/hal_specification.html">http://stateless.co/hal_specification.html</a>
-    </dd><dt id="bib-json-fg">[JSON-FG]</dt><dd>
-      <a href="https://docs.ogc.org/DRAFTS/21-045.html"><cite>OGC Features and Geometries JSON - Part 1: Core</cite></a>.  Open Geospatial Consortium. Editor's Draft. URL: <a href="https://docs.ogc.org/DRAFTS/21-045.html">https://docs.ogc.org/DRAFTS/21-045.html</a>
+    <dl class="bibliography"><dt id="bib-json-fg">[JSON-FG]</dt><dd>
+      <a href="https://docs.ogc.org/is/21-045r1/21-045r1.html"><cite>OGC Features and Geometries JSON - Part 1: Core</cite></a>.  Open Geospatial Consortium. Approved. URL: <a href="https://docs.ogc.org/is/21-045r1/21-045r1.html">https://docs.ogc.org/is/21-045r1/21-045r1.html</a>
     </dd><dt id="bib-ogcapi-features-3">[ogcapi-features-3]</dt><dd>
-      <a href="https://docs.ogc.org/is/19-079r2/19-079r2.html"><cite>OGC API - Features - Part 3: Filtering</cite></a>.  Open Geospatial Consortium. Draft. URL: <a href="https://docs.ogc.org/is/19-079r2/19-079r2.html">https://docs.ogc.org/is/19-079r2/19-079r2.html</a>
+      <a href="https://docs.ogc.org/is/19-079r2/19-079r2.html"><cite>OGC API - Features - Part 3: Filtering</cite></a>.  Open Geospatial Consortium. Approved. URL: <a href="https://docs.ogc.org/is/19-079r2/19-079r2.html">https://docs.ogc.org/is/19-079r2/19-079r2.html</a>
     </dd></dl>
   </section></section><p role="navigation" id="back-to-top">
     <a href="#title"><abbr title="Back to Top">↑</abbr></a>
@@ -2346,4 +2461,4 @@ function hidePanel(panel) {
   panel.hidden = true;
   panel.classList.remove("docked");
 }
-})()</script><div class="sidelabel">Logius Guide - Definitive version</div><script src="https://gitdocumentatie.logius.nl/publicatie/respec/fixup.js"></script></body></html>
+})()</script><div class="sidelabel">Logius Guide - Draft</div><script src="https://gitdocumentatie.logius.nl/publicatie/respec/fixup.js"></script></body></html>
