@@ -1239,11 +1239,14 @@ Otherwise, if the end is larger than N, the items from start up to and including
         </p></dd>
         <dt>How to test</dt>
         <dd>
-            <p>Verify that, if an endpoint supports pagination, that:
+            <p>Verify that, if an endpoint supports pagination:
             </p><ul>
-                <li>all <code>200</code> responses include a <code>Link</code> header in the <code>"headers"</code> field.
-                </li><li>all link targets in the Link header are absolute URLs
-                </li><li>all link targets preserve all query parameters and other parts of the URL of the pagination request, except for the query parameters <code>page</code> and <code>cursor</code>.
+                <li>a <code>200</code> response include a <code>Link</code> header in the <code>"headers"</code> field.
+                </li><li>all link targets in the <code>Link</code> header:
+                    <ul>
+                        <li>are absolute URLs
+                        </li><li>preserve all query parameters and other parts of the URL of the pagination request, except for the query parameters <code>page</code> and <code>cursor</code>.
+                    </li></ul>
             </li></ul>
         </dd>
     </dl>
