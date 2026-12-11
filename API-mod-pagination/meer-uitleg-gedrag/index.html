@@ -960,7 +960,7 @@ body:has(input[name=color-scheme][value=dark]:checked) .hljs{
     <h2>
       Logius Guide<br>
       Draft
-      <time class="dt-published" datetime="2026-06-01">December 08, 2026</time>
+      <time class="dt-published" datetime="2026-06-01">December 11, 2026</time>
     </h2>
     <dl>
       <dt>This version:</dt><dd class="status">
@@ -1083,8 +1083,8 @@ At the cost of complexity, cursor pagination is more robust by providing a point
 <section id="page-number-pagination"><div class="header-wrapper"><h4 id="x1-3-1-page-number-pagination"><bdi class="secno">1.3.1 </bdi>Page-number pagination</h4><a class="self-link" href="#page-number-pagination" aria-label="Permalink for Section 1.3.1"></a></div>
 <p>When using page-number pagination for a collection C of size N, a segmented subset of C <em class="rfc2119">MUST</em> be retrieved including the items <code>(page - 1) * pageSize</code> (start, inclusive) up to <code>page * pageSize</code> (end, exclusive).</p>
 <p><code>page</code> <em class="rfc2119">MUST</em> be 1-based and the items in the collection <em class="rfc2119">MUST</em> be indexed 0-based.
-If the start is larger than N, an empty subset <em class="rfc2119">MUST</em> be returned.
-Otherwise, if the end is larger than N, the items from start up to and including N <em class="rfc2119">MUST</em> be returned.</p>
+If the start is larger than N-1, an empty subset <em class="rfc2119">MUST</em> be returned.
+Otherwise, if the end is larger than N, the items from start up to and including N-1 <em class="rfc2119">MUST</em> be returned.</p>
 <aside class="example" id="example-1"><div class="marker">
     <a class="self-link" href="#example-1">Example<bdi> 1</bdi></a>
   </div>
@@ -1174,6 +1174,7 @@ Otherwise, if the end is larger than N, the items from start up to and including
         </p></dd>
         <dt>How to test</dt>
         <dd>
+            Verify that, if an endpoint supports pagination, it uses either page-number pagination or cursor pagination with the corresponding query parameters.
         </dd>
     </dl>
 </div><div class="rule" id="/pagination/limits" data-type="technical"><div title="This is a technical design rule and hence should be tested automatically." class="flag">technical</div>
@@ -1182,7 +1183,7 @@ Otherwise, if the end is larger than N, the items from start up to and including
         <dt>Statement</dt>
         <dd>
             <p>The OpenAPI definition document <em class="rfc2119">MUST</em> include a default value for the returned page size (<code>pageSize</code> or <code>limit</code>) through the query parameter's <code>schema</code>, with <code>integer</code> as <code>type</code> and a <code>default</code> key.
-            </p><p>The query parameters <code>page</code>, <code>pageSize</code> and <code>limit</code> must have a <code>schema</code> with <code>minimum</code> set to <code>1</code>.
+            </p><p>The query parameters <code>page</code>, <code>pageSize</code>, and <code>limit</code> <em class="rfc2119">MUST</em> have a <code>schema</code> with <code>minimum</code> set to <code>1</code>.
             </p><p>The <code>schema</code> <em class="rfc2119">SHOULD</em> also include a <code>maximum</code> value. A requested value larger than the maximum <em class="rfc2119">MUST</em> result in HTTP status code <code>400</code> (Bad Request).
             </p><aside class="example" id="example-page-size-limits-in-oas"><div class="marker">
     <a class="self-link" href="#example-page-size-limits-in-oas">Example<bdi> 2</bdi></a><span class="example-title">: Page size limits in OAS</span>
@@ -1206,6 +1207,11 @@ Otherwise, if the end is larger than N, the items from start up to and including
         </p></dd>
         <dt>How to test</dt>
         <dd>
+            <p>Check all query parameters with the names <code>page</code>, <code>pageSize</code>, and <code>limit</code> that:
+            </p><ul>
+                <li>they have a <code>"schema"</code> with a <code>"default"</code> set and <code>"type"</code> set to <code>"integer"</code>.
+                </li><li>they have a <code>"maximum"</code> is set, or it is documented why that's not the case.
+            </li></ul>
         This rule can be automatically checked and an example test is shown in the <a href="#:~:text=%23%2Fpagination%2Flimits">linter configuration</a>.</dd>
     </dl>
 </div><div class="rule" id="/pagination/links" data-type="technical"><div title="This is a technical design rule and hence should be tested automatically." class="flag">technical</div>
@@ -1230,6 +1236,7 @@ Otherwise, if the end is larger than N, the items from start up to and including
         </p></dd>
         <dt>How to test</dt>
         <dd>
+            Verify that, if an endpoint supports pagination, all <code>200</code> responses include a <code>Link</code> header in the <code>"headers"</code> field.
         </dd>
     </dl>
 </div><div class="rule" id="/pagination/sorting" data-type="functional"><div title="This is a functional design rule and hence cannot be tested automatically." class="flag">functional</div>
@@ -1255,7 +1262,7 @@ Otherwise, if the end is larger than N, the items from start up to and including
   <span class="hljs-comment">#/pagination/limits</span>
   <span class="hljs-attr">nlgov:pagination:limit:schema:missing:</span>
     <span class="hljs-attr">severity:</span> <span class="hljs-string">error</span>
-    <span class="hljs-attr">given:</span> <span class="hljs-string">$.paths[*][*].parameters[?(@.in</span> <span class="hljs-string">==</span> <span class="hljs-string">'query'</span> <span class="hljs-string">&amp;&amp;</span> <span class="hljs-string">(@.name</span> <span class="hljs-string">==</span> <span class="hljs-string">'pageSize'</span> <span class="hljs-string">||</span> <span class="hljs-string">@.name</span> <span class="hljs-string">==</span> <span class="hljs-string">'limit'</span><span class="hljs-string">))]</span>
+    <span class="hljs-attr">given:</span> <span class="hljs-string">$.paths..parameters[?(@.in</span> <span class="hljs-string">==</span> <span class="hljs-string">'query'</span> <span class="hljs-string">&amp;&amp;</span> <span class="hljs-string">(@.name</span> <span class="hljs-string">==</span> <span class="hljs-string">'pageSize'</span> <span class="hljs-string">||</span> <span class="hljs-string">@.name</span> <span class="hljs-string">==</span> <span class="hljs-string">'limit'</span><span class="hljs-string">))]</span>
     <span class="hljs-attr">then:</span>
       <span class="hljs-bullet">-</span> <span class="hljs-attr">field:</span> <span class="hljs-string">"schema"</span>
         <span class="hljs-attr">function:</span> <span class="hljs-string">truthy</span>
@@ -1264,7 +1271,7 @@ Otherwise, if the end is larger than N, the items from start up to and including
   <span class="hljs-comment">#/pagination/limits</span>
   <span class="hljs-attr">nlgov:pagination:limit:default:</span>
     <span class="hljs-attr">severity:</span> <span class="hljs-string">error</span>
-    <span class="hljs-attr">given:</span> <span class="hljs-string">$.paths[*][*].parameters[?(@.in</span> <span class="hljs-string">==</span> <span class="hljs-string">'query'</span> <span class="hljs-string">&amp;&amp;</span> <span class="hljs-string">(@.name</span> <span class="hljs-string">==</span> <span class="hljs-string">'pageSize'</span> <span class="hljs-string">||</span> <span class="hljs-string">@.name</span> <span class="hljs-string">==</span> <span class="hljs-string">'limit'</span><span class="hljs-string">))].schema</span>
+    <span class="hljs-attr">given:</span> <span class="hljs-string">$.paths..parameters[?(@.in</span> <span class="hljs-string">==</span> <span class="hljs-string">'query'</span> <span class="hljs-string">&amp;&amp;</span> <span class="hljs-string">(@.name</span> <span class="hljs-string">==</span> <span class="hljs-string">'pageSize'</span> <span class="hljs-string">||</span> <span class="hljs-string">@.name</span> <span class="hljs-string">==</span> <span class="hljs-string">'limit'</span><span class="hljs-string">))].schema</span>
     <span class="hljs-attr">then:</span>
       <span class="hljs-bullet">-</span> <span class="hljs-attr">field:</span> <span class="hljs-string">"default"</span>
         <span class="hljs-attr">function:</span> <span class="hljs-string">truthy</span>
@@ -1273,7 +1280,7 @@ Otherwise, if the end is larger than N, the items from start up to and including
   <span class="hljs-comment">#/pagination/limits</span>
   <span class="hljs-attr">nlgov:pagination:limit:integer-type:missing:</span>
     <span class="hljs-attr">severity:</span> <span class="hljs-string">error</span>
-    <span class="hljs-attr">given:</span> <span class="hljs-string">$.paths[*][*].parameters[?(@.in</span> <span class="hljs-string">==</span> <span class="hljs-string">'query'</span> <span class="hljs-string">&amp;&amp;</span> <span class="hljs-string">(@.name</span> <span class="hljs-string">==</span> <span class="hljs-string">'pageSize'</span> <span class="hljs-string">||</span> <span class="hljs-string">@.name</span> <span class="hljs-string">==</span> <span class="hljs-string">'limit'</span><span class="hljs-string">))].schema</span>
+    <span class="hljs-attr">given:</span> <span class="hljs-string">$.paths..parameters[?(@.in</span> <span class="hljs-string">==</span> <span class="hljs-string">'query'</span> <span class="hljs-string">&amp;&amp;</span> <span class="hljs-string">(@.name</span> <span class="hljs-string">==</span> <span class="hljs-string">'pageSize'</span> <span class="hljs-string">||</span> <span class="hljs-string">@.name</span> <span class="hljs-string">==</span> <span class="hljs-string">'limit'</span><span class="hljs-string">))].schema</span>
     <span class="hljs-attr">then:</span>
       <span class="hljs-bullet">-</span> <span class="hljs-attr">field:</span> <span class="hljs-string">"type"</span>
         <span class="hljs-attr">function:</span> <span class="hljs-string">truthy</span>
@@ -1282,7 +1289,7 @@ Otherwise, if the end is larger than N, the items from start up to and including
   <span class="hljs-comment">#/pagination/limits</span>
   <span class="hljs-attr">nlgov:pagination:limit:integer-type:</span>
     <span class="hljs-attr">severity:</span> <span class="hljs-string">error</span>
-    <span class="hljs-attr">given:</span> <span class="hljs-string">$.paths[*][*].parameters[?(@.in</span> <span class="hljs-string">==</span> <span class="hljs-string">'query'</span> <span class="hljs-string">&amp;&amp;</span> <span class="hljs-string">(@.name</span> <span class="hljs-string">==</span> <span class="hljs-string">'pageSize'</span> <span class="hljs-string">||</span> <span class="hljs-string">@.name</span> <span class="hljs-string">==</span> <span class="hljs-string">'limit'</span><span class="hljs-string">))].schema</span>
+    <span class="hljs-attr">given:</span> <span class="hljs-string">$.paths..parameters[?(@.in</span> <span class="hljs-string">==</span> <span class="hljs-string">'query'</span> <span class="hljs-string">&amp;&amp;</span> <span class="hljs-string">(@.name</span> <span class="hljs-string">==</span> <span class="hljs-string">'pageSize'</span> <span class="hljs-string">||</span> <span class="hljs-string">@.name</span> <span class="hljs-string">==</span> <span class="hljs-string">'limit'</span><span class="hljs-string">))].schema</span>
     <span class="hljs-attr">then:</span>
       <span class="hljs-bullet">-</span> <span class="hljs-attr">field:</span> <span class="hljs-string">"type"</span>
         <span class="hljs-attr">function:</span> <span class="hljs-string">enumeration</span>
