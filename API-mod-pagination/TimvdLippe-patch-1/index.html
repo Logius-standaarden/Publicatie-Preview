@@ -1227,19 +1227,24 @@ Otherwise, if the end is larger than N, the items from start up to and including
             <p>A link relation that has no result (e.g. <code>prev</code> on the first page) <em class="rfc2119">MUST</em> be omitted.
             </p><div class="note" role="note" id="issue-container-generatedID-0"><div role="heading" class="note-title marker" id="h-note-0" aria-level="4"><span>Note</span></div><p class="">The link relation types are part of the <a href="https://www.iana.org/assignments/link-relations/link-relations.xhtml">Link Relations registry</a> maintained by IANA.
             </p></div><p>A URI in a <a href="https://httpwg.org/specs/rfc8288.html#link-target">link target</a> <em class="rfc2119">MUST</em> be an absolute URL and <em class="rfc2119">MUST</em> preserve all query parameters of the pagination request except <code>page</code> and <code>cursor</code>.
-            </p><div class="note" role="note" id="issue-container-generatedID-1"><div role="heading" class="note-title marker" id="h-note-1" aria-level="4"><span>Note</span></div><p class="">In addition to pagination query parameters, other query parameters can be present such as to filter the collection.
-            Therefore, all links <em class="rfc2119">MUST</em> resolve to segments of the same collection as if the pagination query parameters would not be present.
-        </p></div></dd>
+        </p></dd>
         <dt>Rationale</dt>
         <dd>
             <p>A <code>Link</code> header provides clients with a convenient and consistent method of navigation.
             </p><p>The link relation type <code>last</code> is optional, as determining it requires counting the collection, which can be a costly endeavour.
             </p><p>Dynamic collections, like feeds, can experience mutations at the head. These can cause inconsistency with page alignment when reached with <code>prev</code>. Therefore, the backwards link is merely optional for cursor pagination.
             </p><p>An absent link relation allows the client to recognise the limits of the collection, without having to resolve a value without a target.
+            </p><p>In addition to pagination query parameters, other query parameters can be present such as to filter the collection.
+            Therefore, all links <em class="rfc2119">MUST</em> resolve to segments of the same collection as if the pagination query parameters would not be present.
         </p></dd>
         <dt>How to test</dt>
         <dd>
-            Verify that, if an endpoint supports pagination, all <code>200</code> responses include a <code>Link</code> header in the <code>"headers"</code> field.
+            <p>Verify that, if an endpoint supports pagination, that:
+            </p><ul>
+                <li>all <code>200</code> responses include a <code>Link</code> header in the <code>"headers"</code> field.
+                </li><li>all link targets in the Link header are absolute URLs
+                </li><li>all link targets preserve all query parameters and other parts of the URL of the pagination request, except for the query parameters <code>page</code> and <code>cursor</code>.
+            </li></ul>
         </dd>
     </dl>
 </div><div class="rule" id="/pagination/sorting" data-type="functional"><div title="This is a functional design rule and hence cannot be tested automatically." class="flag">functional</div>
