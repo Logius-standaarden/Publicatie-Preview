@@ -1225,8 +1225,10 @@ Otherwise, if the end is larger than N, the items from start up to and including
                 </li><li>Cursor pagination <em class="rfc2119">MUST</em> use link relation type <code>next</code> and <em class="rfc2119">MAY</em> use <code>prev</code>.
             </li></ul>
             <p>A link relation that has no result (e.g. <code>prev</code> on the first page) <em class="rfc2119">MUST</em> be omitted.
-            </p><p>A URI in a <a href="https://httpwg.org/specs/rfc8288.html#link-target">link target</a> <em class="rfc2119">MUST</em> be an absolute URL and <em class="rfc2119">MUST</em> preserve all query parameters of the pagination request except <code>page</code> and <code>cursor</code>, so that following a link returns the adjacent segment of the same result set.
             </p><div class="note" role="note" id="issue-container-generatedID-0"><div role="heading" class="note-title marker" id="h-note-0" aria-level="4"><span>Note</span></div><p class="">The link relation types are part of the <a href="https://www.iana.org/assignments/link-relations/link-relations.xhtml">Link Relations registry</a> maintained by IANA.
+            </p></div><p>A URI in a <a href="https://httpwg.org/specs/rfc8288.html#link-target">link target</a> <em class="rfc2119">MUST</em> be an absolute URL and <em class="rfc2119">MUST</em> preserve all query parameters of the pagination request except <code>page</code> and <code>cursor</code>.
+            </p><div class="note" role="note" id="issue-container-generatedID-1"><div role="heading" class="note-title marker" id="h-note-1" aria-level="4"><span>Note</span></div><p class="">In addition to pagination query parameters, other query parameters can be present such as to filter the collection.
+            Therefore, all links <em class="rfc2119">MUST</em> resolve to segments of the same collection as if the pagination query parameters would not be present.
         </p></div></dd>
         <dt>Rationale</dt>
         <dd>
