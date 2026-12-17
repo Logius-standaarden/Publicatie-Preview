@@ -1075,7 +1075,7 @@ It depends on the use case and situation that the API is used for whether it is 
 Static collections are typically stable or at least unlikely to change while a client is retrieving segments of the resources.</p></div><p>Page-number pagination would suffice for these collections.
 If no mutation occurred between retrieving pages, sequential pages will have no gaps or overlap, e.g. if item <em>n</em> is the last of a page, item <em>n+1</em> will be the first item on the next page.</p>
 </section><section id="dynamic-collections"><div class="header-wrapper"><h3 id="x1-2-dynamic-collections"><bdi class="secno">1.2 </bdi>Dynamic collections</h3><a class="self-link" href="#dynamic-collections" aria-label="Permalink for Section 1.2"></a></div>
-<p>All collections that are not considered static are defined as dynamic collections.
+<p>Dynamic collections are collections that are not considered static.
 While a client jumps from one page to the next, an item may have been inserted or removed in the previous pages, causing a shift that results in an overlap or a gap, respectively.
 At the cost of complexity, cursor pagination is more robust by providing a pointer to a listed item for page boundaries which remain consistent even if the collection shifts.</p>
 </section><section id="pagination-formats"><div class="header-wrapper"><h3 id="x1-3-pagination-formats"><bdi class="secno">1.3 </bdi>Pagination formats</h3><a class="self-link" href="#pagination-formats" aria-label="Permalink for Section 1.3"></a></div>
