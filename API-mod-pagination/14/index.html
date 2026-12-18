@@ -960,7 +960,7 @@ body:has(input[name=color-scheme][value=dark]:checked) .hljs{
     <h2>
       Logius Guide<br>
       Draft
-      <time class="dt-published" datetime="2026-06-01">December 17, 2026</time>
+      <time class="dt-published" datetime="2026-06-01">December 18, 2026</time>
     </h2>
     <dl>
       <dt>This version:</dt><dd class="status">
@@ -1167,6 +1167,7 @@ Otherwise, if the end is larger than N, the items from start up to and including
                 </li>
             </ul>
             <div class="note" role="note" id="issue-container-generatedID"><div role="heading" class="note-title marker" id="h-note" aria-level="4"><span>Note</span></div><p class="">An endpoint <em class="rfc2119">MAY</em> define additional aliases such as, but not limited to, <code>size</code> or <code>offset</code> for backwards compatibility.
+            </p></div><div class="note" role="note" id="issue-container-generatedID-0"><div role="heading" class="note-title marker" id="h-note-0" aria-level="4"><span>Note</span></div><p class="">Following <code><a href="https://gitdocumentatie.logius.nl/publicatie/api/adr/#/core/http-methods">/core/http-methods</a></code>, a paginated request can only be a GET request. QUERY will be considered when it is added to the core <cite><a data-matched-text="[[[ADR]]]" href="https://gitdocumentatie.logius.nl/publicatie/api/adr/">API Design Rules</a></cite>.
         </p></div></dd>
         <dt>Rationale</dt>
         <dd>
@@ -1225,8 +1226,7 @@ Otherwise, if the end is larger than N, the items from start up to and including
                 </li><li>Cursor pagination <em class="rfc2119">MUST</em> use link relation type <code>next</code> and <em class="rfc2119">MAY</em> use <code>prev</code>.
             </li></ul>
             <p>A link relation that has no result (e.g. <code>prev</code> on the first page) <em class="rfc2119">MUST</em> be omitted.
-            </p><p>
-            </p><div class="note" role="note" id="issue-container-generatedID-0"><div role="heading" class="note-title marker" id="h-note-0" aria-level="4"><span>Note</span></div><p class="">The link relation types are part of the <a href="https://www.iana.org/assignments/link-relations/link-relations.xhtml">Link Relations registry</a> maintained by IANA.
+            </p><div class="note" role="note" id="issue-container-generatedID-1"><div role="heading" class="note-title marker" id="h-note-1" aria-level="4"><span>Note</span></div><p class="">The link relation types are part of the <a href="https://www.iana.org/assignments/link-relations/link-relations.xhtml">Link Relations registry</a> maintained by IANA.
             </p></div><p>A paginated response <em class="rfc2119">MAY</em> include navigation links in the body in addition to the header.
         </p></dd>
         <dt>Rationale</dt>
