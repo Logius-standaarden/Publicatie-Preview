@@ -960,7 +960,7 @@ body:has(input[name=color-scheme][value=dark]:checked) .hljs{
     <h2>
       Logius Guide<br>
       Draft
-      <time class="dt-published" datetime="2026-12-17">December 17, 2026</time>
+      <time class="dt-published" datetime="2026-12-18">December 18, 2026</time>
     </h2>
     <dl>
       
@@ -1012,9 +1012,9 @@ body:has(input[name=color-scheme][value=dark]:checked) .hljs{
         when, and only when, they appear in all
         capitals, as shown here.
       </p></section>
-  <section id="abstract" class="introductory"><h2>Abstract</h2><p>This document is part of the <em>Nederlandse API Strategie</em>.</p>
+  <section id="abstract" class="introductory"><h2>Abstract</h2><div class="remove-for-spellcheck"><p>This document is part of the <em>Nederlandse API Strategie</em>.</p>
 <p>The Nederlandse API Strategie consists of <a href="https://developer.overheid.nl/communities/kennisplatform-apis/#api-strategie">a set of distinct documents</a>.</p>
-<div class="remove-for-spellcheck"><table>
+<table>
 <thead>
 <tr>
 <th>Status</th>
@@ -1223,7 +1223,8 @@ Otherwise, if the end is larger than N, the items from start up to and including
             </li></ul>
             <p>A link relation that has no result (e.g. <code>prev</code> on the first page) <em class="rfc2119">MUST</em> be omitted.
             </p><div class="note" role="note" id="issue-container-generatedID-1"><div role="heading" class="note-title marker" id="h-note-1" aria-level="4"><span>Note</span></div><p class="">The link relation types are part of the <a href="https://www.iana.org/assignments/link-relations/link-relations.xhtml">Link Relations registry</a> maintained by IANA.
-        </p></div></dd>
+            </p></div><p>A paginated response <em class="rfc2119">MAY</em> include navigation links in the body in addition to the header.
+        </p></dd>
         <dt>Rationale</dt>
         <dd>
             <p>A <code>Link</code> header provides clients with a convenient and consistent method of navigation.
