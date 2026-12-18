@@ -912,9 +912,9 @@ body:has(input[name=color-scheme][value=dark]:checked) .hljs{
   "shortName": "mod-pagination",
   "specType": "HR",
   "specStatus": "WV",
-  "publishDate": "2026-06-01",
-  "publishVersion": "0.0.0",
+  "publishVersion": [],
   "previousPublishVersion": [],
+  "spellcheck": false,
   "editors": [
     {
       "company": "Logius",
@@ -960,20 +960,16 @@ body:has(input[name=color-scheme][value=dark]:checked) .hljs{
     <h2>
       Logius Guide<br>
       Draft
-      <time class="dt-published" datetime="2026-06-01">December 11, 2026</time>
+      <time class="dt-published" datetime="2026-12-18">December 18, 2026</time>
     </h2>
     <dl>
-      <dt>This version:</dt><dd class="status">
-              <a class="u-url status" href="https://logius-standaarden.github.io/API-mod-pagination/">https://logius-standaarden.github.io/API-mod-pagination/</a>
-            </dd>
-      <dt>Latest published version:</dt><dd>
-              <a href="https://gitdocumentatie.logius.nl/publicatie/api/mod-pagination/">https://gitdocumentatie.logius.nl/publicatie/api/mod-pagination/</a>
-            </dd>
+      
+      
       <dt>Latest editor's draft:</dt><dd><a href="https://logius-standaarden.github.io/API-mod-pagination/">https://logius-standaarden.github.io/API-mod-pagination/</a></dd>
       
       
       
-      <dt>Previous version:</dt><dd><a href="https://gitdocumentatie.logius.nl/publicatie/api/mod-pagination//">https://gitdocumentatie.logius.nl/publicatie/api/mod-pagination//</a></dd>
+      
       
       <dt>Editors:</dt>
       <dd class="editor p-author h-card vcard">
@@ -1001,7 +997,7 @@ body:has(input[name=color-scheme][value=dark]:checked) .hljs{
     
     <p>
           This document is also available in these non-normative format:
-          <a rel="alternate" href="api-mod-pagination-0.0.0.pdf">PDF</a>
+          <a rel="alternate" href="api-mod-pagination-.pdf">PDF</a>
         </p>
     <p class="copyright">
             This document is licensed under 
@@ -1016,7 +1012,7 @@ body:has(input[name=color-scheme][value=dark]:checked) .hljs{
         when, and only when, they appear in all
         capitals, as shown here.
       </p></section>
-  <section id="abstract" class="introductory"><h2>Abstract</h2><p>This document is part of the <em>Nederlandse API Strategie</em>.</p>
+  <section id="abstract" class="introductory"><h2>Abstract</h2><div class="remove-for-spellcheck"><p>This document is part of the <em>Nederlandse API Strategie</em>.</p>
 <p>The Nederlandse API Strategie consists of <a href="https://developer.overheid.nl/communities/kennisplatform-apis/#api-strategie">a set of distinct documents</a>.</p>
 <table>
 <thead>
@@ -1058,7 +1054,7 @@ body:has(input[name=color-scheme][value=dark]:checked) .hljs{
 <td><a href="https://gitdocumentatie.logius.nl/publicatie/api/mod-geo/1.0.2/">GEO module v1.0</a></td>
 </tr>
 </tbody></table>
-<p>Before reading this document it is advised to gain knowledge of the informative documents, in particular the <a href="https://geonovum.github.io/KP-APIs/API-strategie-algemeen/Architectuur/">Architecture</a>.</p>
+</div><p>Before reading this document it is advised to gain knowledge of the informative documents, in particular the <a href="https://geonovum.github.io/KP-APIs/API-strategie-algemeen/Architectuur/">Architecture</a>.</p>
 
 <p>This document describes the <em>Pagination module</em>, containing rules for paginating results from large datasets.</p>
 </section>
@@ -1167,6 +1163,7 @@ Otherwise, if the end is larger than N, the items from start up to and including
                 </li>
             </ul>
             <div class="note" role="note" id="issue-container-generatedID"><div role="heading" class="note-title marker" id="h-note" aria-level="4"><span>Note</span></div><p class="">An endpoint <em class="rfc2119">MAY</em> define additional aliases such as, but not limited to, <code>size</code> or <code>offset</code> for backwards compatibility.
+            </p></div><div class="note" role="note" id="issue-container-generatedID-0"><div role="heading" class="note-title marker" id="h-note-0" aria-level="4"><span>Note</span></div><p class="">Following <code><a href="https://gitdocumentatie.logius.nl/publicatie/api/adr/#/core/http-methods">/core/http-methods</a></code>, a paginated request can only be a GET request. QUERY will be considered when it is added to the core <cite><a data-matched-text="[[[ADR]]]" href="https://gitdocumentatie.logius.nl/publicatie/api/adr/">API Design Rules</a></cite>.
         </p></div></dd>
         <dt>Rationale</dt>
         <dd>
@@ -1225,8 +1222,9 @@ Otherwise, if the end is larger than N, the items from start up to and including
                 </li><li>Cursor pagination <em class="rfc2119">MUST</em> use link relation type <code>next</code> and <em class="rfc2119">MAY</em> use <code>prev</code>.
             </li></ul>
             <p>A link relation that has no result (e.g. <code>prev</code> on the first page) <em class="rfc2119">MUST</em> be omitted.
-            </p><div class="note" role="note" id="issue-container-generatedID-0"><div role="heading" class="note-title marker" id="h-note-0" aria-level="4"><span>Note</span></div><p class="">The link relation types are part of the <a href="https://www.iana.org/assignments/link-relations/link-relations.xhtml">Link Relations registry</a> maintained by IANA.
-            </p></div><p>A URI in a <a href="https://httpwg.org/specs/rfc8288.html#link-target">link target</a> <em class="rfc2119">MUST</em> be an absolute URL and <em class="rfc2119">MUST</em> preserve all query parameters of the pagination request except <code>page</code> and <code>cursor</code>.
+            </p><div class="note" role="note" id="issue-container-generatedID-1"><div role="heading" class="note-title marker" id="h-note-1" aria-level="4"><span>Note</span></div><p class="">The link relation types are part of the <a href="https://www.iana.org/assignments/link-relations/link-relations.xhtml">Link Relations registry</a> maintained by IANA.
+            </p></div><p>A URI in a <a href="https://httpwg.org/specs/rfc8288.html#link-target">link target</a> <em class="rfc2119">MUST</em> be an absolute URL and <em class="rfc2119">MUST</em> preserve all query parameters of the pagination request except for position-defining query parameters, e.g. <code>page</code> and <code>cursor</code>.
+            </p><p>A paginated response <em class="rfc2119">MAY</em> include navigation links in the body in addition to the header.
         </p></dd>
         <dt>Rationale</dt>
         <dd>
@@ -1245,7 +1243,7 @@ Otherwise, if the end is larger than N, the items from start up to and including
                 </li><li>link targets (if present) <code>first</code>, <code>prev</code>, <code>next</code> and <code>last</code> in the <code>Link</code> header:
                     <ul>
                         <li>are absolute URLs
-                        </li><li>preserve all query parameters and other parts of the URL of the pagination request, except for the query parameters <code>page</code> and <code>cursor</code>.
+                        </li><li>preserve all query parameters and other parts of the URL of the pagination request, except for position-defining query parameters, e.g. <code>page</code> and <code>cursor</code>.
                     </li></ul>
             </li></ul>
         </dd>
