@@ -1005,7 +1005,7 @@ body:has(input[name=color-scheme][value=dark]:checked) .hljs{
             <a rel="license" href="https://creativecommons.org/licenses/by/4.0/legalcode" class="subfoot"><img class="license" src="https://gitdocumentatie.logius.nl/publicatie/respec/media/logos/cc-by.svg" alt="Logo Creative Commons Attribution 4.0 International Public License"><br> Creative Commons Attribution 4.0 International Public License</a>
           </p>
     <hr title="Separator for header">
-  </div><section id="sotd" class="introductory"><h2>Status van dit document</h2><p>Dit is een werkversie die op elk moment kan worden gewijzigd, verwijderd of vervangen door andere documenten. Het is geen door het TO goedgekeurde consultatieversie.</p></section><nav id="toc"><h2 class="introductory" id="inhoudsopgave">Inhoudsopgave</h2><ol class="toc"><li class="tocline"><a class="tocxref" href="#sotd">Status van dit document</a></li><li class="tocline"><a class="tocxref" href="#conformance">Conformiteit</a></li><li class="tocline"><a class="tocxref" href="#abstract">Abstract</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#context-bij-de-standaard">Context bij de standaard</a></li><li class="tocline"><a class="tocxref" href="#verwijzingen">Verwijzingen</a></li></ol></li><li class="tocline"><a class="tocxref" href="#inleiding"><bdi class="secno">1. </bdi>Inleiding</a></li><li class="tocline"><a class="tocxref" href="#beleidskader"><bdi class="secno">2. </bdi>Beleidskader</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#leidende-principes"><bdi class="secno">2.1 </bdi>Leidende principes</a></li><li class="tocline"><a class="tocxref" href="#toepassing-van-de-standaard-ten-behoeve-van-reguliere-processen"><bdi class="secno">2.2 </bdi>Toepassing van de standaard ten behoeve van reguliere processen:</a></li></ol></li></ol></nav><section id="conformance" class="introductory"><div class="header-wrapper"><h2 id="conformiteit">Conformiteit</h2><a class="self-link" href="#conformance" aria-label="Permalink for this Section"></a></div><p>Naast onderdelen die als niet-normatief gemarkeerd zijn, zijn ook alle diagrammen, voorbeelden, en noten in dit document niet-normatief. Verder is alles in dit document normatief.</p></section>
+  </div><section id="sotd" class="introductory"><h2>Status van dit document</h2><p>Dit is een werkversie die op elk moment kan worden gewijzigd, verwijderd of vervangen door andere documenten. Het is geen door het TO goedgekeurde consultatieversie.</p></section><nav id="toc"><h2 class="introductory" id="inhoudsopgave">Inhoudsopgave</h2><ol class="toc"><li class="tocline"><a class="tocxref" href="#sotd">Status van dit document</a></li><li class="tocline"><a class="tocxref" href="#conformance">Conformiteit</a></li><li class="tocline"><a class="tocxref" href="#abstract">Abstract</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#context-bij-de-standaard">Context bij de standaard</a></li><li class="tocline"><a class="tocxref" href="#verwijzingen">Verwijzingen</a></li></ol></li><li class="tocline"><a class="tocxref" href="#inleiding"><bdi class="secno">1. </bdi>Inleiding</a></li></ol></nav><section id="conformance" class="introductory"><div class="header-wrapper"><h2 id="conformiteit">Conformiteit</h2><a class="self-link" href="#conformance" aria-label="Permalink for this Section"></a></div><p>Naast onderdelen die als niet-normatief gemarkeerd zijn, zijn ook alle diagrammen, voorbeelden, en noten in dit document niet-normatief. Verder is alles in dit document normatief.</p></section>
   <section id="abstract" class="introductory"><h2>Abstract</h2>
 <p>Dit document is onderdeel van een standaard voor het loggen van dataverwerkingen in de Nederlandse publieke sector. De governance van deze standaard wordt beschreven in het <a href="https://gitdocumentatie.logius.nl/publicatie/api/beheermodel/">API-Standaarden beheermodel</a>, gepubliceerd door Logius.</p>
 <section id="context-bij-de-standaard"><div class="header-wrapper"><h3 id="context-bij-de-standaard-0">Context bij de standaard</h3><a class="self-link" href="#context-bij-de-standaard" aria-label="Permalink for this Section"></a></div>
@@ -1119,40 +1119,16 @@ body:has(input[name=color-scheme][value=dark]:checked) .hljs{
 <pre aria-busy="false"><code class="hljs">Cannot GET /ch07_beschrijving_van_de_standaard.md</code></pre>
 
 </section>
-  <section id="beleidskader"><div class="header-wrapper"><h2 id="x2-beleidskader"><bdi class="secno">2. </bdi>Beleidskader</h2><a class="self-link" href="#beleidskader" aria-label="Permalink for Section 2."></a></div>
-<section id="leidende-principes"><div class="header-wrapper"><h3 id="x2-1-leidende-principes"><bdi class="secno">2.1 </bdi>Leidende principes</h3><a class="self-link" href="#leidende-principes" aria-label="Permalink for Section 2.1"></a></div>
-<p>Leidende principes bij gebruik en inrichting van de standaard</p>
-<p>Eigen verantwoordelijkheid:</p>
-<ol>
-<li>Iedere overheidsorganisatie verantwoordt zich vanuit goed openbaar bestuur op basis van de verwerkingsgrondslagen die zijn toegekend en toegespitst op de vervulling van de eigen taak, over de door haar zelf uitgevoerd verwerking van (persoons)data. Overheidsorganisaties die gebruik maken van de standaard Logboek dataverwerkingen om de verwerking van data gestandaardiseerd te loggen zijn zelf verantwoordelijk voor implementatie en inrichting van de standaard, de logs en de informatie die erin te vinden is. Dit betekent dat er een samenhang moet zijn tussen registers waarin verwerkingsactiviteiten worden benoemd, zoals het RvA, (art. 30 AVG) of het Algoritmeregister. Met deze registers kan worden herleid waarop de verwerking van data betrekking heeft.</li>
-<li>Enkel de data die voor verantwoording nodig zijn worden vastgelegd.</li>
-</ol>
-<p>Basis + extensies:</p>
-<ol start="3">
-<li>Ongeacht de verschillen in (taken van) overheidsorganisaties vindt de verantwoording van het loggen van verwerkingen middels de standaard Logboek dataverwerkingen op eenduidige wijze plaats. Organisaties en sectoren die de standaard gebruiken, kunnen deze aanvullen met (zelf ontwikkelde) specifieke extensies. Organisaties en sectoren die dit doen moeten deze extensie conform het beheerproces van de standaard laten vaststellen. Dit ter voorkoming van dialecten binnen de standaard. Het vaststellen van de extensie verloopt via de organisatie die de standaard beheerd.</li>
-</ol>
-<p>Logging van informatieketens:</p>
-<ol start="4">
-<li>Bij het loggen van de verwerking van data in ketens is elke overheidsorganisatie verantwoordelijk voor haar eigen deel van de keten met als afbakening de ontvangst van data van (een) ketenpartner(s) en het verstrekken van data aan (een) andere ketenpartner(s) of het nemen van het besluit. Door het uniformeren van de logging kunnen datavraag en datalevering aan elkaar gerelateerd worden. Hierbij worden door gebruik van de standaard Logboek dataverwerkingen afspraken gemaakt over de relateerbaarheid en herkenbaarheid van transacties.</li>
-</ol>
-<p>Wettelijke informatieverplichtingen:</p>
-<ol start="5">
-<li>De organisatie borgt dat de standaard Logboek Dataverwerkingen optimaal ingericht wordt ten behoeve van ondersteuning van aan een aantal wettelijke informatieverplichtingen, zoals:<ul>
-<li>de zorgvuldigheidsverplichting en het motiveringsbeginsel uit de AWB  </li>
-<li>het recht op informatie dat burgers en bedrijven hebben ten aanzien van het overheidshandelen waarbij geadresseerde of belanghebbende zijn, waaronder rechten die burgers toekomen op grond van de AVG</li>
-</ul>
-</li>
-<li>De standaard Logboek Dataverwerking dient zodanig ingericht te worden dat deze voldoet aan de inhoudelijke loggingsverplichtingen die volgen uit regels ten aanzien van informatieveiligheid</li>
-</ol>
-<p>Zwaarder wegende belangen:</p>
-<ol start="7">
-<li>Bij de inrichting van de standaard wordt rekening gehouden met zwaarder wegende algemene belangen (bijv nationale/openbare veiligheid, opsporing van strafbare feiten) of zwaarder wegende belangen van betrokkene of rechten van anderen (bijv bescherming persoon) waardoor bepaalde informatieverplichtingen niet gelden. Dit kan bijvoorbeeld door bij een verwerkingsactiviteit een vertrouwelijke en niet-vertrouwelijke variant op te nemen, waardoor het vanuit de logfile inzichtelijk of er bij de betreffende verwerking rekening moet worden gehouden met zwaarder wegende belangen.</li>
-</ol>
-</section><section id="toepassing-van-de-standaard-ten-behoeve-van-reguliere-processen"><div class="header-wrapper"><h3 id="x2-2-toepassing-van-de-standaard-ten-behoeve-van-reguliere-processen"><bdi class="secno">2.2 </bdi>Toepassing van de standaard ten behoeve van reguliere processen:</h3><a class="self-link" href="#toepassing-van-de-standaard-ten-behoeve-van-reguliere-processen" aria-label="Permalink for Section 2.2"></a></div>
-<ol start="8">
-<li>Neem ten aanzien van de gecreëerde logging het kader van de verantwoording alle wettelijke randvoorwaarden zoals beschreven in het beleidskader in acht en pas alle relevante processen en maatregelen die daarop anderszins van toepassing zijn, ook hierop toe (denk aan informatiebeveiliging, datalekken, pseudonimisering, correspondentie, inzage, correctie).</li>
-</ol>
-</section></section>
+  <section>
+
+
+<meta charset="utf-8">
+<title>Error</title>
+
+
+<pre aria-busy="false"><code class="hljs">Cannot GET /ch08_leidende_principes.md</code></pre>
+
+</section>
 
 
 
