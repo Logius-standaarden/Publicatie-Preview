@@ -926,7 +926,7 @@ body:has(input[name=color-scheme][value=dark]:checked) .hljs{
       "id": "dpv"
     },
     "DCAT-AP-NL": {
-      "href": "https://docs.geostandaarden.nl/dcat/dcat-ap-nl/",
+      "href": "https://docs.geostandaarden.nl/dcat/dcat-ap-nl30/",
       "title": "DCAT-AP-NL",
       "publisher": "Geonovum",
       "id": "dcat-ap-nl"
@@ -1148,7 +1148,7 @@ body:has(input[name=color-scheme][value=dark]:checked) .hljs{
             <a rel="license" href="https://creativecommons.org/licenses/by/4.0/legalcode" class="subfoot"><img class="license" src="https://gitdocumentatie.logius.nl/publicatie/respec/media/logos/cc-by.svg" alt="Logo Creative Commons Attribution 4.0 International Public License"><br> Creative Commons Attribution 4.0 International Public License</a>
           </p>
     <hr title="Separator for header">
-  </div><section id="sotd" class="introductory"><h2>Status van dit document</h2><p>Dit is een werkversie die op elk moment kan worden gewijzigd, verwijderd of vervangen door andere documenten. Het is geen door het TO goedgekeurde consultatieversie.</p></section><nav id="toc"><h2 class="introductory" id="inhoudsopgave">Inhoudsopgave</h2><ol class="toc"><li class="tocline"><a class="tocxref" href="#sotd">Status van dit document</a></li><li class="tocline"><a class="tocxref" href="#conformance">Conformiteit</a></li><li class="tocline"><a class="tocxref" href="#abstract">Samenvatting</a></li><li class="tocline"><a class="tocxref" href="#inleiding"><bdi class="secno">1. </bdi>Inleiding</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#doel"><bdi class="secno">1.1 </bdi>Doel</a></li><li class="tocline"><a class="tocxref" href="#doelgroep"><bdi class="secno">1.2 </bdi>Doelgroep</a></li><li class="tocline"><a class="tocxref" href="#scope"><bdi class="secno">1.3 </bdi>Scope</a></li><li class="tocline"><a class="tocxref" href="#delta-principe"><bdi class="secno">1.4 </bdi>Delta-principe</a></li><li class="tocline"><a class="tocxref" href="#niveaus"><bdi class="secno">1.5 </bdi>Niveaus van toegangsbeleid</a></li><li class="tocline"><a class="tocxref" href="#leeswijzer"><bdi class="secno">1.6 </bdi>Leeswijzer</a></li></ol></li><li class="tocline"><a class="tocxref" href="#terminologie"><bdi class="secno">2. </bdi>Terminologie</a></li><li class="tocline"><a class="tocxref" href="#conformiteit"><bdi class="secno">3. </bdi>Conformiteit</a></li><li class="tocline"><a class="tocxref" href="#informatiemodel"><bdi class="secno">4. </bdi>Informatiemodel</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#im-policy"><bdi class="secno">4.1 </bdi>Policy</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#im-beleidssoorten"><bdi class="secno">4.1.1 </bdi>Beleidssoorten</a></li></ol></li><li class="tocline"><a class="tocxref" href="#im-offer-request-agreement"><bdi class="secno">4.2 </bdi>Offer, Request en Agreement</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#im-totstandkoming"><bdi class="secno">4.2.1 </bdi>Aanbod, verzoek en overeenkomst per niveau</a></li><li class="tocline"><a class="tocxref" href="#im-beleidsrelaties"><bdi class="secno">4.2.2 </bdi>Relaties tussen Offer, Request en Agreement</a></li><li class="tocline"><a class="tocxref" href="#im-dsp"><bdi class="secno">4.2.3 </bdi>Gebruik met het Dataspace Protocol</a></li></ol></li><li class="tocline"><a class="tocxref" href="#im-partijen"><bdi class="secno">4.3 </bdi>Partijen</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#identificatie-van-partijen"><bdi class="secno">4.3.1 </bdi>Identificatie van partijen</a></li><li class="tocline"><a class="tocxref" href="#doelgroepen-als-partycollection"><bdi class="secno">4.3.2 </bdi>Doelgroepen als PartyCollection</a></li></ol></li><li class="tocline"><a class="tocxref" href="#im-regels"><bdi class="secno">4.4 </bdi>Regels</a></li><li class="tocline"><a class="tocxref" href="#im-assets"><bdi class="secno">4.5 </bdi>Assets</a></li><li class="tocline"><a class="tocxref" href="#im-constraints"><bdi class="secno">4.6 </bdi>Constraints en refinements</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#im-technisch-beleid"><bdi class="secno">4.6.1 </bdi>Toets tegen technisch beleid</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#im-conformstopolicy"><bdi class="secno">4.6.1.1 </bdi>Operator <code>apnl:conformsToPolicy</code></a></li><li class="tocline"><a class="tocxref" href="#im-verwerkingsverzoek"><bdi class="secno">4.6.1.2 </bdi>LeftOperand <code>apnl:verwerkingsverzoek</code></a></li><li class="tocline"><a class="tocxref" href="#im-verwerkingsverzoek-klasse"><bdi class="secno">4.6.1.3 </bdi>Klasse <code>apnl:Verwerkingsverzoek</code></a></li></ol></li></ol></li></ol></li><li class="tocline"><a class="tocxref" href="#linked-data"><bdi class="secno">5. </bdi>Linked Data-integratie</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#ld-ontologie"><bdi class="secno">5.1 </bdi>Ontologie en namespace</a></li><li class="tocline"><a class="tocxref" href="#eigenaarschap-van-vocabulaires-en-waardelijsten"><bdi class="secno">5.2 </bdi>Eigenaarschap van vocabulaires en waardelijsten</a></li><li class="tocline"><a class="tocxref" href="#ld-dcat-ap-nl"><bdi class="secno">5.3 </bdi>Integratie in DCAT-AP-NL</a></li><li class="tocline"><a class="tocxref" href="#nederlandse-standaarden"><bdi class="secno">5.4 </bdi>Nederlandse standaarden</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#tooi"><bdi class="secno">5.4.1 </bdi>TOOI</a></li></ol></li><li class="tocline"><a class="tocxref" href="#europese-standaarden"><bdi class="secno">5.5 </bdi>Europese standaarden</a></li><li class="tocline"><a class="tocxref" href="#internationale-vocabulaires"><bdi class="secno">5.6 </bdi>Internationale vocabulaires</a></li><li class="tocline"><a class="tocxref" href="#vocabulairekeuze-per-begrip"><bdi class="secno">5.7 </bdi>Vocabulairekeuze per begrip</a></li></ol></li><li class="tocline"><a class="tocxref" href="#visualisatie"><bdi class="secno">6. </bdi>Visualisatie</a></li><li class="tocline"><a class="tocxref" href="#waardelijsten"><bdi class="secno">7. </bdi>Waardelijsten en registers</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#reg-tooi"><bdi class="secno">7.1 </bdi>TOOI</a></li><li class="tocline"><a class="tocxref" href="#reg-leftoperands"><bdi class="secno">7.2 </bdi>Erkende leftOperands</a></li></ol></li><li class="tocline"><a class="tocxref" href="#bijlage-voorbeelden"><bdi class="secno">A. </bdi>Voorbeelden</a></li><li class="tocline"><a class="tocxref" href="#bijlage-verhouding"><bdi class="secno">B. </bdi>Verhouding tot de Visualisation Note, AuthZEN en ODRL 3</a></li><li class="tocline"><a class="tocxref" href="#index"><bdi class="secno">C. </bdi>Index</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#index-defined-here"><bdi class="secno">C.1 </bdi>Termen gedefinieerd door deze specificatie</a></li><li class="tocline"><a class="tocxref" href="#index-defined-elsewhere"><bdi class="secno">C.2 </bdi>Termen gedefinieerd door verwijzing</a></li></ol></li><li class="tocline"><a class="tocxref" href="#references"><bdi class="secno">D. </bdi>Referenties</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#normatieve-referenties"><bdi class="secno">D.1 </bdi>Normatieve referenties</a></li><li class="tocline"><a class="tocxref" href="#informatieve-referenties"><bdi class="secno">D.2 </bdi>Informatieve referenties</a></li></ol></li></ol></nav><section id="conformance" class="introductory"><div class="header-wrapper"><h2 id="conformiteit-0">Conformiteit</h2><a class="self-link" href="#conformance" aria-label="Permalink for this Section"></a></div><p>Naast onderdelen die als niet-normatief gemarkeerd zijn, zijn ook alle diagrammen, voorbeelden, en noten in dit document niet-normatief. Verder is alles in dit document normatief.</p><p>
+  </div><section id="sotd" class="introductory"><h2>Status van dit document</h2><p>Dit is een werkversie die op elk moment kan worden gewijzigd, verwijderd of vervangen door andere documenten. Het is geen door het TO goedgekeurde consultatieversie.</p></section><nav id="toc"><h2 class="introductory" id="inhoudsopgave">Inhoudsopgave</h2><ol class="toc"><li class="tocline"><a class="tocxref" href="#sotd">Status van dit document</a></li><li class="tocline"><a class="tocxref" href="#conformance">Conformiteit</a></li><li class="tocline"><a class="tocxref" href="#abstract">Samenvatting</a></li><li class="tocline"><a class="tocxref" href="#inleiding"><bdi class="secno">1. </bdi>Inleiding</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#doel"><bdi class="secno">1.1 </bdi>Doel</a></li><li class="tocline"><a class="tocxref" href="#doelgroep"><bdi class="secno">1.2 </bdi>Doelgroep</a></li><li class="tocline"><a class="tocxref" href="#scope"><bdi class="secno">1.3 </bdi>Scope</a></li><li class="tocline"><a class="tocxref" href="#delta-principe"><bdi class="secno">1.4 </bdi>Delta-principe</a></li><li class="tocline"><a class="tocxref" href="#niveaus"><bdi class="secno">1.5 </bdi>Niveaus van toegangsbeleid</a></li><li class="tocline"><a class="tocxref" href="#leeswijzer"><bdi class="secno">1.6 </bdi>Leeswijzer</a></li></ol></li><li class="tocline"><a class="tocxref" href="#terminologie"><bdi class="secno">2. </bdi>Terminologie</a></li><li class="tocline"><a class="tocxref" href="#conformiteit"><bdi class="secno">3. </bdi>Conformiteit</a></li><li class="tocline"><a class="tocxref" href="#informatiemodel"><bdi class="secno">4. </bdi>Informatiemodel</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#im-policy"><bdi class="secno">4.1 </bdi>Policy</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#im-beleidssoorten"><bdi class="secno">4.1.1 </bdi>Beleidssoorten</a></li></ol></li><li class="tocline"><a class="tocxref" href="#im-offer-request-agreement"><bdi class="secno">4.2 </bdi>Offer, Request en Agreement</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#im-totstandkoming"><bdi class="secno">4.2.1 </bdi>Aanbod, verzoek en overeenkomst per niveau</a></li><li class="tocline"><a class="tocxref" href="#im-beleidsrelaties"><bdi class="secno">4.2.2 </bdi>Relaties tussen Offer, Request en Agreement</a></li><li class="tocline"><a class="tocxref" href="#im-dsp"><bdi class="secno">4.2.3 </bdi>Gebruik met het Dataspace Protocol</a></li></ol></li><li class="tocline"><a class="tocxref" href="#im-partijen"><bdi class="secno">4.3 </bdi>Partijen</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#identificatie-van-partijen"><bdi class="secno">4.3.1 </bdi>Identificatie van partijen</a></li><li class="tocline"><a class="tocxref" href="#doelgroepen-als-partycollection"><bdi class="secno">4.3.2 </bdi>Doelgroepen als PartyCollection</a></li></ol></li><li class="tocline"><a class="tocxref" href="#im-regels"><bdi class="secno">4.4 </bdi>Regels</a></li><li class="tocline"><a class="tocxref" href="#im-assets"><bdi class="secno">4.5 </bdi>Assets</a></li><li class="tocline"><a class="tocxref" href="#im-constraints"><bdi class="secno">4.6 </bdi>Constraints en refinements</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#im-technisch-beleid"><bdi class="secno">4.6.1 </bdi>Toets tegen technisch beleid</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#im-conformstopolicy"><bdi class="secno">4.6.1.1 </bdi>Operator <code>apnl:conformsToPolicy</code></a></li><li class="tocline"><a class="tocxref" href="#im-verwerkingsverzoek"><bdi class="secno">4.6.1.2 </bdi>LeftOperand <code>apnl:verwerkingsverzoek</code></a></li><li class="tocline"><a class="tocxref" href="#im-verwerkingsverzoek-klasse"><bdi class="secno">4.6.1.3 </bdi>Klasse <code>apnl:Verwerkingsverzoek</code></a></li></ol></li></ol></li></ol></li><li class="tocline"><a class="tocxref" href="#linked-data"><bdi class="secno">5. </bdi>Linked Data-integratie</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#ld-ontologie"><bdi class="secno">5.1 </bdi>Ontologie en namespace</a></li><li class="tocline"><a class="tocxref" href="#eigenaarschap-van-vocabulaires-en-waardelijsten"><bdi class="secno">5.2 </bdi>Eigenaarschap van vocabulaires en waardelijsten</a></li><li class="tocline"><a class="tocxref" href="#ld-dcat-ap-nl"><bdi class="secno">5.3 </bdi>Integratie in DCAT-AP-NL</a></li><li class="tocline"><a class="tocxref" href="#nederlandse-standaarden"><bdi class="secno">5.4 </bdi>Nederlandse standaarden</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#tooi"><bdi class="secno">5.4.1 </bdi>TOOI</a></li></ol></li><li class="tocline"><a class="tocxref" href="#europese-standaarden"><bdi class="secno">5.5 </bdi>Europese standaarden</a></li><li class="tocline"><a class="tocxref" href="#internationale-vocabulaires"><bdi class="secno">5.6 </bdi>Internationale vocabulaires</a></li></ol></li><li class="tocline"><a class="tocxref" href="#index"><bdi class="secno">A. </bdi>Index</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#index-defined-here"><bdi class="secno">A.1 </bdi>Termen gedefinieerd door deze specificatie</a></li><li class="tocline"><a class="tocxref" href="#index-defined-elsewhere"><bdi class="secno">A.2 </bdi>Termen gedefinieerd door verwijzing</a></li></ol></li><li class="tocline"><a class="tocxref" href="#references"><bdi class="secno">B. </bdi>Referenties</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#normatieve-referenties"><bdi class="secno">B.1 </bdi>Normatieve referenties</a></li><li class="tocline"><a class="tocxref" href="#informatieve-referenties"><bdi class="secno">B.2 </bdi>Informatieve referenties</a></li></ol></li></ol></nav><section id="conformance" class="introductory"><div class="header-wrapper"><h2 id="conformiteit-0">Conformiteit</h2><a class="self-link" href="#conformance" aria-label="Permalink for this Section"></a></div><p>Naast onderdelen die als niet-normatief gemarkeerd zijn, zijn ook alle diagrammen, voorbeelden, en noten in dit document niet-normatief. Verder is alles in dit document normatief.</p><p>
         De trefwoorden <em class="rfc2119">AANBEVOLEN</em>, <em class="rfc2119">MAG</em>, <em class="rfc2119">MOET</em>, <em class="rfc2119">MOET NIET</em>, <em class="rfc2119">MOETEN</em>, <em class="rfc2119">MOGEN</em>, <em class="rfc2119">OPTIONEEL</em>, <em class="rfc2119">VEREIST</em>, <em class="rfc2119">ZOU</em> en <em class="rfc2119">ZOU NIET</em> in dit
         document moeten worden geïnterpreteerd als in
         <a href="https://www.rfc-editor.org/info/bcp14">BCP 14</a>
@@ -1171,9 +1171,7 @@ Delen van de tekst zijn nog niet ingevuld of staan als open punt gemarkeerd.</p>
 <section id="doel"><div class="header-wrapper"><h3 id="x1-1-doel"><bdi class="secno">1.1 </bdi>Doel</h3><a class="self-link" href="#doel" aria-label="Permalink for Section 1.1"></a></div>
 <p>ODRL (Open Digital Rights Language) biedt een gestandaardiseerde, machine-leesbare taal voor het eenduidig beschrijven van rechten, beperkingen en verplichtingen met betrekking tot digitale content, gegevens en services.</p>
 <p>ODRL-AP-NL definieert een applicatieprofiel op ODRL waarmee gegevensaanbieders en -afnemers toegangsbeleid voor gegevensverwerkingen bij het uitvoeren van publieke taken eenduidig kunnen omschrijven en beschikbaar maken.</p>
-<div class="note" role="note" id="issue-container-generatedID"><div role="heading" class="note-title marker" id="h-note" aria-level="4"><span>Noot</span><span class="issue-label">: Placeholder</span></div><div class="">
-Relatie met 'gewone' ODRL profielen expliciet maken. We zeggen nu applicatieprofiel omdat we expliciet niet een overheidsdomein definiëren. (Maar suggereren wel hoe je dat zou moeten willen doen)
-</div></div></section><section id="doelgroep"><div class="header-wrapper"><h3 id="x1-2-doelgroep"><bdi class="secno">1.2 </bdi>Doelgroep</h3><a class="self-link" href="#doelgroep" aria-label="Permalink for Section 1.2"></a></div>
+</section><section id="doelgroep"><div class="header-wrapper"><h3 id="x1-2-doelgroep"><bdi class="secno">1.2 </bdi>Doelgroep</h3><a class="self-link" href="#doelgroep" aria-label="Permalink for Section 1.2"></a></div>
 <p>Nederlandse overheden (Rijk, provincies, gemeenten en waterschappen) en instellingen uit de (semi-)publieke sector.</p>
 </section><section id="scope"><div class="header-wrapper"><h3 id="x1-3-scope"><bdi class="secno">1.3 </bdi>Scope</h3><a class="self-link" href="#scope" aria-label="Permalink for Section 1.3"></a></div>
 <p>Het profiel gaat over toegangsbeleid voor gegevensverwerkingen bij het uitvoeren van publieke taken.</p>
@@ -1202,9 +1200,7 @@ Beleid kan gebruikt worden om een concept uit te drukken als "medewerker van afd
 </div></div><div class="issue" id="issue-container-number-2"><div role="heading" class="issue-title marker" id="h-issue-0" aria-level="4"><span>Issue 2</span><span class="issue-label">: [2b] Patroon: doelbinding</span></div><div class="">
 Veel toegangsbeleid binnen de overheid wordt beperkt tot een gegeven doelbinding. Hier kan ook een standaardpatroon voor ontwikkeld worden; waarschijnlijk door een leftOperand voor dpv:Purpose te definiëren.
 </div></div></section><section id="delta-principe"><div class="header-wrapper"><h3 id="x1-4-delta-principe"><bdi class="secno">1.4 </bdi>Delta-principe</h3><a class="self-link" href="#delta-principe" aria-label="Permalink for Section 1.4"></a></div>
-<div class="note" role="note" id="issue-container-generatedID-0"><div role="heading" class="note-title marker" id="h-note-0" aria-level="4"><span>Noot</span><span class="issue-label">: Placeholder</span></div><div class="">
-Tekst van de werkgroep. Hier komt hoe het profiel zich beperkt tot wat bovenop de baseline komt.
-</div></div></section><section id="niveaus-van-toegangsbeleid"><div class="header-wrapper"><h3 id="niveaus"><bdi class="secno">1.5 </bdi>Niveaus van toegangsbeleid</h3><a class="self-link" href="#niveaus" aria-label="Permalink for Section 1.5"></a></div><p><em>Niet normatief</em></p>
+</section><section id="niveaus-van-toegangsbeleid"><div class="header-wrapper"><h3 id="niveaus"><bdi class="secno">1.5 </bdi>Niveaus van toegangsbeleid</h3><a class="self-link" href="#niveaus" aria-label="Permalink for Section 1.5"></a></div><p><em>Niet normatief.</em></p>
 <p>Toegangsbeleid bestaat op meerdere niveaus. Het niveau volgt uit het object waartoe toegang wordt verleend.</p>
 <table>
 <thead>
@@ -1235,7 +1231,7 @@ Tekst van de werkgroep. Hier komt hoe het profiel zich beperkt tot wat bovenop d
 </tr>
 </tbody></table>
 <p>Het informatiemodelniveau beschrijft de gegevens los van de techniek. Het applicatieniveau beschrijft de technische toegang. Dat niveau kan zich herhalen: in een keten heeft elke schakel eigen applicatiebeleid. Beleid op het applicatieniveau autoriseert op operaties of functies. Welke gegevens die opleveren, volgt uit het informatiemodelniveau.</p>
-<div class="note" role="note" id="issue-container-generatedID-1"><div role="heading" class="note-title marker" id="h-note-1" aria-level="4"><span>Noot</span><span class="issue-label">: Datastelsels</span></div><div class="">
+<div class="note" role="note" id="issue-container-generatedID"><div role="heading" class="note-title marker" id="h-note" aria-level="4"><span>Noot</span><span class="issue-label">: Datastelsels</span></div><div class="">
 Beleid voor toetreding tot een datastelsel valt buiten de scope. Een datastelsel is in dit profiel geen doelobject van beleid. De voorwaarden van een datastelsel kunnen wel als samenhangende set van toestemmingen, verboden en verplichtingen worden gepubliceerd. Beleid op een dataset hergebruikt die regels.
 </div></div><div class="issue" id="issue-container-number-3"><div role="heading" class="issue-title marker" id="h-issue-1" aria-level="4"><span>Issue 3</span><span class="issue-label">: [5] Relatie tussen de niveaus en MIM</span></div><div class="">
 Er is nog niet vastgelegd hoe beleid op een lager niveau verwijst naar het beleid op het niveau erboven waarbinnen het geldt, en hoe de objecten van de niveaus aan elkaar hangen. Dit zou met <code>prov:wasDerivedFrom</code> kunnen gebeuren, maar dat heeft ook overlap met versionering.
@@ -1243,16 +1239,12 @@ Er is nog niet vastgelegd hoe beleid op een lager niveau verwijst naar het belei
 In de gesprekken bleek dat er een sterke koppeling lijkt te zijn tussen de genoemde niveaus en MIM-niveaus.
 Er moet nog verkend worden met MIM-specialisten of die koppeling echt één op één standhoudt. Het toekomstbeeld van niveaus die direct vertaald kunnen worden naar MIM-modellen op de corresponderende niveaus werd als waardevol gezien.
 </div></div></section><section id="leeswijzer"><div class="header-wrapper"><h3 id="x1-6-leeswijzer"><bdi class="secno">1.6 </bdi>Leeswijzer</h3><a class="self-link" href="#leeswijzer" aria-label="Permalink for Section 1.6"></a></div>
-<div class="note" role="note" id="issue-container-generatedID-2"><div role="heading" class="note-title marker" id="h-note-2" aria-level="4"><span>Noot</span><span class="issue-label">: Placeholder</span></div><div class="">
-Tekst van de werkgroep. Hier komt de opbouw van dit document.
-</div></div></section></section>
+</section></section>
   <section id="terminologie"><div class="header-wrapper"><h2 id="x2-terminologie"><bdi class="secno">2. </bdi>Terminologie</h2><a class="self-link" href="#terminologie" aria-label="Permalink for Section 2."></a></div>
-<div class="note" role="note" id="issue-container-generatedID-3"><div role="heading" class="note-title marker" id="h-note-3" aria-level="3"><span>Noot</span><span class="issue-label">: Placeholder</span></div><div class="">
-Tekst van de werkgroep. Hier komen de begrippen van het profiel en hun koppeling aan ODRL-termen.
-</div></div><p>De sleutelwoorden <em class="rfc2119">MOET</em>, <em class="rfc2119">MOET NIET</em>, <em class="rfc2119">VEREIST</em>, <em class="rfc2119">MAG</em> NIET, <em class="rfc2119">ZOU</em> <em class="rfc2119">MOETEN</em>, <em class="rfc2119">ZOU NIET</em>
+<p>De sleutelwoorden <em class="rfc2119">MOET</em>, <em class="rfc2119">MOET NIET</em>, <em class="rfc2119">VEREIST</em>, <em class="rfc2119">MAG</em> NIET, <em class="rfc2119">ZOU</em> <em class="rfc2119">MOETEN</em>, <em class="rfc2119">ZOU NIET</em>
 <em class="rfc2119">MOETEN</em>, <em class="rfc2119">AANBEVOLEN</em> en <em class="rfc2119">OPTIONEEL</em> in dit document worden geïnterpreteerd zoals
-beschreven in [<cite><a class="bibref" data-link-type="biblio" href="#bib-rfc2119" title="Key words for use in RFCs to Indicate Requirement Levels">rfc2119</a></cite>].</p>
-<p><strong>Brugtabel</strong></p>
+beschreven in [<cite><a class="bibref" data-link-type="biblio" href="#bib-rfc2119" title="Key words for use in RFCs to Indicate Requirement Levels">RFC2119</a></cite>].</p>
+<p><strong>Brugtabel:</strong></p>
 <table>
 <thead>
 <tr>
@@ -1285,10 +1277,8 @@ beschreven in [<cite><a class="bibref" data-link-type="biblio" href="#bib-rfc211
 Soms wordt policy/beleid gebruikt als algemeen concept en soms als verwijzing naar de concrete klasse in ODRL. Daar moet een standaard formatteringsconventie voor komen en het document moet gecontroleerd worden of dat overal goed is gebeurd.
 </div></div></section>
   <section id="conformiteit"><div class="header-wrapper"><h2 id="x3-conformiteit"><bdi class="secno">3. </bdi>Conformiteit</h2><a class="self-link" href="#conformiteit" aria-label="Permalink for Section 3."></a></div>
-<div class="note" role="note" id="issue-container-generatedID-4"><div role="heading" class="note-title marker" id="h-note-4" aria-level="3"><span>Noot</span><span class="issue-label">: Placeholder</span></div><div class="">
-Tekst van de werkgroep. Hier komt wanneer een policy of implementatie conform ODRL-AP-NL is.
-</div></div><p><strong>Baseline.</strong> De eisen die [<cite><a class="bibref" data-link-type="biblio" href="#bib-odrl" title="ODRL Information Model 2.2">ODRL</a></cite>] 2.2 al stelt; de profielverklaring volgens [<cite><a class="bibref" data-link-type="biblio" href="#bib-odrl-profile-bp" title="ODRL V2.2 Profile Best Practices">ODRL-PROFILE-BP</a></cite>].</p>
-<p><strong>Overzicht normatieve uitspraken</strong></p>
+<p><strong>Baseline.</strong> De eisen die [<cite><a class="bibref" data-link-type="biblio" href="#bib-odrl" title="ODRL Information Model 2.2">ODRL</a></cite>] 2.2 al stelt; de profielverklaring volgens [<cite><a class="bibref" data-link-type="biblio" href="#bib-odrl-profile-bp" title="ODRL V2.2 Profile Best Practices">ODRL-PROFILE-BP</a></cite>].</p>
+<p><strong>Overzicht normatieve uitspraken:</strong></p>
 <table>
 <thead>
 <tr>
@@ -1385,18 +1375,16 @@ Tekst van de werkgroep. Hier komt wanneer een policy of implementatie conform OD
 </tbody></table>
 </section>
   <section id="informatiemodel"><div class="header-wrapper"><h2 id="x4-informatiemodel"><bdi class="secno">4. </bdi>Informatiemodel</h2><a class="self-link" href="#informatiemodel" aria-label="Permalink for Section 4."></a></div>
-<div class="note" role="note" id="issue-container-generatedID-5"><div role="heading" class="note-title marker" id="h-note-5" aria-level="3"><span>Noot</span><span class="issue-label">: Placeholder</span></div><div class="">
-Tekst van de werkgroep. Hier komt de opbouw van de Nederlandse toevoegingen per ODRL-klasse.
-</div></div><p><strong>Baseline.</strong> Het informatiemodel van [<cite><a class="bibref" data-link-type="biblio" href="#bib-odrl" title="ODRL Information Model 2.2">ODRL</a></cite>] 2.2.</p>
+<p><strong>Baseline.</strong> Het informatiemodel van [<cite><a class="bibref" data-link-type="biblio" href="#bib-odrl" title="ODRL Information Model 2.2">ODRL</a></cite>] 2.2.</p>
 <div class="issue" id="issue-container-number-6"><div role="heading" class="issue-title marker" id="h-issue-4" aria-level="3"><span>Issue 6</span><span class="issue-label">: [10] Beperken van toegestane acties</span></div><div class="">
 Er zou gekozen kunnen worden om voor acties een standaard stramien te kiezen; waarschijnlijk gebaseerd op GDPR-termen die mogelijk in DPV beschikbaar zijn. Waarschijnlijk is dit te beperkend; maar het is nog niet expliciet besproken als onderwerp.
 </div></div><div class="issue" id="issue-container-number-7"><div role="heading" class="issue-title marker" id="h-issue-5" aria-level="3"><span>Issue 7</span><span class="issue-label">: [11] Klassenbeschrijvingen</span></div><div class="">
 Er moet gekozen worden hoe het profiel weer te geven. DCAT-AP-NL benoemt alle relaties per klasse. ODRL-AP-NL geeft aan delta's te willen definiëren. Die twee aanpakken lijken met elkaar te conflicteren aangezien de ToC van een delta-aanpak per klasse/relatie een overzicht lijkt te impliceren.
 </div></div><section id="im-policy"><div class="header-wrapper"><h3 id="x4-1-policy"><bdi class="secno">4.1 </bdi>Policy</h3><a class="self-link" href="#im-policy" aria-label="Permalink for Section 4.1"></a></div>
-<div class="note" role="note" id="issue-container-generatedID-6"><div role="heading" class="note-title marker" id="h-note-6" aria-level="4"><span>Noot</span><span class="issue-label">: Placeholder</span></div><div class="">
-Tekst van de werkgroep. Hier komen de Nederlandse toevoegingen op odrl:Policy.
-</div></div><p><strong>Baseline.</strong> [<cite><a class="bibref" data-link-type="biblio" href="#bib-odrl" title="ODRL Information Model 2.2">ODRL</a></cite>] 2.2: de klasse Policy. Voor links tussen policies en voor versies en tijd, zie <a href="#visualisatie" data-matched-text="[[[#visualisatie]]]" class="sec-ref"><bdi class="secno">6. </bdi>Visualisatie</a>.</p>
-<div class="issue" id="issue-container-number-8"><div role="heading" class="issue-title marker" id="h-issue-6" aria-level="4"><span>Issue 8</span><span class="issue-label">: [13] Verwijzen naar wetgeving</span></div><div class="">
+<p><strong>Baseline.</strong> [<cite><a class="bibref" data-link-type="biblio" href="#bib-odrl" title="ODRL Information Model 2.2">ODRL</a></cite>] 2.2: de klasse Policy.</p>
+<div class="issue" id="issue-container-number-8"><div role="heading" class="issue-title marker" id="h-issue-6" aria-level="4"><span>Issue 8</span><span class="issue-label">: [46a] Versies en tijd</span></div><div class="">
+De ODRL Visualisation Note [<cite><a class="bibref" data-link-type="biblio" href="#bib-odrl-vis" title="ODRL Visualisation Note">ODRL-VIS</a></cite>] beschrijft een conventie voor versies van beleid en de periode waarin een versie geldt. Het is niet zeker dat de Note internationaal wordt overgenomen. Voorstel (werkgroep van 24 november 2026, nog niet in de schrijversgroep besproken): de conventie hier opnemen als Nederlandse conventie, en niet naar de Note verwijzen als baseline.
+</div></div><div class="issue" id="issue-container-number-9"><div role="heading" class="issue-title marker" id="h-issue-7" aria-level="4"><span>Issue 9</span><span class="issue-label">: [13] Verwijzen naar wetgeving</span></div><div class="">
 Voorstel uit het overleg van 25 november 2026.<ul>
 <li>Het profiel verwijst naar wetgeving als <code>eli:LegalResource</code> uit [<cite><a class="bibref" data-link-type="biblio" href="#bib-eli" title="European Legislation Identifier (ELI)">ELI</a></cite>], zoals [<cite><a class="bibref" data-link-type="biblio" href="#bib-cpsv-ap" title="Core Public Service Vocabulary Application Profile (CPSV-AP)">CPSV-AP</a></cite>] en [<cite><a class="bibref" data-link-type="biblio" href="#bib-dcat-ap-nl" title="DCAT-AP-NL">DCAT-AP-NL</a></cite>] dat doen.</li>
 <li>ELI is in Nederland nog niet geïmplementeerd. De realisatie wordt verwacht vanaf het tweede kwartaal van 2027. Tot die tijd bestaan er geen ELI-identifiers om naar te verwijzen.</li>
@@ -1408,9 +1396,7 @@ Voorstel uit het overleg van 25 november 2026.<ul>
 <p>De beleidssoorten <code>odrl:Ticket</code>, <code>odrl:Assertion</code> en <code>odrl:Privacy</code> uit [<cite><a class="bibref" data-link-type="biblio" href="#bib-odrl-vocab" title="ODRL Vocabulary &amp; Expression 2.2">ODRL-VOCAB</a></cite>] <em class="rfc2119">MOGEN</em> NIET worden gebruikt.</p>
 </section></section>
 <section id="im-offer-request-agreement"><div class="header-wrapper"><h3 id="x4-2-offer-request-en-agreement"><bdi class="secno">4.2 </bdi>Offer, Request en Agreement</h3><a class="self-link" href="#im-offer-request-agreement" aria-label="Permalink for Section 4.2"></a></div>
-<div class="note" role="note" id="issue-container-generatedID-7"><div role="heading" class="note-title marker" id="h-note-7" aria-level="4"><span>Noot</span><span class="issue-label">: Placeholder</span></div><div class="">
-Tekst van de werkgroep. Hier komen de Nederlandse toevoegingen op Offer, Request en Agreement en hun onderlinge relaties.
-</div></div><p><strong>Baseline.</strong> [<cite><a class="bibref" data-link-type="biblio" href="#bib-odrl" title="ODRL Information Model 2.2">ODRL</a></cite>] 2.2: de beleidssoorten Offer en Agreement; [<cite><a class="bibref" data-link-type="biblio" href="#bib-odrl-vocab" title="ODRL Vocabulary &amp; Expression 2.2">ODRL-VOCAB</a></cite>]: Request.</p>
+<p><strong>Baseline.</strong> [<cite><a class="bibref" data-link-type="biblio" href="#bib-odrl" title="ODRL Information Model 2.2">ODRL</a></cite>] 2.2: de beleidssoorten Offer en Agreement; [<cite><a class="bibref" data-link-type="biblio" href="#bib-odrl-vocab" title="ODRL Vocabulary &amp; Expression 2.2">ODRL-VOCAB</a></cite>]: Request.</p>
 <section id="aanbod-verzoek-en-overeenkomst-per-niveau"><div class="header-wrapper"><h4 id="im-totstandkoming"><bdi class="secno">4.2.1 </bdi>Aanbod, verzoek en overeenkomst per niveau</h4><a class="self-link" href="#im-totstandkoming" aria-label="Permalink for Section 4.2.1"></a></div><p>Op elk niveau uit <a href="#niveaus" data-matched-text="[[[#niveaus]]]" class="sec-ref"><bdi class="secno">1.5 </bdi>Niveaus van toegangsbeleid</a> kan beleid drie stappen doorlopen: een aanbod (<code>odrl:Offer</code>), een verzoek (<code>odrl:Request</code>) en een overeenkomst (<code>odrl:Agreement</code>). Een aanbod stelt de voorwaarden voor iedere afnemer. Een overeenkomst legt vast wat voor één afnemer geldt.</p>
 <table>
 <thead>
@@ -1438,7 +1424,7 @@ Tekst van de werkgroep. Hier komen de Nederlandse toevoegingen op Offer, Request
 </tbody></table>
 <p>Een verzoek is een <code>odrl:Request</code> in de betekenis van [<cite><a class="bibref" data-link-type="biblio" href="#bib-odrl-vocab" title="ODRL Vocabulary &amp; Expression 2.2">ODRL-VOCAB</a></cite>]: 'A Policy that proposes a Rule over an Asset from an assignee'. De afnemer is de assignee en <em class="rfc2119">MOET</em> in het verzoek staan. De aanbieder <em class="rfc2119">MAG</em> als assigner in het verzoek staan.</p>
 <p>Offer, Request en Agreement zijn in ODRL disjuncte klassen. Elke stap is daarom een eigen policy met een eigen <code>uid</code>. De relaties tussen de stappen staan in <a href="#im-beleidsrelaties" data-matched-text="[[[#im-beleidsrelaties]]]" class="sec-ref"><bdi class="secno">4.2.2 </bdi>Relaties tussen Offer, Request en Agreement</a>. De aansluiting op [<cite><a class="bibref" data-link-type="biblio" href="#bib-dsp" title="Dataspace Protocol">DSP</a></cite>] staat in <a href="#im-dsp" data-matched-text="[[[#im-dsp]]]" class="sec-ref"><bdi class="secno">4.2.3 </bdi>Gebruik met het Dataspace Protocol</a>.</p>
-<div class="issue" id="issue-container-number-9"><div role="heading" class="issue-title marker" id="h-issue-7" aria-level="5"><span>Issue 9</span><span class="issue-label">: [51] Verzoek zonder aanbod</span></div><div class="">
+<div class="issue" id="issue-container-number-10"><div role="heading" class="issue-title marker" id="h-issue-8" aria-level="5"><span>Issue 10</span><span class="issue-label">: [51] Verzoek zonder aanbod</span></div><div class="">
 Een verzoek komt in dit profiel altijd voort uit een aanbod. Een verzoek zonder voorafgaand aanbod, zoals een aanvraag voor een datavergunning, valt daarmee buiten het profiel. Te bespreken of dit relevant is, nu elke dataset een aanbod <em class="rfc2119">MOET</em> hebben.
 </div></div></section><section id="relaties-tussen-offer-request-en-agreement"><div class="header-wrapper"><h4 id="im-beleidsrelaties"><bdi class="secno">4.2.2 </bdi>Relaties tussen Offer, Request en Agreement</h4><a class="self-link" href="#im-beleidsrelaties" aria-label="Permalink for Section 4.2.2"></a></div><p>De relaties tussen aanbod, verzoek en overeenkomst worden vastgelegd met <code>prov:wasDerivedFrom</code> uit [<cite><a class="bibref" data-link-type="biblio" href="#bib-prov-o" title="PROV-O: The PROV Ontology">PROV-O</a></cite>]. De beleidssoorten aan beide kanten bepalen de betekenis van de relatie.</p>
 <table>
@@ -1504,14 +1490,14 @@ ex:overeenkomst a odrl:Agreement ;
 </tr>
 </tbody></table>
 <p>Aanbod, verzoek en overeenkomst <em class="rfc2119">MOETEN</em> met <code>prov:wasDerivedFrom</code> aan elkaar gerelateerd zijn, volgens <a href="#im-beleidsrelaties" data-matched-text="[[[#im-beleidsrelaties]]]" class="sec-ref"><bdi class="secno">4.2.2 </bdi>Relaties tussen Offer, Request en Agreement</a>.</p>
-<div class="issue" id="issue-container-number-10"><div role="heading" class="issue-title marker" id="h-issue-8" aria-level="5"><span>Issue 10</span><span class="issue-label">: [52] Versie van DSP</span></div><div class="">
+<div class="issue" id="issue-container-number-11"><div role="heading" class="issue-title marker" id="h-issue-9" aria-level="5"><span>Issue 11</span><span class="issue-label">: [52] Versie van DSP</span></div><div class="">
 Deze paragraaf is gebaseerd op DSP 2024-1. Na te gaan in DSP 2025-1: of het verzoek van de afnemer daar een eigen type heeft, en hoe een <code>odrl:Request</code> daarop wordt afgebeeld.
-</div></div><div class="issue" id="issue-container-number-11"><div role="heading" class="issue-title marker" id="h-issue-9" aria-level="5"><span>Issue 11</span><span class="issue-label">: [53] Wanneer past een verzoek bij een aanbod</span></div><div class="">
+</div></div><div class="issue" id="issue-container-number-12"><div role="heading" class="issue-title marker" id="h-issue-10" aria-level="5"><span>Issue 12</span><span class="issue-label">: [53] Wanneer past een verzoek bij een aanbod</span></div><div class="">
 Te bespreken: of het profiel vastlegt wanneer een verzoek bij een aanbod past, zodat een aanbieder een verzoek automatisch kan aanvaarden. Uitgangspunt kan zijn dat een verzoek niet meer vraagt dan het aanbod toestaat en niets raakt wat het aanbod verbiedt. Eerder werk: DUODRL (Pandit en Esteves, 2024) en de vergelijkingssemantiek van Salas e.a. (2025).
 </div></div></section></section>
 <section id="im-partijen"><div class="header-wrapper"><h3 id="x4-3-partijen"><bdi class="secno">4.3 </bdi>Partijen</h3><a class="self-link" href="#im-partijen" aria-label="Permalink for Section 4.3"></a></div>
 <section id="identificatie-van-partijen"><div class="header-wrapper"><h4 id="x4-3-1-identificatie-van-partijen"><bdi class="secno">4.3.1 </bdi>Identificatie van partijen</h4><a class="self-link" href="#identificatie-van-partijen" aria-label="Permalink for Section 4.3.1"></a></div>
-<p>Het is <em class="rfc2119">AANBEVOLEN</em> om een overheidsorganisatie als <code>odrl:Party</code> te identificeren met haar identifier uit [<cite><a class="bibref" data-link-type="biblio" href="#bib-tooi" title="Thesaurus en Ontologie Overheidsinformatie (TOOI)">TOOI</a></cite>], als IRI van de partij. TOOI kent een register per soort organisatie, zie <a href="#reg-tooi" data-matched-text="[[[#reg-tooi]]]" class="sec-ref"><bdi class="secno">7.1 </bdi>TOOI</a>. De identifier verwijst naar de registratie met naam, soort en overige kenmerken van de organisatie; een policy herhaalt die niet en volstaat met een <code>rdfs:label</code>.</p>
+<p>Het is <em class="rfc2119">AANBEVOLEN</em> om een overheidsorganisatie als <code>odrl:Party</code> te identificeren met haar identifier uit [<cite><a class="bibref" data-link-type="biblio" href="#bib-tooi" title="Thesaurus en Ontologie Overheidsinformatie (TOOI)">TOOI</a></cite>], als IRI van de partij. TOOI kent een register per soort organisatie. De identifier verwijst naar de registratie met naam, soort en overige kenmerken van de organisatie; een policy herhaalt die niet en volstaat met een <code>rdfs:label</code>.</p>
 <aside class="example" id="example-een-gemeente-als-partij"><div class="marker">
     <a class="self-link" href="#example-een-gemeente-als-partij">Voorbeeld<bdi> 2</bdi></a><span class="example-title">: Een gemeente als partij</span>
   </div><pre><code class="turtle hljs" aria-busy="false">@prefix odrl: &lt;http://www.w3.org/ns/odrl/2/&gt; .
@@ -1520,7 +1506,7 @@ Te bespreken: of het profiel vastlegt wanneer een verzoek bij een aanbod past, z
 &lt;https://identifier.overheid.nl/tooi/id/gemeente/gm0363&gt; a odrl:Party ;
     rdfs:label "gemeente Amsterdam"@nl .
 </code></pre>
-</aside><div class="issue" id="issue-container-number-12"><div role="heading" class="issue-title marker" id="h-issue-10" aria-level="5"><span>Issue 12</span><span class="issue-label">: [20] Partijen die geen overheidsorganisatie zijn</span></div><div class="">
+</aside><div class="issue" id="issue-container-number-13"><div role="heading" class="issue-title marker" id="h-issue-11" aria-level="5"><span>Issue 13</span><span class="issue-label">: [20] Partijen die geen overheidsorganisatie zijn</span></div><div class="">
 Voor organisaties buiten TOOI (bedrijven, zorgaanbieders, onderwijsinstellingen) en voor de identificatie van natuurlijke personen is nog geen keuze gemaakt. Kandidaten: OIN, KVK-nummer, en voor personen het uitgangspunt dat zij in gepubliceerd beleid nooit individueel maar alleen als doelgroep voorkomen.
 </div></div></section><section id="doelgroepen-als-partycollection"><div class="header-wrapper"><h4 id="x4-3-2-doelgroepen-als-partycollection"><bdi class="secno">4.3.2 </bdi>Doelgroepen als PartyCollection</h4><a class="self-link" href="#doelgroepen-als-partycollection" aria-label="Permalink for Section 4.3.2"></a></div>
 <p>Het is <em class="rfc2119">AANBEVOLEN</em> om een doelgroep (alle burgers, de inwoners van een gemeente, de medewerkers van een afdeling) te modelleren als <code>odrl:PartyCollection</code>, niet als <code>odrl:Party</code>. Een subset is een PartyCollection met <code>odrl:source</code> naar de bredere collectie en een <code>odrl:refinement</code> die de subset afbakent.</p>
@@ -1601,28 +1587,21 @@ ex:regel-inzage a odrl:Permission ;
     odrl:target ex:mijn-dossier .
 </code></pre>
 </aside><p>De refinement bepaalt wie tot de doelgroep behoort, niet hoe de PDP het kenmerk bij een toegangsverzoek vaststelt.</p>
-<div class="issue" id="issue-container-number-13"><div role="heading" class="issue-title marker" id="h-issue-11" aria-level="5"><span>Issue 13</span><span class="issue-label">: [21] Erkende leftOperands</span></div><div class="">
+<div class="issue" id="issue-container-number-14"><div role="heading" class="issue-title marker" id="h-issue-12" aria-level="5"><span>Issue 14</span><span class="issue-label">: [21] Erkende leftOperands</span></div><div class="">
 Het profiel moet kiezen hoe om te gaan met het definiëren van leftOperands. Een beperkt aantal (bijvoorbeeld verwerkingsverzoek) zou in dit profiel gedefinieerd kunnen worden maar een overzicht van alle mogelijke leftOperands voor overheidscontext lijkt niet in scope. Mogelijk kan ook voor ODRL-AP-NL scope gekozen worden om leftOperands toe te staan zonder dat deze expliciet gedefinieerd hoeven te worden (en dus van ODRL 2.2 af te wijken daarin).
 </div></div><p><strong>Meerdere groepen.</strong> Een PartyCollection heeft ten hoogste één <code>odrl:source</code>, en meerdere refinements vormen een doorsnede. Een vereniging van groepen wordt daarom niet als één collectie vastgelegd, maar als een regel per groep, of als subsets van een bestaande, ruimere collectie. Bij opsombare partijen, zoals organisaties, <em class="rfc2119">MAG</em> het lidmaatschap ook per partij met <code>odrl:partOf</code> worden vastgelegd.</p>
 </section></section>
 <section id="im-regels"><div class="header-wrapper"><h3 id="x4-4-regels"><bdi class="secno">4.4 </bdi>Regels</h3><a class="self-link" href="#im-regels" aria-label="Permalink for Section 4.4"></a></div>
-<div class="note" role="note" id="issue-container-generatedID-8"><div role="heading" class="note-title marker" id="h-note-8" aria-level="4"><span>Noot</span><span class="issue-label">: Placeholder</span></div><div class="">
-Tekst van de werkgroep. Hier komen de Nederlandse toevoegingen op Permission, Prohibition en Duty.
-</div></div><p><strong>Baseline.</strong> [<cite><a class="bibref" data-link-type="biblio" href="#bib-odrl" title="ODRL Information Model 2.2">ODRL</a></cite>] 2.2: de klassen Permission, Prohibition en Duty.</p>
-<div class="issue" id="issue-container-number-14"><div role="heading" class="issue-title marker" id="h-issue-12" aria-level="4"><span>Issue 14</span><span class="issue-label">: [24] Standaard prohibitions &amp; obligations</span></div><div class="">
+<p><strong>Baseline.</strong> [<cite><a class="bibref" data-link-type="biblio" href="#bib-odrl" title="ODRL Information Model 2.2">ODRL</a></cite>] 2.2: de klassen Permission, Prohibition en Duty.</p>
+<div class="issue" id="issue-container-number-15"><div role="heading" class="issue-title marker" id="h-issue-13" aria-level="4"><span>Issue 15</span><span class="issue-label">: [24] Standaard prohibitions &amp; obligations</span></div><div class="">
 Er zou gekozen kunnen worden om in dit profiel een aantal standaard prohibitions &amp; obligations voor de overheidscontext te definiëren. Algemene principes van bestuur, dataminimalisatie, respecteren van doelbinding en dat soort zaken. Te bespreken of dit wenselijk is of dat het te gedetailleerd is voor deze spec.
 </div></div></section>
 <section id="im-assets"><div class="header-wrapper"><h3 id="x4-5-assets"><bdi class="secno">4.5 </bdi>Assets</h3><a class="self-link" href="#im-assets" aria-label="Permalink for Section 4.5"></a></div>
-<div class="note" role="note" id="issue-container-generatedID-9"><div role="heading" class="note-title marker" id="h-note-9" aria-level="4"><span>Noot</span><span class="issue-label">: Placeholder</span></div><div class="">
-Tekst van de werkgroep. Hier komen de Nederlandse toevoegingen op assets, gegevensgroepen en de koppeling met catalogi.
-</div></div><p><strong>Baseline.</strong> [<cite><a class="bibref" data-link-type="biblio" href="#bib-odrl" title="ODRL Information Model 2.2">ODRL</a></cite>] 2.2: de klassen Asset en AssetCollection.</p>
+<p><strong>Baseline.</strong> [<cite><a class="bibref" data-link-type="biblio" href="#bib-odrl" title="ODRL Information Model 2.2">ODRL</a></cite>] 2.2: de klassen Asset en AssetCollection.</p>
 </section>
 <section id="im-constraints"><div class="header-wrapper"><h3 id="x4-6-constraints-en-refinements"><bdi class="secno">4.6 </bdi>Constraints en refinements</h3><a class="self-link" href="#im-constraints" aria-label="Permalink for Section 4.6"></a></div>
-<div class="note" role="note" id="issue-container-generatedID-10"><div role="heading" class="note-title marker" id="h-note-10" aria-level="4"><span>Noot</span><span class="issue-label">: Placeholder</span></div><div class="">
-Tekst van de werkgroep. Hier komen de Nederlandse leftOperands, operatoren en refinements.
-</div></div><p><strong>Baseline.</strong> [<cite><a class="bibref" data-link-type="biblio" href="#bib-odrl" title="ODRL Information Model 2.2">ODRL</a></cite>] 2.2: de klassen Constraint en LogicalConstraint, en refinements op Action, Asset en Party.</p>
-<p>De leftOperands die het profiel erkent, staan in <a href="#reg-leftoperands" data-matched-text="[[[#reg-leftoperands]]]" class="sec-ref"><bdi class="secno">7.2 </bdi>Erkende leftOperands</a>.</p>
-<div class="issue" id="issue-container-number-15"><div role="heading" class="issue-title marker" id="h-issue-13" aria-level="4"><span>Issue 15</span><span class="issue-label">: [29] Locatiegebonden voorwaarden</span></div><div class="">
+<p><strong>Baseline.</strong> [<cite><a class="bibref" data-link-type="biblio" href="#bib-odrl" title="ODRL Information Model 2.2">ODRL</a></cite>] 2.2: de klassen Constraint en LogicalConstraint, en refinements op Action, Asset en Party.</p>
+<div class="issue" id="issue-container-number-16"><div role="heading" class="issue-title marker" id="h-issue-14" aria-level="4"><span>Issue 16</span><span class="issue-label">: [29] Locatiegebonden voorwaarden</span></div><div class="">
 Inbreng van Niels (18 november 2026). Voor de Green Deal Data Space zijn location policies uitgewerkt als aanvulling op de policies van [<cite><a class="bibref" data-link-type="biblio" href="#bib-dsp" title="Dataspace Protocol">DSP</a></cite>]. Zij maken toegang afhankelijk van locatie en detailniveau: een afnemer ziet een deel van het gebied wel en een deel niet, of een deel gedetailleerd en een deel geaggregeerd. Niels heeft ze vastgelegd als OGC Building Block. Te bespreken: of het profiel hiervoor leftOperands erkent.
 </div></div><section id="toets-tegen-technisch-beleid"><div class="header-wrapper"><h4 id="im-technisch-beleid"><bdi class="secno">4.6.1 </bdi>Toets tegen technisch beleid</h4><a class="self-link" href="#im-technisch-beleid" aria-label="Permalink for Section 4.6.1"></a></div><p>Een constraint met de operator <code>apnl:conformsToPolicy</code> koppelt een regel aan het technische beleid dat haar afdwingt. De toets zelf is de beoordeling van een verwerkingsverzoek volgens [<cite><a class="bibref" data-link-type="biblio" href="#bib-authzen-nlgov" title="NLGov-profiel op OpenID AuthZEN">AUTHZEN-NLGOV</a></cite>].</p>
 <p>Het voorvoegsel <code>apnl:</code> staat voor <code>https://standaarden.overheid.nl/odrl-ap-nl/</code>. De namespace is een werkversie, zie <a href="#ld-ontologie" data-matched-text="[[[#ld-ontologie]]]" class="sec-ref"><bdi class="secno">5.1 </bdi>Ontologie en namespace</a>.</p>
@@ -1674,8 +1653,10 @@ ex:vw-technisch a odrl:Constraint , dpv:TechnicalMeasure ;
     odrl:rightOperand ex:technisch-beleid-raadplegen ;
     prov:wasDerivedFrom ex:vw-doel , ex:vw-aantal .
 </code></pre>
-</aside><div class="issue" id="issue-container-number-16"><div role="heading" class="issue-title marker" id="h-issue-14" aria-level="6"><span>Issue 16</span><span class="issue-label">: [30] Verwijzing naar technisch beleid</span></div><div class="">
+</aside><div class="issue" id="issue-container-number-17"><div role="heading" class="issue-title marker" id="h-issue-15" aria-level="6"><span>Issue 17</span><span class="issue-label">: [30] Verwijzing naar technisch beleid</span></div><div class="">
 De vorm van de rightOperand is nog niet vastgelegd. Te bespreken: of het profiel die verwijzing uitschrijft, en zo ja hoe. Waarschijnlijk zal dit niet vastgelegd worden in dit profiel aangezien de structuur kan verschillen per PDP. Waarschijnlijk zal OpenFTV zijn eigen klasse hiervoor definiëren; maar die zal niet op dit niveau afgedwongen of aanbevolen worden.
+</div></div><div class="issue" id="issue-container-number-18"><div role="heading" class="issue-title marker" id="h-issue-16" aria-level="6"><span>Issue 18</span><span class="issue-label">: [46b] Weergave van technische en organisatorische invulling</span></div><div class="">
+De ODRL Visualisation Note [<cite><a class="bibref" data-link-type="biblio" href="#bib-odrl-vis" title="ODRL Visualisation Note">ODRL-VIS</a></cite>] beschrijft een conventie voor de weergave van de technische en organisatorische invulling van voorwaarden. Het is niet zeker dat de Note internationaal wordt overgenomen. Voorstel (werkgroep van 24 november 2026, nog niet in de schrijversgroep besproken): de conventie hier opnemen als Nederlandse conventie, en niet naar de Note verwijzen als baseline.
 </div></div></section><section id="leftoperand-apnl-verwerkingsverzoek"><div class="header-wrapper"><h5 id="im-verwerkingsverzoek"><bdi class="secno">4.6.1.2 </bdi>LeftOperand <code>apnl:verwerkingsverzoek</code></h5><a class="self-link" href="#im-verwerkingsverzoek" aria-label="Permalink for Section 4.6.1.2"></a></div><p><code>apnl:verwerkingsverzoek</code> is een <code>odrl:LeftOperand</code>. De waarde is het verwerkingsverzoek dat wordt beoordeeld, een <code>apnl:Verwerkingsverzoek</code>.</p>
 </section><section id="klasse-apnl-verwerkingsverzoek"><div class="header-wrapper"><h5 id="im-verwerkingsverzoek-klasse"><bdi class="secno">4.6.1.3 </bdi>Klasse <code>apnl:Verwerkingsverzoek</code></h5><a class="self-link" href="#im-verwerkingsverzoek-klasse" aria-label="Permalink for Section 4.6.1.3"></a></div><p>Een <code>apnl:Verwerkingsverzoek</code> is de Linked Data-weergave van een Access Evaluation-verzoek uit [<cite><a class="bibref" data-link-type="biblio" href="#bib-authzen" title="Authorization API 1.0">AUTHZEN</a></cite>], met alle gegevens die nodig zijn om de beslissing te nemen.</p>
 <table>
@@ -1767,249 +1748,81 @@ De vorm van de rightOperand is nog niet vastgelegd. Te bespreken: of het profiel
 &lt;https://voorbeeld.overheid.nl/id/persoonslijst/999993653&gt; a ex:Persoonslijst .
 </code></pre>
 </aside><p>Een subprofiel <em class="rfc2119">MAG</em> een subklasse van <code>apnl:Verwerkingsverzoek</code> definiëren die vastlegt welke eigenschappen subject, action, resource en context dragen.</p>
-<div class="issue" id="issue-container-number-17"><div role="heading" class="issue-title marker" id="h-issue-15" aria-level="6"><span>Issue 17</span><span class="issue-label">: [31] Verwerkingsverzoek van een subprofiel</span></div><div class="">
+<div class="issue" id="issue-container-number-19"><div role="heading" class="issue-title marker" id="h-issue-17" aria-level="6"><span>Issue 19</span><span class="issue-label">: [31] Verwerkingsverzoek van een subprofiel</span></div><div class="">
 Er is nog niet vastgelegd hoe een constraint aangeeft welke subklasse van <code>apnl:Verwerkingsverzoek</code> het technische beleid verwacht.
-</div></div><div class="issue" id="issue-container-number-18"><div role="heading" class="issue-title marker" id="h-issue-16" aria-level="6"><span>Issue 18</span><span class="issue-label">: [32] Aansluiting op de ODRL-klassen</span></div><div class="">
+</div></div><div class="issue" id="issue-container-number-20"><div role="heading" class="issue-title marker" id="h-issue-18" aria-level="6"><span>Issue 20</span><span class="issue-label">: [32] Aansluiting op de ODRL-klassen</span></div><div class="">
 Te bespreken: of de AuthZEN-velden ook gekoppeld worden aan corresponderende ODRL-klassen (subject als <code>odrl:Party</code>, action als <code>odrl:Action</code>, resource als <code>odrl:Asset</code>).
-</div></div><div class="issue" id="issue-container-number-19"><div role="heading" class="issue-title marker" id="h-issue-17" aria-level="6"><span>Issue 19</span><span class="issue-label">: [33] Context en naamgeving</span></div><div class="">
+</div></div><div class="issue" id="issue-container-number-21"><div role="heading" class="issue-title marker" id="h-issue-19" aria-level="6"><span>Issue 21</span><span class="issue-label">: [33] Context en naamgeving</span></div><div class="">
 De JSON-LD-context voor verwerkingsverzoeken hoort in [<cite><a class="bibref" data-link-type="biblio" href="#bib-authzen-nlgov" title="NLGov-profiel op OpenID AuthZEN">AUTHZEN-NLGOV</a></cite>]. Die legt nu alleen vast dat een verzoek aan een Linked Data-weergave gekoppeld moet zijn. De namen en IRI's in deze paragraaf zijn een werkversie, ook de keuze tussen een Nederlandse en een Engelse naam voor de klasse.
 </div></div></section></section></section></section>
   <section id="linked-data"><div class="header-wrapper"><h2 id="x5-linked-data-integratie"><bdi class="secno">5. </bdi>Linked Data-integratie</h2><a class="self-link" href="#linked-data" aria-label="Permalink for Section 5."></a></div>
-<div class="note" role="note" id="issue-container-generatedID-11"><div role="heading" class="note-title marker" id="h-note-11" aria-level="3"><span>Noot</span><span class="issue-label">: Placeholder</span></div><div class="">
-Tekst van de werkgroep. Hier komt hoe het profiel wordt opgenomen in het bredere Linked Data-speelveld, op Nederlands, Europees en internationaal niveau.
-</div></div><p><strong>Baseline.</strong> [<cite><a class="bibref" data-link-type="biblio" href="#bib-odrl-vocab" title="ODRL Vocabulary &amp; Expression 2.2">ODRL-VOCAB</a></cite>]: de ODRL-namespace en het profielmechanisme; [<cite><a class="bibref" data-link-type="biblio" href="#bib-odrl-profile-bp" title="ODRL V2.2 Profile Best Practices">ODRL-PROFILE-BP</a></cite>].</p>
-<div class="issue" id="issue-container-number-20"><div role="heading" class="issue-title marker" id="h-issue-18" aria-level="3"><span>Issue 20</span><span class="issue-label">: [34] Inbreng werksessie 6 oktober 2026</span></div><div class=""><ul>
-<li>Gelokaliseerde labels en definities: @nl verplicht; @en of ontbrekend aanbevolen (voorbereid)</li>
-<li>Groepering via SHACL: selectie/beperking shape idioom (voorbereid)</li>
-<li>rightOperand als DatatypeProperty: IRI's toestaan; agenderen voor ODRL 3 (voorbereid)</li>
-</ul>
-</div></div><section id="ontologie-en-namespace"><div class="header-wrapper"><h3 id="ld-ontologie"><bdi class="secno">5.1 </bdi>Ontologie en namespace</h3><a class="self-link" href="#ld-ontologie" aria-label="Permalink for Section 5.1"></a></div><div class="note" role="note" id="issue-container-generatedID-12"><div role="heading" class="note-title marker" id="h-note-12" aria-level="4"><span>Noot</span><span class="issue-label">: Placeholder</span></div><div class="">
-Tekst van de werkgroep. Hier komen de ontologie met de eigen termen van het profiel, de namespace waarin die wordt gepubliceerd en het URI-patroon.
-</div></div><div class="issue" id="issue-container-number-21"><div role="heading" class="issue-title marker" id="h-issue-19" aria-level="4"><span>Issue 21</span><span class="issue-label">: [35] Ontologie</span></div><div class="">
-Het profiel definieert eigen termen, zoals <code>apnl:conformsToPolicy</code> en <code>apnl:Verwerkingsverzoek</code>, en krijgt daarom een ontologie (werkgroep van 24 november 2026). Te bespreken: het voorvoegsel, <code>apnl:</code> of <code>odrl-ap-nl:</code>.
-</div></div><div class="issue" id="issue-container-number-22"><div role="heading" class="issue-title marker" id="h-issue-20" aria-level="4"><span>Issue 22</span><span class="issue-label">: [36] Namespace en URI-patroon</span></div><div class="">
-De namespace <code>https://standaarden.overheid.nl/odrl-ap-nl/</code> is een werkversie. Voorstel van @Rob (overleg van 25 november 2026): publiceren onder <code>https://identifier.overheid.nl/</code>, met een eigen pad voor ODRL. Logius beheert dat domein en leidt verzoeken door tot en met dat pad. De beheerder van het profiel bouwt zelf de resolver voor alles daarachter. @Rob stemt het voorstel af binnen Logius.<p>Het URI-patroon volgt uit de klassen die het profiel hanteert. Te bespreken: of het patroon aansluit op wat andere overheidsprojecten hanteren.</p>
+<p><strong>Baseline.</strong> [<cite><a class="bibref" data-link-type="biblio" href="#bib-odrl-vocab" title="ODRL Vocabulary &amp; Expression 2.2">ODRL-VOCAB</a></cite>]: de ODRL-namespace en het profielmechanisme; [<cite><a class="bibref" data-link-type="biblio" href="#bib-odrl-profile-bp" title="ODRL V2.2 Profile Best Practices">ODRL-PROFILE-BP</a></cite>].</p>
+<div class="issue" id="issue-container-number-22"><div role="heading" class="issue-title marker" id="h-issue-20" aria-level="3"><span>Issue 22</span><span class="issue-label">: [34a] Labels</span></div><div class=""><p>Om ODRL te kunnen visualiseren moeten IRI's tekstuele labels hebben. Er moet gedefinieerd worden hoe dat ondersteund wordt. Voor ondersteunde talen kunnen labels met @nl / @en en dergelijke ondersteund worden. De vraag is vooral of/hoe labels zonder @tld annotatie opgenomen worden.</p>
+</div></div><div class="issue" id="issue-container-number-23"><div role="heading" class="issue-title marker" id="h-issue-21" aria-level="3"><span>Issue 23</span><span class="issue-label">: [34b] Groepering op basis van attributen</span></div><div class="">
+Er zijn overeenkomsten met een grote hoeveelheid Permissions (zoals de fijnmazige doelbindingen voor BRP). Om die effectief te kunnen visualiseren is het handig om die te kunnen groeperen.
+De Visualisation Note stelt hiervoor een qb:DimensionProperty IRI voor op geselecteerde relaties. Dit is makkelijk te doen maar ietwat vergezocht. Er kan ook een relatie voor gedefinieerd worden in dit profiel óf de SHACL van een domeinprofiel kan gebruikt worden om gepaste groeperingselementen te vinden (een relatie die gegarandeerd is om altijd één waarde te hebben).</div></div><div class="issue" id="issue-container-number-24"><div role="heading" class="issue-title marker" id="h-issue-22" aria-level="3"><span>Issue 24</span><span class="issue-label">: [34c] rightOperand afwijking</span></div><div class=""><p>ODRL 2.2 zelf definieert de rightOperand als een enkelvoudige waarde (DatatypeProperty). In de praktijk worden echter ook IRI's toegestaan en dat is essentieel voor ons gebruik van ODRL. Daar willen we dus een uitzondering voor definiëren in ons profiel.</p>
+</div></div><section id="ontologie-en-namespace"><div class="header-wrapper"><h3 id="ld-ontologie"><bdi class="secno">5.1 </bdi>Ontologie en namespace</h3><a class="self-link" href="#ld-ontologie" aria-label="Permalink for Section 5.1"></a></div><div class="issue" id="issue-container-number-25"><div role="heading" class="issue-title marker" id="h-issue-23" aria-level="4"><span>Issue 25</span><span class="issue-label">: [35] Ontologie prefix</span></div><div class="">
+Het profiel definieert eigen termen, zoals <code>:conformsToPolicy</code>. Het krijgt daarom een eigen ontologie. Het voorvoegsel daarvan dient nog wel gekozen te worden. <code>odrlapnl</code> lijkt het meest logisch gezien de keuze voor 'dcatapnl-sh' bij DCAT-AP-NL.
+</div></div><div class="issue" id="issue-container-number-26"><div role="heading" class="issue-title marker" id="h-issue-24" aria-level="4"><span>Issue 26</span><span class="issue-label">: [36] Namespace en URI-patroon</span></div><div class="">
+De namespace <code>https://standaarden.overheid.nl/odrl-ap-nl/</code> is een werkversie. Voorstel van @Wessel is om het te publiceren onder <code>https://identifier.overheid.nl/</code>, met een eigen pad voor ODRL-AP-NL. Logius beheert dat domein en leidt verzoeken door tot en met dat pad. De beheerder van het profiel bouwt zelf de resolver voor alles daarachter. @Wessel stemt het voorstel af binnen Logius.
 </div></div></section><section id="eigenaarschap-van-vocabulaires-en-waardelijsten"><div class="header-wrapper"><h3 id="x5-2-eigenaarschap-van-vocabulaires-en-waardelijsten"><bdi class="secno">5.2 </bdi>Eigenaarschap van vocabulaires en waardelijsten</h3><a class="self-link" href="#eigenaarschap-van-vocabulaires-en-waardelijsten" aria-label="Permalink for Section 5.2"></a></div>
-<div class="note" role="note" id="issue-container-generatedID-13"><div role="heading" class="note-title marker" id="h-note-13" aria-level="4"><span>Noot</span><span class="issue-label">: Placeholder</span></div><div class="">
-Tekst van de werkgroep. Hier komt de voorkeursladder voor elke term die het profiel nodig heeft: eerst een bestaand vocabulaire vinden, dan de term aandragen bij de verantwoordelijke beheerder, en pas als laatste redmiddel zelf een term minten.
-</div></div><div class="issue" id="issue-container-number-23"><div role="heading" class="issue-title marker" id="h-issue-21" aria-level="4"><span>Issue 23</span><span class="issue-label">: [37] Inbreng werksessie 6 oktober 2026</span></div><div class=""><ul>
-<li>Eigenaarschap van waardelijsten (AANDACHTSPUNT)</li>
-<li>Principes(lijst?): zoeken / aandragen / zelf</li>
-<li>Ontologieen hergebruiken of zelf definieren (voorbereid)</li>
-<li>Voorkeursladder als opening van dit hoofdstuk: bestaand vocabulaire vinden, vocabulaire aandragen bij de verantwoordelijke, zelf minten als last resort</li>
-</ul>
-</div></div></section><section id="integratie-in-dcat-ap-nl"><div class="header-wrapper"><h3 id="ld-dcat-ap-nl"><bdi class="secno">5.3 </bdi>Integratie in DCAT-AP-NL</h3><a class="self-link" href="#ld-dcat-ap-nl" aria-label="Permalink for Section 5.3"></a></div><div class="note" role="note" id="issue-container-generatedID-14"><div role="heading" class="note-title marker" id="h-note-14" aria-level="4"><span>Noot</span><span class="issue-label">: Placeholder</span></div><div class="">
-Tekst van de werkgroep. Hier komt de verwijzing vanuit een DCAT-AP-NL-record naar de policyset (het makkelijke deel) en hoe de verwezen beleidsdata bij harvesting wordt meegenomen (het moeilijke deel).
-</div></div><p><strong>Baseline.</strong> [<cite><a class="bibref" data-link-type="biblio" href="#bib-dcat-ap-nl" title="DCAT-AP-NL">DCAT-AP-NL</a></cite>] en [<cite><a class="bibref" data-link-type="biblio" href="#bib-dcat-3" title="Data Catalog Vocabulary (DCAT) - Version 3">DCAT-3</a></cite>] §6.4.22 (<code>odrl:hasPolicy</code>).</p>
-<div class="issue" id="issue-container-number-24"><div role="heading" class="issue-title marker" id="h-issue-22" aria-level="4"><span>Issue 24</span><span class="issue-label">: [38] Inbreng werksessie 6 oktober 2026</span></div><div class=""><ul>
-<li>DCAT-AP-NL</li>
-<li>(SKOS / SBB) → DCAT voor catalogusbeschrijving</li>
-<li>Stelselcatalogus</li>
-<li>Vindbaarheid van beleid: Koppeling vanuit DCAT-AP-NL-record? (bij 4.5 Assets, voorbereid)</li>
-<li>DCAT-AP-NL: omschrijven hoe DCAT het beleid ook fysiek kan vinden? hasPolicy toevoegen op DataService? (voorbereid)</li>
-</ul>
-</div></div><div class="issue" id="issue-container-number-25"><div role="heading" class="issue-title marker" id="h-issue-23" aria-level="4"><span>Issue 25</span><span class="issue-label">: [39] Plaats van odrl:hasPolicy</span></div><div class="">
+<div class="issue" id="issue-container-number-27"><div role="heading" class="issue-title marker" id="h-issue-25" aria-level="4"><span>Issue 27</span><span class="issue-label">: [37] Principes eigenaarschap ontologieën</span></div><div class=""><p>We willen uitschrijven hoe we aanraden om te gaan met (keuze van) vocabularies. Dit is in volgorde van wenselijkheid:</p>
+<ol>
+<li>bestaande ontologie/relaties hergebruiken; mits de definitie overeenkomt. De definitie mag generieker/algemener zijn.</li>
+<li>aandragen van de ontologie/relaties bij de gewenste/logische eigenaar</li>
+<li>zelf definiëren van de ontologie/relaties</li>
+</ol>
+</div></div></section><section id="integratie-in-dcat-ap-nl"><div class="header-wrapper"><h3 id="ld-dcat-ap-nl"><bdi class="secno">5.3 </bdi>Integratie in DCAT-AP-NL</h3><a class="self-link" href="#ld-dcat-ap-nl" aria-label="Permalink for Section 5.3"></a></div><p><strong>Baseline.</strong> [<cite><a class="bibref" data-link-type="biblio" href="#bib-dcat-ap-nl" title="DCAT-AP-NL">DCAT-AP-NL</a></cite>] en [<cite><a class="bibref" data-link-type="biblio" href="#bib-dcat-3" title="Data Catalog Vocabulary (DCAT) - Version 3">DCAT-3</a></cite>] §6.4.22 (<code>odrl:hasPolicy</code>).</p>
+<div class="issue" id="issue-container-number-28"><div role="heading" class="issue-title marker" id="h-issue-26" aria-level="4"><span>Issue 28</span><span class="issue-label">: [38] Harvesting in DCAT ecosysteem</span></div><div class="">
+Er zou beschreven kunnen worden hoe de ODRL triples meegenomen zouden worden bij de harvesting aanpak van DCAT binnen de Nederlandse overheid. Aangezien DCAT-AP-NL dat zelf ook niet definieert is het voorstel om dit *niet* te benoemen in deze standaard.
+</div></div><div class="issue" id="issue-container-number-29"><div role="heading" class="issue-title marker" id="h-issue-27" aria-level="4"><span>Issue 29</span><span class="issue-label">: [39] Plaats van odrl:hasPolicy</span></div><div class="">
 [<cite><a class="bibref" data-link-type="biblio" href="#bib-dcat-ap-nl" title="DCAT-AP-NL">DCAT-AP-NL</a></cite>] 3.0 kent <code>odrl:hasPolicy</code> alleen op de distributie (paragraaf 4.2.12): optioneel en ten hoogste één. Twee wensen wijken daarvan af.<ul>
 <li>[<cite><a class="bibref" data-link-type="biblio" href="#bib-dsp" title="Dataspace Protocol">DSP</a></cite>] verplicht een policy op de dataset en staat haar toe op de distributie (bevinding van Rens, 20 november 2026). Beleid op de dataset is daar het algemene beleid. Beleid op de distributie bevat de gebruiksvoorwaarden voor één vorm van ontsluiting.</li>
 <li>Het Federatief Datastelsel wil de policy ook op de dataservice.</li>
 </ul>
 <p>Stand: de uitbreiding van <code>odrl:hasPolicy</code> naar dataset en dataservice is internationaal bij DCAT aangevraagd. DCAT-AP-NL volgt de uitkomst.</p>
-</div></div><div class="issue" id="issue-container-number-26"><div role="heading" class="issue-title marker" id="h-issue-24" aria-level="4"><span>Issue 26</span><span class="issue-label">: [40] Vindbaarheid en ontsluiting van beleid</span></div><div class="">
-Open is waar gepubliceerd beleid staat en hoe een harvester het ophaalt. Uit het overleg van 18 november 2026:<ul>
-<li>Kandidaten voor de plaats zijn data.overheid.nl, op voorwaarde dat de werkgroep een viewer levert, en de catalogus van het Federatief Datastelsel.</li>
-<li>OGC API Records is een kandidaat voor het koppelvlak. Een record hoeft geen geografische weergave te hebben en kan dus een policy beschrijven. Niels heeft dit nog niet onderzocht.</li>
-<li>De blueprint van het Data Spaces Support Centre kent meerdere patronen, waaronder een centrale catalogus en een federatieve catalogus die de bronnen harvest. Tussen de Nederlandse datastelsels is hierover nog niets afgesproken.</li>
-<li>Te bespreken: of dit onderwerp in het profiel hoort of in de afspraken van een stelsel. Het model en de voorzieningen eromheen zijn twee niveaus.</li>
-</ul>
-<p>Met Wessel bespreken hoe de harvesters van data.overheid.nl werken.</p>
 </div></div></section><section id="nederlandse-standaarden"><div class="header-wrapper"><h3 id="x5-4-nederlandse-standaarden"><bdi class="secno">5.4 </bdi>Nederlandse standaarden</h3><a class="self-link" href="#nederlandse-standaarden" aria-label="Permalink for Section 5.4"></a></div>
-<div class="note" role="note" id="issue-container-generatedID-15"><div role="heading" class="note-title marker" id="h-note-15" aria-level="4"><span>Noot</span><span class="issue-label">: Placeholder</span></div><div class="">
-Tekst van de werkgroep. Hier komt welke Nederlandse standaarden en vocabulaires het profiel hergebruikt en waarvoor.
-</div></div><div class="issue" id="issue-container-number-27"><div role="heading" class="issue-title marker" id="h-issue-25" aria-level="4"><span>Issue 27</span><span class="issue-label">: [41] Inbreng werksessie 6 oktober 2026</span></div><div class=""><ul>
-<li>NL-SBB, ook grondslagen</li>
-<li>NORA rollen mapping (<a href="https://www.noraonline.nl/wiki/Rollen_van_organisaties_bij_gegevensuitwisseling">Rollen van organisaties bij gegevensuitwisseling</a>, met per rol een mapping naar DCAT-AP-NL 3.0; zie ook <a href="https://www.noraonline.nl/wiki/Rollen_binnen_gegevensmanagement">Rollen binnen gegevensmanagement</a>)</li>
-<li>CPRMV (regels.overheid.nl, ext. op CPSV-AP) (voorbereid)</li>
-<li>AuthZEN: <code>apnl:conformsToPolicy</code> operator definieren (bij 4.6 Constraints en refinements, voorbereid)</li>
-</ul>
-</div></div><div class="issue" id="issue-container-number-28"><div role="heading" class="issue-title marker" id="h-issue-26" aria-level="4"><span>Issue 28</span><span class="issue-label">: [42] Register van verwerkingsactiviteiten en logboek dataverwerkingen</span></div><div class="">
-Uit de werkgroep van 24 november 2026. Het register van verwerkingsactiviteiten beschrijft verwerkingen op het niveau van de activiteit. Toegangsbeleid in ODRL zit daar vaak boven. Het logboek dataverwerkingen verwijst per verwerking naar zo'n activiteit. Te bespreken: of het profiel beschrijft hoe een regel naar een verwerkingsactiviteit verwijst, zodat beleid, register en logboek op elkaar aansluiten.
+<div class="issue" id="issue-container-number-30"><div role="heading" class="issue-title marker" id="h-issue-28" aria-level="4"><span>Issue 30</span><span class="issue-label">: [41a] NL-SBB</span></div><div class=""><p>Benoem de relatie ten opzichte van NL-SBB.</p>
+</div></div><div class="issue" id="issue-container-number-31"><div role="heading" class="issue-title marker" id="h-issue-29" aria-level="4"><span>Issue 31</span><span class="issue-label">: [41b] NORA</span></div><div class=""><p>NORA rollen mapping (<a href="https://www.noraonline.nl/wiki/Rollen_van_organisaties_bij_gegevensuitwisseling">Rollen van organisaties bij gegevensuitwisseling</a>, met per rol een mapping naar DCAT-AP-NL 3.0; zie ook <a href="https://www.noraonline.nl/wiki/Rollen_binnen_gegevensmanagement">Rollen binnen gegevensmanagement</a>)</p>
+</div></div><div class="issue" id="issue-container-number-32"><div role="heading" class="issue-title marker" id="h-issue-30" aria-level="4"><span>Issue 32</span><span class="issue-label">: [42] Register van verwerkingsactiviteiten en logboek dataverwerkingen</span></div><div class="">
+Het register van verwerkingsactiviteiten beschrijft verwerkingen op het niveau van de activiteit. Het logboek dataverwerkingen verwijst per verwerking naar zo'n activiteit. Te bespreken: of het profiel beschrijft hoe een regel naar een verwerkingsactiviteit verwijst, zodat beleid, register en logboek op elkaar aan kunnen sluiten.
 </div></div><section id="tooi"><div class="header-wrapper"><h4 id="x5-4-1-tooi"><bdi class="secno">5.4.1 </bdi>TOOI</h4><a class="self-link" href="#tooi" aria-label="Permalink for Section 5.4.1"></a></div>
-<p>[<cite><a class="bibref" data-link-type="biblio" href="#bib-tooi" title="Thesaurus en Ontologie Overheidsinformatie (TOOI)">TOOI</a></cite>] (Thesauri en Ontologieën voor Overheidsinformatie, KOOP) levert de identifiers van overheidsorganisaties en de begrippenschema's waarnaar het profiel verwijst. De registers en schema's staan in <a href="#reg-tooi" data-matched-text="[[[#reg-tooi]]]" class="sec-ref"><bdi class="secno">7.1 </bdi>TOOI</a>.</p>
+<p>[<cite><a class="bibref" data-link-type="biblio" href="#bib-tooi" title="Thesaurus en Ontologie Overheidsinformatie (TOOI)">TOOI</a></cite>] (Thesauri en Ontologieën voor Overheidsinformatie, KOOP) levert de identifiers van overheidsorganisaties en de begrippenschema's waarnaar het profiel verwijst.</p>
 </section></section><section id="europese-standaarden"><div class="header-wrapper"><h3 id="x5-5-europese-standaarden"><bdi class="secno">5.5 </bdi>Europese standaarden</h3><a class="self-link" href="#europese-standaarden" aria-label="Permalink for Section 5.5"></a></div>
-<div class="note" role="note" id="issue-container-generatedID-16"><div role="heading" class="note-title marker" id="h-note-16" aria-level="4"><span>Noot</span><span class="issue-label">: Placeholder</span></div><div class="">
-Tekst van de werkgroep. Hier komt de aansluiting op de Europese vocabulaires en kaders.
-</div></div><div class="issue" id="issue-container-number-29"><div role="heading" class="issue-title marker" id="h-issue-27" aria-level="4"><span>Issue 29</span><span class="issue-label">: [43] Inbreng werksessie 6 oktober 2026</span></div><div class=""><ul>
-<li>ELI Legal Resource</li>
-<li>EU LD benoemen: CPSV / RM(?), CCCEV / VC(?)</li>
-<li>CCCEV: odrl:Constraint != m8g:Constraint; VC-formaat lenen? (voorbereid)</li>
-<li>Verifiable Credentials</li>
+<div class="issue" id="issue-container-number-33"><div role="heading" class="issue-title marker" id="h-issue-31" aria-level="4"><span>Issue 33</span><span class="issue-label">: [43] Benoemen Europese vocabulaires</span></div><div class=""><p>Er moet gekozen worden of, en zo ja welke, gerelateerde Europese vocabulaires benoemd worden. De vraag is óf dit ook betekenisvolle vereisten en aanbevelingen oplevert. Kandidaatstandaarden zijn:</p>
+<ul>
 <li>Data Privacy Vocabulary (GDPR; W3C-kern met EU-extensies)</li>
-<li>DPV voor doel/grondslag-semantiek (voorbereid)</li>
+<li>ELI Legal Resource</li>
+<li>CPSV/CPRMV</li>
+<li>CCCEV (benoemen dat odrl:Constraint niet gelijk is aan m8g:Constraint)</li>
+<li>Verifiable Credentials</li>
 </ul>
 </div></div></section><section id="internationale-vocabulaires"><div class="header-wrapper"><h3 id="x5-6-internationale-vocabulaires"><bdi class="secno">5.6 </bdi>Internationale vocabulaires</h3><a class="self-link" href="#internationale-vocabulaires" aria-label="Permalink for Section 5.6"></a></div>
-<div class="note" role="note" id="issue-container-generatedID-17"><div role="heading" class="note-title marker" id="h-note-17" aria-level="4"><span>Noot</span><span class="issue-label">: Placeholder</span></div><div class="">
-Tekst van de werkgroep. Hier komt welke W3C- en andere internationale vocabulaires het profiel hergebruikt.
-</div></div><p><strong>Baseline.</strong> Vocabulaires die [<cite><a class="bibref" data-link-type="biblio" href="#bib-odrl" title="ODRL Information Model 2.2">ODRL</a></cite>] 2.2 al hergebruikt: rdf, rdfs, xsd (fundament en datatypes), dct en skos (metadata en termdefinities: <code>dct:title</code>, <code>dct:creator</code>, <code>dct:issued</code>, <code>dct:modified</code>, <code>dct:replaces</code>, <code>dct:isReplacedBy</code>, <code>skos:definition</code>, <code>skos:note</code>), vcard en foaf (partijen en typen); daarnaast de W3C-vocabulaires org (<code>org:Role</code>) en prov ([<cite><a class="bibref" data-link-type="biblio" href="#bib-prov-o" title="PROV-O: The PROV Ontology">PROV-O</a></cite>]).</p>
-<div class="issue" id="issue-container-number-30"><div role="heading" class="issue-title marker" id="h-issue-28" aria-level="4"><span>Issue 30</span><span class="issue-label">: [44] Inbreng werksessie 6 oktober 2026</span></div><div class=""><ul>
-<li>DQV / PROV</li>
-<li>DQV: verdieping met externe experts</li>
-<li>prov:hadRole</li>
-</ul>
-</div></div></section><section id="vocabulairekeuze-per-begrip"><div class="header-wrapper"><h3 id="x5-7-vocabulairekeuze-per-begrip"><bdi class="secno">5.7 </bdi>Vocabulairekeuze per begrip</h3><a class="self-link" href="#vocabulairekeuze-per-begrip" aria-label="Permalink for Section 5.7"></a></div>
-<div class="note" role="note" id="issue-container-generatedID-18"><div role="heading" class="note-title marker" id="h-note-18" aria-level="4"><span>Noot</span><span class="issue-label">: Placeholder</span></div><div class="">
-Tekst van de werkgroep. Hier komt per begrip uit het informatiemodel welke term uit welk vocabulaire het draagt.
-</div></div><div class="issue" id="issue-container-number-31"><div role="heading" class="issue-title marker" id="h-issue-29" aria-level="4"><span>Issue 31</span><span class="issue-label">: [45] Inbreng werksessie 6 oktober 2026</span></div><div class=""><ul>
-<li>Herkomst: <code>prov:hadPrimarySource</code> naar het besluit/de wet (bij 4.1 Policy, voorbereid)</li>
-<li><code>odrl:uid</code> identifier (bij 4.1 Policy, voorbereid)</li>
-<li>Aanbod -&gt; Verzoek -&gt; Overeenkomst relaties: <code>prov:wasDerivedFrom</code> of <code>apnl:___</code> (bij 4.2 Offer, Request en Agreement, voorbereid)</li>
-<li>Rol: <code>org:Role</code> ? (bij 4.3 Partijen, voorbereid)</li>
-<li>Doelgroep: <code>apnl:....</code> ? (bij 4.3 Partijen, voorbereid)</li>
-<li>Technische/organisatorische realisatie: dpv:OrganizationalMeasure dpv:TechnicalMeasure (bij 4.4 Regels, voorbereid)</li>
-<li>Doelbinding: <code>odrl:purpose</code> naar <code>dpv:Purpose</code> (bij 4.6 Constraints en refinements, voorbereid)</li>
-<li>Kanaal/verstrekkingsvorm: <code>odrl:deliveryChannel</code> -&gt; ?? (bij 4.6 Constraints en refinements, voorbereid)</li>
+<p><strong>Baseline.</strong> Vocabulaires die [<cite><a class="bibref" data-link-type="biblio" href="#bib-odrl" title="ODRL Information Model 2.2">ODRL</a></cite>] 2.2 al hergebruikt: rdf, rdfs, xsd (fundament en datatypes), dct en skos (metadata en termdefinities: <code>dct:title</code>, <code>dct:creator</code>, <code>dct:issued</code>, <code>dct:modified</code>, <code>dct:replaces</code>, <code>dct:isReplacedBy</code>, <code>skos:definition</code>, <code>skos:note</code>), vcard en foaf (partijen en typen); daarnaast de W3C-vocabulaires org (<code>org:Role</code>) en prov ([<cite><a class="bibref" data-link-type="biblio" href="#bib-prov-o" title="PROV-O: The PROV Ontology">PROV-O</a></cite>]).</p>
+<div class="issue" id="issue-container-number-34"><div role="heading" class="issue-title marker" id="h-issue-32" aria-level="4"><span>Issue 34</span><span class="issue-label">: [44] Benoemen internationale vocabulaires</span></div><div class=""><p>Vergelijkbaar aan de EU standaarden discussie. De vraag is echter op dit niveau nog groter of dit niet vanzelfsprekend is en beter weggelaten kan worden.</p>
+<p>Kandidaten:</p>
+<ul>
+<li>PROV</li>
+<li>DCT</li>
 </ul>
 </div></div></section></section>
-  <section id="visualisatie"><div class="header-wrapper"><h2 id="x6-visualisatie"><bdi class="secno">6. </bdi>Visualisatie</h2><a class="self-link" href="#visualisatie" aria-label="Permalink for Section 6."></a></div>
-<div class="note" role="note" id="issue-container-generatedID-19"><div role="heading" class="note-title marker" id="h-note-19" aria-level="3"><span>Noot</span><span class="issue-label">: Placeholder</span></div><div class="">
-Tekst van de werkgroep. Hier komen de Nederlandse conventies waarmee beleid volgens het profiel leesbaar wordt weergegeven.
-</div></div><div class="issue" id="issue-container-number-32"><div role="heading" class="issue-title marker" id="h-issue-30" aria-level="3"><span>Issue 32</span><span class="issue-label">: [46] Conventies uit de ODRL Visualisation Note</span></div><div class="">
-Het is niet zeker dat de ODRL Visualisation Note [<cite><a class="bibref" data-link-type="biblio" href="#bib-odrl-vis" title="ODRL Visualisation Note">ODRL-VIS</a></cite>] internationaal wordt overgenomen. Voorstel (werkgroep van 24 november 2026, nog niet in de schrijversgroep besproken): de conventies uit de Note worden eerst Nederlandse conventies in dit hoofdstuk. Het profiel verwijst daarom niet naar de Note als baseline. Op te nemen zijn in elk geval de conventies waarop andere hoofdstukken steunen:<ul>
-<li>links tussen policies, gebruikt in <a href="#im-beleidsrelaties" data-matched-text="[[[#im-beleidsrelaties]]]" class="sec-ref"><bdi class="secno">4.2.2 </bdi>Relaties tussen Offer, Request en Agreement</a>;</li>
-<li>versies en tijd, gebruikt in <a href="#im-policy" data-matched-text="[[[#im-policy]]]" class="sec-ref"><bdi class="secno">4.1 </bdi>Policy</a>;</li>
-<li>technische en organisatorische invulling van voorwaarden, gebruikt in <a href="#im-conformstopolicy" data-matched-text="[[[#im-conformstopolicy]]]" class="sec-ref"><bdi class="secno">4.6.1.1 </bdi>Operator <code>apnl:conformsToPolicy</code></a>.</li>
-</ul>
-</div></div></section>
-  <section id="waardelijsten"><div class="header-wrapper"><h2 id="x7-waardelijsten-en-registers"><bdi class="secno">7. </bdi>Waardelijsten en registers</h2><a class="self-link" href="#waardelijsten" aria-label="Permalink for Section 7."></a></div>
-<div class="note" role="note" id="issue-container-generatedID-20"><div role="heading" class="note-title marker" id="h-note-20" aria-level="3"><span>Noot</span><span class="issue-label">: Placeholder</span></div><div class="">
-Tekst van de werkgroep. Hier komen de waardelijsten en registers waarnaar het profiel verwijst, en wie ze beheert.
-</div></div><p><strong>Baseline.</strong> [<cite><a class="bibref" data-link-type="biblio" href="#bib-odrl-vocab" title="ODRL Vocabulary &amp; Expression 2.2">ODRL-VOCAB</a></cite>]: de Common Vocabulary.</p>
-<div class="issue" id="issue-container-number-33"><div role="heading" class="issue-title marker" id="h-issue-31" aria-level="3"><span>Issue 33</span><span class="issue-label">: [47] Inbreng werksessie 6 oktober 2026</span></div><div class=""><ul>
-<li>TOOI</li>
-<li>NL-SBB, ook grondslagen</li>
-<li>CBS / IMSO (?)</li>
-<li>Verwijzen naar / aandragen domeindefinities (cbs: wijk)</li>
-<li>Eigenaarschap van waardelijsten: zie de voorkeursladder in <a href="#linked-data" data-matched-text="[[[#linked-data]]]" class="sec-ref"><bdi class="secno">5. </bdi>Linked Data-integratie</a></li>
-<li>TOOI voor waardelijsten (voorbereid)</li>
-<li>UPL als doelregister (voorbereid)</li>
-<li>Juriconnect/BWB voor grondslagen (voorbereid)</li>
-<li>TOOI, UPL/doelenregister, DPV, afnemersindicatie, Juriconnect (voorbereid)</li>
-<li>Identiteit: OIN, TOOI, DigiD/eHerkenning? (bij 4.3 Partijen, voorbereid)</li>
-</ul>
-</div></div><section id="tooi-0"><div class="header-wrapper"><h3 id="reg-tooi"><bdi class="secno">7.1 </bdi>TOOI</h3><a class="self-link" href="#reg-tooi" aria-label="Permalink for Section 7.1"></a></div><p>Beheerder: KOOP. Basis-IRI <code>https://identifier.overheid.nl/tooi/</code>.</p>
-<p><strong>Organisatieregisters</strong> (<code>tooi/id/</code>), één per soort organisatie:</p>
-<table>
-<thead>
-<tr>
-<th>Soort organisatie</th>
-<th>Register</th>
-<th>Voorbeeld</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>gemeente</td>
-<td><code>gemeente/</code></td>
-<td><code>gemeente/gm0363</code> (gemeente Amsterdam)</td>
-</tr>
-<tr>
-<td>provincie</td>
-<td><code>provincie/</code></td>
-<td><code>provincie/pv27</code> (provincie Noord-Holland)</td>
-</tr>
-<tr>
-<td>waterschap</td>
-<td><code>waterschap/</code></td>
-<td><code>waterschap/ws0151</code> (waterschap Groot Salland)</td>
-</tr>
-<tr>
-<td>ministerie</td>
-<td><code>ministerie/</code></td>
-<td><code>ministerie/mnre1034</code> (ministerie van Binnenlandse Zaken en Koninkrijksrelaties)</td>
-</tr>
-<tr>
-<td>zelfstandig bestuursorgaan</td>
-<td><code>zbo/</code></td>
-<td><code>zbo/zb000300</code></td>
-</tr>
-<tr>
-<td>samenwerkingsorgaan (gemeenschappelijke regeling)</td>
-<td><code>so/</code></td>
-<td><code>so/so0596</code> (Zuidelijke Rekenkamer Noord-Brabant en Limburg)</td>
-</tr>
-<tr>
-<td>Caribisch openbaar lichaam</td>
-<td><code>col/</code></td>
-<td><code>col/col01</code> (openbaar lichaam Bonaire)</td>
-</tr>
-<tr>
-<td>overige overheidsorganisatie</td>
-<td><code>oorg/</code></td>
-<td><code>oorg/oorg10117</code> (Logius)</td>
-</tr>
-</tbody></table>
-<p>Elke identifier verwijst naar de registratie van de organisatie, met haar klasse uit de TOOI-ontologie (<code>tooiont:Gemeente</code>, <code>tooiont:Ministerie</code>, <code>tooiont:Zbo</code>, alle onder <code>tooiont:Overheidsorganisatie</code>). Gebruik in het profiel: <a href="#im-partijen" data-matched-text="[[[#im-partijen]]]" class="sec-ref"><bdi class="secno">4.3 </bdi>Partijen</a>.</p>
-</section><section id="erkende-leftoperands"><div class="header-wrapper"><h3 id="reg-leftoperands"><bdi class="secno">7.2 </bdi>Erkende leftOperands</h3><a class="self-link" href="#reg-leftoperands" aria-label="Permalink for Section 7.2"></a></div><p>Het profiel definieert één eigen leftOperand, <code>apnl:verwerkingsverzoek</code>. Voor het overige verklaart het bestaande eigenschappen als <code>odrl:LeftOperand</code>, met per operand de bron, het datatype en het gebruik in het profiel.</p>
-<table>
-<thead>
-<tr>
-<th>leftOperand</th>
-<th>Bron</th>
-<th>Datatype</th>
-<th>Gebruik</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><code>foaf:age</code></td>
-<td>FOAF</td>
-<td><code>xsd:integer</code>, jaren</td>
-<td>leeftijd van een partij, <a href="#im-partijen" data-matched-text="[[[#im-partijen]]]" class="sec-ref"><bdi class="secno">4.3 </bdi>Partijen</a></td>
-</tr>
-<tr>
-<td><code>apnl:verwerkingsverzoek</code></td>
-<td>dit profiel</td>
-<td><code>apnl:Verwerkingsverzoek</code></td>
-<td>het verzoek dat tegen technisch beleid wordt getoetst, <a href="#im-technisch-beleid" data-matched-text="[[[#im-technisch-beleid]]]" class="sec-ref"><bdi class="secno">4.6.1 </bdi>Toets tegen technisch beleid</a></td>
-</tr>
-</tbody></table>
-<div class="issue" id="issue-container-number-34"><div role="heading" class="issue-title marker" id="h-issue-32" aria-level="4"><span>Issue 34</span><span class="issue-label">: [48] Lijst aanvullen</span></div><div class="">
-Aan te vullen vanuit <a href="#im-constraints" data-matched-text="[[[#im-constraints]]]" class="sec-ref"><bdi class="secno">4.6 </bdi>Constraints en refinements</a>: doel, kanaal, rol, organisatie van de partij.
-</div></div></section></section>
-  <section id="bijlage-voorbeelden" class="appendix"><div class="header-wrapper"><h2 id="a-voorbeelden"><bdi class="secno">A. </bdi>Voorbeelden</h2><a class="self-link" href="#bijlage-voorbeelden" aria-label="Permalink for Appendix A."></a></div>
-<div class="note" role="note" id="issue-container-generatedID-21"><div role="heading" class="note-title marker" id="h-note-21" aria-level="3"><span>Noot</span><span class="issue-label">: Placeholder</span></div><div class="">
-Tekst van de werkgroep. Hier komen informatieve voorbeelden van beleid volgens het profiel.
-</div></div><div class="issue" id="issue-container-number-35"><div role="heading" class="issue-title marker" id="h-issue-33" aria-level="3"><span>Issue 35</span><span class="issue-label">: [49] Inbreng werksessie 6 oktober 2026</span></div><div class=""><ul>
-<li>Voorbeelden samenwerking / afwijking AuthZEN</li>
-<li>Bijv. ≥ 18 jr: algoritme als actie met constraints</li>
-</ul>
-</div></div></section>
-  <section id="bijlage-verhouding" class="appendix"><div class="header-wrapper"><h2 id="b-verhouding-tot-de-visualisation-note-authzen-en-odrl-3"><bdi class="secno">B. </bdi>Verhouding tot de Visualisation Note, AuthZEN en ODRL 3</h2><a class="self-link" href="#bijlage-verhouding" aria-label="Permalink for Appendix B."></a></div>
-<div class="note" role="note" id="issue-container-generatedID-22"><div role="heading" class="note-title marker" id="h-note-22" aria-level="3"><span>Noot</span><span class="issue-label">: Placeholder</span></div><div class="">
-Tekst van de werkgroep. Hier komt hoe het profiel zich verhoudt tot de Visualisation Note, AuthZEN en ODRL 3.
-</div></div><p><strong>Baseline.</strong> [<cite><a class="bibref" data-link-type="biblio" href="#bib-authzen-nlgov" title="NLGov-profiel op OpenID AuthZEN">AUTHZEN-NLGOV</a></cite>].</p>
-<div class="issue" id="issue-container-number-36"><div role="heading" class="issue-title marker" id="h-issue-34" aria-level="3"><span>Issue 36</span><span class="issue-label">: [50] Inbreng werksessie 6 oktober 2026</span></div><div class=""><ul>
-<li>AuthZEN conformsToPolicy</li>
-<li>Voorbeelden samenwerking / afwijking AuthZEN</li>
-<li>Visualisation Note vs AP-NL (voorbereid)</li>
-<li>AP-NL en ODRL 3 (voorbereid)</li>
-<li>AuthZEN: relatie ODRL3 borgen (voorbereid)</li>
-</ul>
-</div></div></section>
   
   <section id="tof"></section>
-  <section id="index" class="appendix"><div class="header-wrapper"><h2 id="c-index"><bdi class="secno">C. </bdi>Index</h2><a class="self-link" href="#index" aria-label="Permalink for Appendix C."></a></div><section id="index-defined-here">
-    <div class="header-wrapper"><h3 id="c-1-termen-gedefinieerd-door-deze-specificatie"><bdi class="secno">C.1 </bdi>Termen gedefinieerd door deze specificatie</h3><a class="self-link" href="#index-defined-here" aria-label="Permalink for Appendix C.1"></a></div>
+  <section id="index" class="appendix"><div class="header-wrapper"><h2 id="a-index"><bdi class="secno">A. </bdi>Index</h2><a class="self-link" href="#index" aria-label="Permalink for Appendix A."></a></div><section id="index-defined-here">
+    <div class="header-wrapper"><h3 id="a-1-termen-gedefinieerd-door-deze-specificatie"><bdi class="secno">A.1 </bdi>Termen gedefinieerd door deze specificatie</h3><a class="self-link" href="#index-defined-here" aria-label="Permalink for Appendix A.1"></a></div>
     <ul class="index">
     
   </ul>
   </section><section id="index-defined-elsewhere">
-    <div class="header-wrapper"><h3 id="c-2-termen-gedefinieerd-door-verwijzing"><bdi class="secno">C.2 </bdi>Termen gedefinieerd door verwijzing</h3><a class="self-link" href="#index-defined-elsewhere" aria-label="Permalink for Appendix C.2"></a></div>
+    <div class="header-wrapper"><h3 id="a-2-termen-gedefinieerd-door-verwijzing"><bdi class="secno">A.2 </bdi>Termen gedefinieerd door verwijzing</h3><a class="self-link" href="#index-defined-elsewhere" aria-label="Permalink for Appendix A.2"></a></div>
     <ul class="index">
     
   </ul>
   </section></section>
 
 
-<section id="references" class="appendix"><div class="header-wrapper"><h2 id="d-referenties"><bdi class="secno">D. </bdi>Referenties</h2><a class="self-link" href="#references" aria-label="Permalink for Appendix D."></a></div><section id="normatieve-referenties">
-    <div class="header-wrapper"><h3 id="d-1-normatieve-referenties"><bdi class="secno">D.1 </bdi>Normatieve referenties</h3><a class="self-link" href="#normatieve-referenties" aria-label="Permalink for Appendix D.1"></a></div>
+<section id="references" class="appendix"><div class="header-wrapper"><h2 id="b-referenties"><bdi class="secno">B. </bdi>Referenties</h2><a class="self-link" href="#references" aria-label="Permalink for Appendix B."></a></div><section id="normatieve-referenties">
+    <div class="header-wrapper"><h3 id="b-1-normatieve-referenties"><bdi class="secno">B.1 </bdi>Normatieve referenties</h3><a class="self-link" href="#normatieve-referenties" aria-label="Permalink for Appendix B.1"></a></div>
     <dl class="bibliography"><dt id="bib-authzen">[AUTHZEN]</dt><dd>
       <a href="https://openid.net/specs/authorization-api-1_0.html"><cite>Authorization API 1.0</cite></a>.  OpenID Foundation. URL: <a href="https://openid.net/specs/authorization-api-1_0.html">https://openid.net/specs/authorization-api-1_0.html</a>
     </dd><dt id="bib-authzen-nlgov">[AUTHZEN-NLGOV]</dt><dd>
@@ -2019,7 +1832,7 @@ Tekst van de werkgroep. Hier komt hoe het profiel zich verhoudt tot de Visualisa
     </dd><dt id="bib-dcat-3">[DCAT-3]</dt><dd>
       <a href="https://www.w3.org/TR/vocab-dcat-3/"><cite>Data Catalog Vocabulary (DCAT) - Version 3</cite></a>.  W3C. URL: <a href="https://www.w3.org/TR/vocab-dcat-3/">https://www.w3.org/TR/vocab-dcat-3/</a>
     </dd><dt id="bib-dcat-ap-nl">[DCAT-AP-NL]</dt><dd>
-      <a href="https://docs.geostandaarden.nl/dcat/dcat-ap-nl/"><cite>DCAT-AP-NL</cite></a>.  Geonovum. URL: <a href="https://docs.geostandaarden.nl/dcat/dcat-ap-nl/">https://docs.geostandaarden.nl/dcat/dcat-ap-nl/</a>
+      <a href="https://docs.geostandaarden.nl/dcat/dcat-ap-nl30/"><cite>DCAT-AP-NL</cite></a>.  Geonovum. URL: <a href="https://docs.geostandaarden.nl/dcat/dcat-ap-nl30/">https://docs.geostandaarden.nl/dcat/dcat-ap-nl30/</a>
     </dd><dt id="bib-dpv">[DPV]</dt><dd>
       <a href="https://w3id.org/dpv"><cite>Data Privacy Vocabulary (DPV)</cite></a>.  W3C Data Privacy Vocabularies and Controls CG. URL: <a href="https://w3id.org/dpv">https://w3id.org/dpv</a>
     </dd><dt id="bib-dqv">[DQV]</dt><dd>
@@ -2036,7 +1849,7 @@ Tekst van de werkgroep. Hier komt hoe het profiel zich verhoudt tot de Visualisa
       <a href="https://www.w3.org/TR/odrl-vocab/"><cite>ODRL Vocabulary &amp; Expression 2.2</cite></a>.  W3C. URL: <a href="https://www.w3.org/TR/odrl-vocab/">https://www.w3.org/TR/odrl-vocab/</a>
     </dd><dt id="bib-prov-o">[PROV-O]</dt><dd>
       <a href="https://www.w3.org/TR/prov-o/"><cite>PROV-O: The PROV Ontology</cite></a>.  W3C. URL: <a href="https://www.w3.org/TR/prov-o/">https://www.w3.org/TR/prov-o/</a>
-    </dd><dt id="bib-rfc2119">[rfc2119]</dt><dd>
+    </dd><dt id="bib-rfc2119">[RFC2119]</dt><dd>
       <a href="https://www.rfc-editor.org/info/rfc2119/"><cite>Key words for use in RFCs to Indicate Requirement Levels</cite></a>. S. Bradner.  IETF. March 1997. Best Current Practice. URL: <a href="https://www.rfc-editor.org/info/rfc2119/">https://www.rfc-editor.org/info/rfc2119/</a>
     </dd><dt id="bib-rfc8174">[RFC8174]</dt><dd>
       <a href="https://www.rfc-editor.org/info/rfc8174/"><cite>Ambiguity of Uppercase vs Lowercase in RFC 2119 Key Words</cite></a>. B. Leiba.  IETF. May 2017. Best Current Practice. URL: <a href="https://www.rfc-editor.org/info/rfc8174/">https://www.rfc-editor.org/info/rfc8174/</a>
@@ -2044,7 +1857,7 @@ Tekst van de werkgroep. Hier komt hoe het profiel zich verhoudt tot de Visualisa
       <a href="https://standaarden.overheid.nl/tooi"><cite>Thesaurus en Ontologie Overheidsinformatie (TOOI)</cite></a>.  KOOP. URL: <a href="https://standaarden.overheid.nl/tooi">https://standaarden.overheid.nl/tooi</a>
     </dd></dl>
   </section><section id="informatieve-referenties">
-    <div class="header-wrapper"><h3 id="d-2-informatieve-referenties"><bdi class="secno">D.2 </bdi>Informatieve referenties</h3><a class="self-link" href="#informatieve-referenties" aria-label="Permalink for Appendix D.2"></a></div>
+    <div class="header-wrapper"><h3 id="b-2-informatieve-referenties"><bdi class="secno">B.2 </bdi>Informatieve referenties</h3><a class="self-link" href="#informatieve-referenties" aria-label="Permalink for Appendix B.2"></a></div>
     <dl class="bibliography"><dt id="bib-cpsv-ap">[CPSV-AP]</dt><dd>
       <a href="https://semiceu.github.io/CPSV-AP/"><cite>Core Public Service Vocabulary Application Profile (CPSV-AP)</cite></a>.  SEMIC. URL: <a href="https://semiceu.github.io/CPSV-AP/">https://semiceu.github.io/CPSV-AP/</a>
     </dd><dt id="bib-eli">[ELI]</dt><dd>
